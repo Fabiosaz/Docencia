@@ -1,32 +1,57 @@
 # Programació i Tractament de Dades II · 2n Batxillerat
 
-Aprofundim en la programació amb **Python** i ens endinsam en el tractament de dades.
+Al primer trimestre fem el salt de Python a **Java**, un llenguatge compilat i amb tipus estàtics, i hi aprenem la programació orientada a objectes. A partir del segon trimestre ens endinsam en el tractament de dades: dissenyam bases de dades, les consultam amb SQL i hi accedim des dels programes.
+
+## Els cursos en vídeo
+
+Les unitats segueixen dos cursos en vídeo de Brais Moure (MoureDev). Cada unitat indica, al principi, quines lliçons li corresponen i hi enllaça al minut exacte.
+
+| Curs | Unitats |
+| --- | --- |
+| [«Curso de Java y POO desde cero»](https://youtu.be/JOAqpdM36wI), d'unes nou hores | 1 a 4 |
+| [«Hello SQL»](https://youtu.be/OuJerKzV5T0) | 6 |
+
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/JOAqpdM36wI" title="Curs de Java i POO de MoureDev" loading="lazy" allowfullscreen></iframe>
+</div>
+
+| Unitat | Lliçons del curs de Java |
+| --- | --- |
+| 1. De Python a Java, part I | 1 a 34 |
+| 1. De Python a Java, part II | 35 a 50 |
+| 2. Funcions, recursivitat i llibreries | 51 a 55 |
+| 3. Programació orientada a objectes I | 56 a 60 |
+| 4. Programació orientada a objectes II | 61 a 73 |
+
+Les lliçons 74 i 75 («Extras») es fan servir on cal: la lectura de teclat amb `Scanner` a la unitat 1 i les variables `static` i les constants a la unitat 3.
+
+## Unitats
 
 <div class="grid cards unitats" markdown>
 
--   :material-sync: Unitat 1 · en preparació
+-   :material-language-java: Unitat 1
 
-    Estratègies de resolució de problemes i recursivitat
+    [De Python a Java](u1-java-primers-passos.md)
 
-    
+    Primers passos, variables, operadors i cadenes; a la [part II](u1-java-control.md), condicionals, col·leccions i bucles.
 
--   :material-function-variant: Unitat 2 · en preparació
+-   :material-function-variant: Unitat 2
 
-    Funcions pròpies, bucles imbricats i llibreries
+    [Funcions, recursivitat i llibreries](u2-funcions-recursivitat.md)
 
-    
+    Mètodes, sobrecàrrega, llibreries de Java, recursivitat i estratègies de resolució de problemes.
 
--   :material-cube-outline: Unitat 3 · en preparació
+-   :material-cube-outline: Unitat 3
 
-    Programació orientada a objectes I
+    [Programació orientada a objectes I](u3-poo-classes.md)
 
-    
+    Classes, objectes, encapsulació, membres `static` i diagrames de classes UML.
 
--   :material-cube-scan: Unitat 4 · en preparació
+-   :material-cube-scan: Unitat 4
 
-    Programació orientada a objectes II
+    [Programació orientada a objectes II](u4-poo-herencia.md)
 
-    
+    Herència, polimorfisme, abstracció i composició; a la [part II](u4-poo-excepcions.md), excepcions i depuració.
 
 -   :material-relation-many-to-many: Unitat 5 · en preparació
 
@@ -60,3 +85,8 @@ Aprofundim en la programació amb **Python** i ens endinsam en el tractament de 
     
 
 </div>
+
+---
+
+!!! quote "Fonts"
+    Els cursos en vídeo són de Brais Moure (MoureDev): [«Curso de Java y POO desde cero»](https://youtu.be/JOAqpdM36wI), amb el repositori [mouredev/hello-java](https://github.com/mouredev/hello-java), i [«Hello SQL»](https://youtu.be/OuJerKzV5T0), amb el repositori [mouredev/hello-sql](https://github.com/mouredev/hello-sql), tots dos repositoris amb [llicència Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). Cada unitat detalla les seves fonts al final.
