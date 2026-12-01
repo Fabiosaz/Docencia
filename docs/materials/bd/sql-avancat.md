@@ -5,13 +5,13 @@ Amb el que has après fins ara ja pots crear una base de dades i consultar-la. E
 | Fitxa del mòdul | |
 | --- | --- |
 | **Nivell** | PTD II |
-| **Requisits previs** | [SQL: consultar i modificar dades](sql.md) i [SQL: taules i dades relacionades](sql-taules.md). Per a l'apartat 6, Python: funcions, `try`/`except` i `input` |
+| **Requisits previs** | [SQL: consultar i modificar dades](../../ptd2/u6-sql-consultes.md) i [SQL: taules i dades relacionades](../../ptd2/u6-sql-taules.md). Per a l'apartat 6, Python: funcions, `try`/`except` i `input` |
 | **Vídeo** | [Curs «Hello SQL» de MoureDev](https://youtu.be/OuJerKzV5T0), lliçons 18 a 22 (1 hora i 40 minuts, aproximadament) |
 | **Durada orientativa** | 6-8 sessions |
 | **Relació amb el currículum** | PTD II, criteri d'avaluació 3.3 (mètodes d'accés a sistemes gestors de bases de dades relacionals). Sabers: connexions i execució de consultes des del llenguatge de programació. Les vistes, els procediments, els *triggers* i els índexs no apareixen explícitament al currículum i són ampliació |
 
 !!! tip "Abans de començar"
-    Torna a carregar [`institut.sql`](fitxers/institut.sql) per partir de les dades originals. Per a l'apartat 3 necessitaràs també la base de dades `biblioteca` de l'[exercici 3 del mòdul anterior](sql-taules.md#4-relacions-entre-taules).
+    Torna a carregar [`institut.sql`](../../ptd2/fitxers/institut.sql) per partir de les dades originals. Per a l'apartat 3 necessitaràs també la base de dades `biblioteca` de l'[exercici 6.10 de la unitat 6 de PTD II](../../ptd2/u6-sql-taules.md#614-relacions-entre-taules).
 
 ## 1. Vistes
 
@@ -130,7 +130,7 @@ Per esborrar-lo: `DROP PROCEDURE p_notes_alumne;`.
         | Biel Mas Riera | 3 | 5.42 | 1 |
         | Carla Vidal Bauzà | 2 | 8.88 | 0 |
 
-        Aquesta és la consulta del repte del mòdul [SQL: consultar i modificar dades](sql.md#9-repte), però ara funciona per a qualsevol grup i sense haver d'escriure a mà els identificadors dels alumnes.
+        Aquesta és la consulta del repte del mòdul [SQL: consultar i modificar dades](../../ptd2/u6-sql-consultes.md#69-repte), però ara funciona per a qualsevol grup i sense haver d'escriure a mà els identificadors dels alumnes.
 
 ## 3. *Triggers*
 
@@ -203,7 +203,7 @@ Un *trigger* `BEFORE` també pot **impedir** una operació, llançant un error a
         END//
         DELIMITER ;
 
-        -- Amb les dades de la solució de l'exercici 3 del mòdul anterior,
+        -- Amb les dades de la solució de l'exercici 6.10 de la unitat 6,
         -- l'Aina (usuari 1) té un préstec pendent:
         INSERT INTO prestecs (exemplar_id, usuari_id, data_prestec) VALUES (2, 1, '2026-10-25');
         INSERT INTO prestecs (exemplar_id, usuari_id, data_prestec) VALUES (5, 1, '2026-10-26');
@@ -601,7 +601,7 @@ Les darreres lliçons del vídeo mostren que el que has après no depèn de MySQ
 
 ## 9. Exercicis de repàs
 
-Més exercicis per repassar el mòdul. Parteix sempre de les dades originals de [`institut.sql`](fitxers/institut.sql): torna-la a carregar abans de començar i quan acabis. Les solucions s'han provat amb MariaDB i Python.
+Més exercicis per repassar el mòdul. Parteix sempre de les dades originals de [`institut.sql`](../../ptd2/fitxers/institut.sql): torna-la a carregar abans de començar i quan acabis. Les solucions s'han provat amb MariaDB i Python.
 
 !!! example "Repàs 1. Per a què serveix?"
     Relaciona cada necessitat amb l'eina que la resol: vista, procediment, *trigger*, índex o transacció.

@@ -120,4 +120,6 @@ nav:
           - "Pràctica 7. El robot gravadora": ptd1/practiques/mbot2-7-gravadora.md
   - PTD II:
       - ptd2/index.md
+      - "Unitat 6. SQL (I): consultar i modificar dades": ptd2/u6-sql-consultes.md
+      - "Unitat 6. SQL (II): taules i dades relacionades": ptd2/u6-sql-taules.md
   - Sobre aquesta web: sobre.md

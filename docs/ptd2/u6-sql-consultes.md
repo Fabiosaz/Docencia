@@ -1,19 +1,30 @@
-# SQL: consultar i modificar dades
+# Unitat 6. SQL (I): consultar i modificar dades
 
-**SQL** (*Structured Query Language*, llenguatge de consultes estructurat) és el llenguatge estàndard per comunicar-se amb les bases de dades relacionals. Amb SQL demanam dades al gestor («dona'm els alumnes de Palma ordenats per llinatges»), en calculam («quina és la nota mitjana de cada assignatura?») i les modificam. En aquest mòdul aprendràs a fer-ho sobre una base de dades ja creada; al mòdul [SQL: taules i dades relacionades](sql-taules.md) aprendràs a crear-ne l'estructura.
+**SQL** (*Structured Query Language*, llenguatge de consultes estructurat) és el llenguatge estàndard per comunicar-se amb les bases de dades relacionals. Amb SQL demanam dades al gestor («dona'm els alumnes de Palma ordenats per llinatges»), en calculam («quina és la nota mitjana de cada assignatura?») i les modificam. En aquesta primera part de la unitat aprendràs a fer-ho sobre una base de dades ja creada; a la [segona part](u6-sql-taules.md) aprendràs a crear-ne l'estructura i a combinar dades de diverses taules.
 
-| Fitxa del mòdul | |
+| Fitxa de la unitat (part I) | |
 | --- | --- |
 | **Nivell** | PTD II |
-| **Requisits previs** | [Bases de dades relacionals: fonaments i disseny](fonaments.md), almenys els apartats 1 a 3 |
+| **Requisits previs** | Unitat 5, [Bases de dades relacionals: fonaments i disseny](../materials/bd/fonaments.md), almenys els apartats 1 a 3 |
 | **Vídeo** | [Curs «Hello SQL» de MoureDev](https://youtu.be/OuJerKzV5T0), lliçons 4 a 11 (unes 2 hores i 15 minuts) |
-| **Durada orientativa** | 8-10 sessions |
+| **Durada orientativa** | 8-10 sessions (unes 16-20 tota la unitat) |
 | **Relació amb el currículum** | PTD II, criteri d'avaluació 3.2: realitzar operacions de manipulació de la base de dades (creació, consulta, actualització i eliminació). Sabers: DML i consultes `SELECT` (selecció, filtratge i ordre; operadors de comparació, lògics i aritmètics) |
 
 !!! tip "Com fer servir el vídeo i aquesta pàgina"
-    El vídeo fa servir la base de dades `hello_mysql`, amb una taula d'usuaris. Els exemples i els exercicis d'aquesta pàgina fan servir la base de dades `institut`, que ja coneixes del mòdul de fonaments. Així, primer veus cada instrucció al vídeo i després la practiques amb unes altres dades, que és com es comprova si s'ha entès de debò.
+    El vídeo fa servir la base de dades `hello_mysql`, amb una taula d'usuaris. Els exemples i els exercicis d'aquesta pàgina fan servir la base de dades `institut`, que ja coneixes de la unitat 5. Així, primer veus cada instrucció al vídeo i després la practiques amb unes altres dades, que és com es comprova si s'ha entès de debò.
 
-## 1. Preparar l'entorn
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/OuJerKzV5T0?start=2752" title="Curs «Hello SQL» de MoureDev, a partir de la lliçó 4" loading="lazy" allowfullscreen></iframe>
+</div>
+
+El vídeo comença a la lliçó 4. Les lliçons 1 a 3 i 14 corresponen a la [unitat 5](../materials/bd/fonaments.md), i les 18 a 22, a la unitat 8.
+
+| Part de la unitat | Lliçons del vídeo |
+| --- | --- |
+| I. Consultar i modificar dades (aquesta pàgina) | 4 a 11 |
+| [II. Taules i dades relacionades](u6-sql-taules.md) | 12, 13 i 15 a 17 |
+
+## 6.1. Preparar l'entorn
 
 > **Vídeo:** [lliçó 4, «Configuración e instalación»](https://youtu.be/OuJerKzV5T0?t=2753) · [lliçó 5, «Primeros pasos»](https://youtu.be/OuJerKzV5T0?t=3282) · [lliçó 6, «Conexión y cliente SQL»](https://youtu.be/OuJerKzV5T0?t=3555)
 
@@ -32,9 +43,9 @@ Hi ha dues opcions habituals. Fes servir la que indiqui el teu professor:
 | Com s'engega | Obre el tauler de XAMPP i prem *Start* a **Apache** i a **MySQL** | El servidor s'engega tot sol; a Workbench, obre la connexió local |
 
 !!! info "MySQL o MariaDB?"
-    MariaDB és una derivació lliure de MySQL. Per a tot el que veuràs en aquest mòdul, les instruccions són les mateixes. Totes les solucions d'aquesta pàgina s'han provat amb MariaDB.
+    MariaDB és una derivació lliure de MySQL. Per a tot el que veuràs en aquesta unitat, les instruccions són les mateixes. Totes les solucions d'aquesta pàgina s'han provat amb MariaDB.
 
-### 1.1. Carregar les bases de dades
+### 6.1.1. Carregar les bases de dades
 
 Descarrega aquests dos fitxers:
 
@@ -62,7 +73,7 @@ Per carregar-los:
 !!! warning "Els fitxers comencen esborrant"
     Els dos fitxers comencen amb `DROP DATABASE IF EXISTS`: si tornes a carregar-los, la base de dades es reinicia amb les dades originals. És útil quan has fet proves i vols començar de nou, però perdràs els canvis que hagis fet.
 
-### 1.2. Les dades de l'institut
+### 6.1.2. Les dades de l'institut
 
 Aquest és l'esquema de la base de dades `institut`:
 
@@ -72,9 +83,9 @@ Aquest és l'esquema de la base de dades `institut`:
 - **assignatures** (<u>assignatura_id</u>, nom, hores_setmana, *professor_id* → professors)
 - **notes** (<u>*alumne_id* → alumnes, *assignatura_id* → assignatures</u>, nota)
 
-En aquest mòdul treballarem sobretot amb **una taula cada vegada**. Combinar dades de diverses taules (per exemple, veure el nom de l'alumne al costat de les seves notes) és el tema del mòdul següent.
+En aquesta primera part treballarem sobretot amb **una taula cada vegada**. Combinar dades de diverses taules (per exemple, veure el nom de l'alumne al costat de les seves notes) és el tema de la [segona part](u6-sql-taules.md).
 
-## 2. Les primeres consultes: `SELECT`
+## 6.2. Les primeres consultes: `SELECT`
 
 > **Vídeo:** [lliçó 8, «Consulta de datos: SELECT»](https://youtu.be/OuJerKzV5T0?t=5618) · [`DISTINCT`](https://youtu.be/OuJerKzV5T0?t=6089) · [comentaris](https://youtu.be/OuJerKzV5T0?t=7512)
 
@@ -105,7 +116,7 @@ Algunes normes d'escriptura:
 !!! tip "`SELECT *` per explorar, columnes concretes per treballar"
     `SELECT *` és pràctic per veure què hi ha a una taula, però en una aplicació real s'han d'indicar les columnes que es necessiten: és més eficient i el resultat no canvia si algú afegeix columnes a la taula.
 
-!!! example "Exercici 1"
+!!! example "Exercici 6.1"
     1. Mostra el nom, els llinatges i el correu de tots els alumnes.
     2. Mostra tots els departaments dels professors, sense repetir-ne cap.
     3. Mostra totes les dades de la taula `assignatures`.
@@ -119,11 +130,11 @@ Algunes normes d'escriptura:
 
         La segona consulta retorna tres departaments: Tecnologia, Matemàtiques i Llengua catalana. Sense `DISTINCT`, Tecnologia sortiria dues vegades.
 
-## 3. Filtrar i ordenar
+## 6.3. Filtrar i ordenar
 
 > **Vídeo:** [`WHERE`](https://youtu.be/OuJerKzV5T0?t=6384) · [`ORDER BY`](https://youtu.be/OuJerKzV5T0?t=6592) · [`LIKE`](https://youtu.be/OuJerKzV5T0?t=6894) · [`AND`, `OR`, `NOT`](https://youtu.be/OuJerKzV5T0?t=7194) · [`LIMIT`](https://youtu.be/OuJerKzV5T0?t=7395)
 
-### 3.1. `WHERE`: triar files
+### 6.3.1. `WHERE`: triar files
 
 `WHERE` indica una condició: només surten les files que la compleixen.
 
@@ -151,7 +162,7 @@ SELECT nom, municipi FROM alumnes WHERE NOT municipi = 'Palma';
 !!! warning "`AND` va abans que `OR`"
     Igual que a Python, `AND` s'avalua abans que `OR`. `WHERE municipi = 'Palma' OR municipi = 'Inca' AND grup_id = 2` vol dir «de Palma (de qualsevol grup), o d'Inca i del grup 2». Si vols «de Palma o d'Inca, i del grup 2», posa parèntesis: `WHERE (municipi = 'Palma' OR municipi = 'Inca') AND grup_id = 2`.
 
-### 3.2. `LIKE`: cercar dins un text
+### 6.3.2. `LIKE`: cercar dins un text
 
 `LIKE` compara un text amb un **patró**, on `%` vol dir «qualsevol seqüència de caràcters, fins i tot cap» i `_` vol dir «exactament un caràcter»:
 
@@ -169,7 +180,7 @@ SELECT nom, llinatges FROM alumnes WHERE llinatges LIKE '%Vi%';
 !!! info "Majúscules i minúscules"
     Amb la configuració habitual de MySQL i MariaDB, les comparacions de text **no distingeixen** majúscules i minúscules: `'%vi%'` troba el mateix que `'%Vi%'`. Altres SGBD, com PostgreSQL, sí que les distingeixen.
 
-### 3.3. `ORDER BY` i `LIMIT`
+### 6.3.3. `ORDER BY` i `LIMIT`
 
 `ORDER BY` ordena el resultat, de manera ascendent (`ASC`, per defecte) o descendent (`DESC`). Es pot ordenar per diverses columnes: si dues files empaten en la primera, decideix la segona. `LIMIT` retalla el resultat a un nombre de files.
 
@@ -190,7 +201,7 @@ L'ordre de les clàusules és fix:
 SELECT … FROM … WHERE … ORDER BY … LIMIT …;
 ```
 
-!!! example "Exercici 2"
+!!! example "Exercici 6.2"
     1. Alumnes de Palma (nom i llinatges), ordenats per llinatges.
     2. Alumnes de Marratxí o que no tenen correu. Pista: la condició per a «no té correu» és `correu IS NULL`; ho veuràs a l'apartat següent.
     3. Alumnes amb un llinatge que contingui «Vi».
@@ -214,11 +225,11 @@ SELECT … FROM … WHERE … ORDER BY … LIMIT …;
         4. Les notes 9,75 (alumne 3), 9,25 (alumne 1) i 9,00 (alumne 6).
         5. Xavier i Marta.
 
-## 4. Valors nuls i funcions d'agregació
+## 6.4. Valors nuls i funcions d'agregació
 
 > **Vídeo:** [`NULL`](https://youtu.be/OuJerKzV5T0?t=7615) · [`MIN`, `MAX`](https://youtu.be/OuJerKzV5T0?t=7834) · [`COUNT`](https://youtu.be/OuJerKzV5T0?t=8043) · [`SUM`](https://youtu.be/OuJerKzV5T0?t=8128) · [`AVG`](https://youtu.be/OuJerKzV5T0?t=8293)
 
-### 4.1. `NULL`: el valor que falta
+### 6.4.1. `NULL`: el valor que falta
 
 `NULL` indica que **no hi ha cap valor**: no és zero, ni un text buit, sinó «desconegut» o «no aplicable». A la base de dades `institut`, el Dani i el Hug no tenen correu, i el Joan no té grup.
 
@@ -229,7 +240,7 @@ SELECT nom FROM alumnes WHERE correu IS NULL;      -- correcte
 SELECT nom FROM alumnes WHERE correu = NULL;       -- incorrecte: no retorna cap fila
 ```
 
-### 4.2. Funcions d'agregació
+### 6.4.2. Funcions d'agregació
 
 Les **funcions d'agregació** resumeixen moltes files en un sol valor:
 
@@ -249,7 +260,7 @@ SELECT COUNT(*) FROM alumnes WHERE municipi = 'Palma';
 !!! info "Les funcions d'agregació ignoren els `NULL`"
     `SELECT COUNT(*), COUNT(correu), COUNT(grup_id) FROM alumnes;` retorna 10, 8 i 9: hi ha 10 alumnes, però només 8 tenen correu i 9 tenen grup. Amb `AVG` passa el mateix: la mitjana es calcula només amb els valors que existeixen.
 
-!!! example "Exercici 3"
+!!! example "Exercici 6.3"
     1. Nom dels alumnes que no tenen grup assignat.
     2. Quantes notes hi ha a la taula `notes`, i quina és la nota més alta, la més baixa i la mitjana?
     3. Quants alumnes són de Palma?
@@ -266,7 +277,7 @@ SELECT COUNT(*) FROM alumnes WHERE municipi = 'Palma';
 
         1. Joan. 2. 17 notes; la més alta és 9,75, la més baixa 3,50 i la mitjana, 6,926471. 3. Cinc. 4. 18 hores. 5. `COUNT(correu)` no compta els dos alumnes que tenen el correu a `NULL`; `COUNT(*)` compta totes les files.
 
-## 5. Més eines per filtrar i presentar
+## 6.5. Més eines per filtrar i presentar
 
 > **Vídeo:** [`IN`](https://youtu.be/OuJerKzV5T0?t=8335) · [`BETWEEN`](https://youtu.be/OuJerKzV5T0?t=8559) · [àlies](https://youtu.be/OuJerKzV5T0?t=8667) · [`CONCAT`](https://youtu.be/OuJerKzV5T0?t=8826)
 
@@ -291,7 +302,7 @@ Les dates s'escriuen entre cometes i en format **any-mes-dia**: `'2009-12-31'`.
 !!! tip "Algunes funcions útils"
     MySQL té moltes funcions per treballar amb els valors. Aquestes són de les més útils: `UPPER(text)` i `LOWER(text)` (majúscules i minúscules), `CHAR_LENGTH(text)` (nombre de caràcters; `LENGTH` compta bytes i dona un resultat més gran amb lletres accentuades), `ROUND(nombre, decimals)` (arrodonir), `YEAR(data)` i `MONTH(data)` (any i mes d'una data) i `CURDATE()` (la data d'avui).
 
-!!! example "Exercici 4"
+!!! example "Exercici 6.4"
     1. Mostra en una sola columna, anomenada `alumne`, el nom i els llinatges dels alumnes d'Inca, Llucmajor o Calvià, i en una altra el seu municipi.
     2. Alumnes nascuts el 2009, ordenats per data de naixement. Resol-ho de dues maneres: amb `BETWEEN` i amb la funció `YEAR`.
     3. Notes entre 5 i 7, totes dues incloses.
@@ -321,7 +332,7 @@ Les dates s'escriuen entre cometes i en format **any-mes-dia**: `'2009-12-31'`.
         3. Sis notes: 7,00, 5,50, 6,00, 6,25, 5,00 i 6,50. El 5,00 i el 7,00 hi surten perquè `BETWEEN` inclou els extrems.
         4. 6,93.
 
-## 6. Agrupar: `GROUP BY` i `HAVING`
+## 6.6. Agrupar: `GROUP BY` i `HAVING`
 
 > **Vídeo:** [`GROUP BY`](https://youtu.be/OuJerKzV5T0?t=8960) · [`HAVING`](https://youtu.be/OuJerKzV5T0?t=9265)
 
@@ -370,7 +381,7 @@ SELECT … FROM … WHERE … GROUP BY … HAVING … ORDER BY … LIMIT …;
 !!! info "Què es pot posar al `SELECT` quan s'agrupa?"
     Quan hi ha `GROUP BY`, al `SELECT` només hi hauria d'haver les columnes per les quals s'agrupa i funcions d'agregació. Si demanes `SELECT nom, municipi, COUNT(*) … GROUP BY municipi`, quin nom hauria de mostrar, si cada municipi té diversos alumnes? Segons la configuració, MySQL dona error o en tria un a l'atzar.
 
-!!! example "Exercici 5"
+!!! example "Exercici 6.5"
     1. Nombre d'alumnes de cada municipi, de més a menys.
     2. Per a cada alumne (`alumne_id`), la mitjana de les seves notes arrodonida a dos decimals. Mostra només els que tenen una mitjana de 7 o més, de la més alta a la més baixa.
     3. Nombre d'assignatures suspeses (nota inferior a 5) de cada alumne que en té alguna.
@@ -405,7 +416,7 @@ SELECT … FROM … WHERE … GROUP BY … HAVING … ORDER BY … LIMIT …;
 
         Fixa't que a la consulta 3 la condició va a `WHERE` (filtra notes), i a la 2, a `HAVING` (filtra alumnes ja agrupats).
 
-## 7. Resultats condicionals: `CASE` i `IFNULL`
+## 6.7. Resultats condicionals: `CASE` i `IFNULL`
 
 > **Vídeo:** [`CASE`](https://youtu.be/OuJerKzV5T0?t=9486) · [`IFNULL`](https://youtu.be/OuJerKzV5T0?t=10023) · [altres modificadors](https://youtu.be/OuJerKzV5T0?t=10191)
 
@@ -429,7 +440,7 @@ FROM notes;
 SELECT nom, IFNULL(correu, 'sense correu') AS correu FROM alumnes;
 ```
 
-!!! example "Exercici 6"
+!!! example "Exercici 6.6"
     1. Mostra les notes dels alumnes 1, 2 i 4 amb una columna `qualificacio` que digui Insuficient, Suficient, Bé, Notable o Excel·lent.
     2. Mostra el nom i el correu dels alumnes dels grups 2 i 4. Si un alumne no té correu, ha de sortir el text «sense correu».
     3. Per a cada assignatura (`assignatura_id`), mostra quants d'alumnes hi tenen nota, la mitjana arrodonida a dos decimals i quants l'han aprovada. Pista: suma 1 per a cada nota aprovada i 0 per a cada suspesa amb `SUM(CASE … END)`.
@@ -471,11 +482,11 @@ SELECT nom, IFNULL(correu, 'sense correu') AS correu FROM alumnes;
 
         Per què a la primera consulta la condició `nota < 6` dona «Suficient» i no inclou també els suspesos? Perquè el `CASE` s'atura a la primera condició certa: una nota de 4,75 ja ha sortit per `nota < 5`.
 
-## 8. Modificar dades: `INSERT`, `UPDATE` i `DELETE`
+## 6.8. Modificar dades: `INSERT`, `UPDATE` i `DELETE`
 
 > **Vídeo:** [lliçó 11, «Escritura de datos»](https://youtu.be/OuJerKzV5T0?t=10289) · [`INSERT`](https://youtu.be/OuJerKzV5T0?t=10370) · [`UPDATE`](https://youtu.be/OuJerKzV5T0?t=10621) · [`DELETE`](https://youtu.be/OuJerKzV5T0?t=10920)
 
-### 8.1. Inserir
+### 6.8.1. Inserir
 
 ```sql
 INSERT INTO alumnes (nom, llinatges, data_naixement, municipi, grup_id)
@@ -488,7 +499,7 @@ VALUES ('Lluc', 'Cerdà Vives', '2009-10-12', 'Manacor', 2);
 
 L'SGBD comprova les restriccions de la taula: si intentes inserir una nota d'11, un correu repetit o un alumne d'un grup que no existeix, l'operació falla.
 
-### 8.2. Modificar
+### 6.8.2. Modificar
 
 ```sql
 UPDATE alumnes
@@ -496,7 +507,7 @@ SET correu = 'lluc.cerda@exemple.cat', municipi = 'Petra'
 WHERE alumne_id = 11;
 ```
 
-### 8.3. Esborrar
+### 6.8.3. Esborrar
 
 ```sql
 DELETE FROM alumnes WHERE alumne_id = 11;
@@ -510,7 +521,7 @@ DELETE FROM alumnes WHERE alumne_id = 11;
 !!! info "El mode segur de MySQL Workbench"
     Workbench activa per defecte el «mode d'actualització segura» (*safe update mode*), que rebutja els `UPDATE` i els `DELETE` que no filtren per una columna clau. Si et dona aquest error, revisa primer el `WHERE`: sovint t'està salvant d'un error.
 
-!!! example "Exercici 7"
+!!! example "Exercici 6.7"
     Fes aquestes operacions en ordre i comprova el resultat de cada una amb un `SELECT`. Al final, pots tornar a carregar `institut.sql` per recuperar les dades originals.
 
     1. Insereix un alumne nou: Kai Pou Salom, nascut el 3 de febrer de 2010, de Sóller, del grup 4 i sense correu. Quin `alumne_id` li ha assignat el gestor?
@@ -545,15 +556,15 @@ DELETE FROM alumnes WHERE alumne_id = 11;
         DELETE FROM alumnes WHERE alumne_id = 11;
         ```
 
-        1. L'11, perquè n'hi havia deu. Si abans havies provat els exemples de l'apartat 8 o havies inserit i esborrat altres alumnes, el número serà més alt i l'hauràs de canviar a la resta d'instruccions: `AUTO_INCREMENT` no reaprofita els números esborrats.
+        1. L'11, perquè n'hi havia deu. Si abans havies provat els exemples de l'apartat 6.8 o havies inserit i esborrat altres alumnes, el número serà més alt i l'hauràs de canviar a la resta d'instruccions: `AUTO_INCREMENT` no reaprofita els números esborrats.
         4. Error: la restricció `CHECK (nota BETWEEN 0 AND 10)` no ho permet. És integritat de domini.
         5. Error de valor duplicat, perquè el camp `correu` és `UNIQUE`.
         6. El gestor no deixaria esborrar l'alumne mentre tingués notes, perquè les claus foranes de `notes` apuntarien a un alumne inexistent. És integritat referencial.
 
-## 9. Repte
+## 6.9. Repte
 
-!!! example "Repte. L'informe de la tutora"
-    La tutora del 1BA (grup 1) prepara la sessió d'avaluació i et demana unes consultes. Resol cada una amb una sola instrucció SQL, sense mirar els resultats a ull. De moment, treballa amb els identificadors (`alumne_id`, `assignatura_id`); al mòdul següent hi podràs afegir els noms.
+!!! example "Repte 6.1. L'informe de la tutora"
+    La tutora del 1BA (grup 1) prepara la sessió d'avaluació i et demana unes consultes. Resol cada una amb una sola instrucció SQL, sense mirar els resultats a ull. De moment, treballa amb els identificadors (`alumne_id`, `assignatura_id`); a la segona part hi podràs afegir els noms.
 
     1. Llista dels alumnes del grup (`alumne_id`, nom complet en una sola columna i correu), per ordre alfabètic de llinatges.
     2. Quants alumnes del grup tenen el correu registrat?
@@ -603,13 +614,13 @@ DELETE FROM alumnes WHERE alumne_id = 11;
         | 2 | 3 | 5.42 | 6.00 | 4.75 | Revisar |
         | 3 | 2 | 8.88 | 9.75 | 8.00 | Sí |
 
-        A les consultes 3, 4 i 5 hem escrit a mà els identificadors 1, 2 i 3 perquè sabíem quins alumnes són del grup 1. Si el grup canviàs, la consulta deixaria de ser correcta. Al mòdul següent ho resoldràs combinant les taules `alumnes` i `notes`.
+        A les consultes 3, 4 i 5 hem escrit a mà els identificadors 1, 2 i 3 perquè sabíem quins alumnes són del grup 1. Si el grup canviàs, la consulta deixaria de ser correcta. A la segona part ho resoldràs combinant les taules `alumnes` i `notes`.
 
-## 10. Exercicis de repàs
+## 6.10. Exercicis de repàs
 
 Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a més dificultat. Escriu cada consulta abans de mirar la solució i compara el teu resultat amb el que s'hi mostra. Tots es resolen amb una sola taula.
 
-!!! example "Repàs 1. Els grups"
+!!! example "Repàs 6.1. Els grups"
     Mostra el nom i el curs de tots els grups, ordenats pel nom.
 
     ??? success "Solució"
@@ -626,7 +637,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         | 2BA | 2n de Batxillerat |
         | 4EA | 4t d'ESO |
 
-!!! example "Repàs 2. Del més gran al més jove"
+!!! example "Repàs 6.2. Del més gran al més jove"
     Mostra el nom, els llinatges i la data de naixement dels alumnes, del més gran al més jove.
 
     ??? success "Solució"
@@ -653,7 +664,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
 
         El més gran és el que va néixer **abans**: per això l'ordre és ascendent.
 
-!!! example "Repàs 3. Fora de Palma"
+!!! example "Repàs 6.3. Fora de Palma"
     Mostra el nom i el municipi dels alumnes que no són de Palma, ordenats per municipi i, dins cada municipi, per nom.
 
     ??? success "Solució"
@@ -674,7 +685,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         | Biel | Marratxí |
         | Hug | Marratxí |
 
-!!! example "Repàs 4. Llinatges que comencen per F o per B"
+!!! example "Repàs 6.4. Llinatges que comencen per F o per B"
     Mostra el nom i els llinatges dels alumnes el primer llinatge dels quals comença per F o per B.
 
     ??? success "Solució"
@@ -692,7 +703,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         | Hug | Bennàssar Vich |
         | Irene | Fiol Torres |
 
-!!! example "Repàs 5. Noms de quatre lletres"
+!!! example "Repàs 6.5. Noms de quatre lletres"
     Mostra els noms d'alumne que tenen exactament quatre lletres. Resol-ho amb `LIKE`.
 
     ??? success "Solució"
@@ -711,7 +722,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
 
         Cada guió baix representa exactament un caràcter. També es pot fer amb `WHERE CHAR_LENGTH(nom) = 4`.
 
-!!! example "Repàs 6. Assignatures de quatre hores"
+!!! example "Repàs 6.6. Assignatures de quatre hores"
     Mostra, per ordre alfabètic, el nom de les assignatures que tenen 4 hores setmanals.
 
     ??? success "Solució"
@@ -727,7 +738,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         | Programació i Tractament de Dades I |
         | Programació i Tractament de Dades II |
 
-!!! example "Repàs 7. L'alumne més jove"
+!!! example "Repàs 6.7. L'alumne més jove"
     Mostra el nom, els llinatges i la data de naixement de l'alumne més jove, amb `ORDER BY` i `LIMIT`.
 
     ??? success "Solució"
@@ -744,7 +755,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         | --- | --- | --- |
         | Irene | Fiol Torres | 2010-06-11 |
 
-!!! example "Repàs 8. Les cinc notes més baixes"
+!!! example "Repàs 6.8. Les cinc notes més baixes"
     Mostra les cinc notes més baixes de la taula `notes`, de la més baixa a la més alta.
 
     ??? success "Solució"
@@ -762,7 +773,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         | 4 | 3 | 5.00 |
         | 2 | 2 | 5.50 |
 
-!!! example "Repàs 9. Nascuts a partir del juliol"
+!!! example "Repàs 6.9. Nascuts a partir del juliol"
     Mostra el nom i la data de naixement dels alumnes nascuts entre el juliol i el desembre, de qualsevol any.
 
     ??? success "Solució"
@@ -782,7 +793,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         | Carla | 2009-11-23 |
         | Dani | 2008-12-30 |
 
-!!! example "Repàs 10. Dues condicions"
+!!! example "Repàs 6.10. Dues condicions"
     Mostra el nom, la data de naixement i el `grup_id` dels alumnes dels grups 1 o 2 que varen néixer el 2009.
 
     ??? success "Solució"
@@ -803,7 +814,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
 
         Si ho escrius amb `OR`, calen parèntesis: `(grup_id = 1 OR grup_id = 2) AND …`.
 
-!!! example "Repàs 11. Quants tenen correu?"
+!!! example "Repàs 6.11. Quants tenen correu?"
     Amb una sola consulta, mostra quants alumnes hi ha, quants tenen correu i quants no en tenen.
 
     ??? success "Solució"
@@ -820,7 +831,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         | --- | --- | --- |
         | 10 | 8 | 2 |
 
-!!! example "Repàs 12. Quants municipis diferents?"
+!!! example "Repàs 6.12. Quants municipis diferents?"
     Mostra de quants municipis diferents són els alumnes. Pista: `DISTINCT` també es pot posar dins `COUNT()`.
 
     ??? success "Solució"
@@ -834,7 +845,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         | --- |
         | 5 |
 
-!!! example "Repàs 13. Les notes de PTD I"
+!!! example "Repàs 6.13. Les notes de PTD I"
     Mostra quantes notes hi ha de l'assignatura 1 i quina n'és la mitjana (amb dos decimals), la més alta i la més baixa.
 
     ??? success "Solució"
@@ -853,7 +864,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         | --- | --- | --- | --- |
         | 5 | 7.35 | 9.75 | 4.75 |
 
-!!! example "Repàs 14. LLINATGES, Nom"
+!!! example "Repàs 6.14. LLINATGES, Nom"
     Mostra una sola columna, anomenada `alumne`, amb el format `FERRER PONS, Aina`, ordenada alfabèticament.
 
     ??? success "Solució"
@@ -878,7 +889,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         | SASTRE PUJOL, Gemma |
         | VIDAL BAUZÀ, Carla |
 
-!!! example "Repàs 15. Quants d'anys fan el 2026?"
+!!! example "Repàs 6.15. Quants d'anys fan el 2026?"
     Mostra el nom de cada alumne i els anys que compleix durant el 2026, del més jove al més gran.
 
     ??? success "Solució"
@@ -903,7 +914,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         | Fèlix | 18 |
         | Gemma | 18 |
 
-!!! example "Repàs 16. Notes per alumne"
+!!! example "Repàs 6.16. Notes per alumne"
     Mostra, per a cada `alumne_id`, quantes notes té, de més a menys.
 
     ??? success "Solució"
@@ -930,7 +941,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
 
         L'alumne 10 no hi surt perquè no té cap fila a la taula `notes`.
 
-!!! example "Repàs 17. Alumnes per grup"
+!!! example "Repàs 6.17. Alumnes per grup"
     Mostra quants alumnes té cada `grup_id`. Què passa amb l'alumne que no té grup?
 
     ??? success "Solució"
@@ -952,7 +963,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
 
         `GROUP BY` forma un grup amb totes les files que tenen `NULL`: per això apareix una fila amb `grup_id` nul i un alumne.
 
-!!! example "Repàs 18. La diferència de notes"
+!!! example "Repàs 6.18. La diferència de notes"
     Per a cada assignatura (`assignatura_id`), mostra la nota més alta, la més baixa i la diferència entre totes dues.
 
     ??? success "Solució"
@@ -975,7 +986,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         | 4 | 9.00 | 4.25 | 4.75 |
         | 5 | 8.25 | 6.50 | 1.75 |
 
-!!! example "Repàs 19. Assignatures amb més de tres notes"
+!!! example "Repàs 6.19. Assignatures amb més de tres notes"
     Mostra el `assignatura_id` i el nombre de notes de les assignatures que en tenen més de tres.
 
     ??? success "Solució"
@@ -994,7 +1005,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         | 2 | 4 |
         | 3 | 4 |
 
-!!! example "Repàs 20. Departaments amb més d'un professor"
+!!! example "Repàs 6.20. Departaments amb més d'un professor"
     Mostra els departaments que tenen més d'un professor, i quants en tenen.
 
     ??? success "Solució"
@@ -1011,7 +1022,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         | --- | --- |
         | Tecnologia | 2 |
 
-!!! example "Repàs 21. Mitjana dels aprovats"
+!!! example "Repàs 6.21. Mitjana dels aprovats"
     Per a cada assignatura, calcula la mitjana (amb dos decimals) **només de les notes aprovades**.
 
     ??? success "Solució"
@@ -1034,7 +1045,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
 
         La condició filtra **files** abans d'agrupar: per això va a `WHERE` i no a `HAVING`.
 
-!!! example "Repàs 22. Assignatures llargues i curtes"
+!!! example "Repàs 6.22. Assignatures llargues i curtes"
     Mostra el nom de cada assignatura i una columna `tipus` que digui «Llarga» si té 4 hores setmanals o més i «Curta» si en té menys.
 
     ??? success "Solució"
@@ -1054,7 +1065,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         | Programació i Tractament de Dades II | Llarga |
         | Tecnologia | Curta |
 
-!!! example "Repàs 23. Quantes notes de cada qualificació?"
+!!! example "Repàs 6.23. Quantes notes de cada qualificació?"
     Mostra quantes notes hi ha de cada qualificació: Insuficient (menys de 5), Aprovat (de 5 a menys de 7), Notable (de 7 a menys de 9) i Excel·lent (9 o més).
 
     ??? success "Solució"
@@ -1082,7 +1093,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
 
         MySQL i MariaDB permeten agrupar per l'àlies d'una columna calculada. L'`ORDER BY MIN(nota)` ordena les qualificacions de la més baixa a la més alta.
 
-!!! example "Repàs 24. Sense professor"
+!!! example "Repàs 6.24. Sense professor"
     Mostra el nom de cada assignatura i el `professor_id`. Si no té professor assignat, ha de sortir un 0.
 
     ??? success "Solució"
@@ -1100,7 +1111,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         | Programació i Tractament de Dades II | 4 |
         | Tecnologia | 0 |
 
-!!! example "Repàs 25. Troba l'error"
+!!! example "Repàs 6.25. Troba l'error"
     Aquestes tres consultes estan malament: una no retorna el que s'espera i les altres dues donen error. Explica per què i corregeix-les.
 
     ```sql
@@ -1124,7 +1135,7 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
         2. Les funcions d'agregació no es poden fer servir a `WHERE`; els grups es filtren amb `HAVING`.
         3. L'ordre de les clàusules és fix: `WHERE` va abans d'`ORDER BY`.
 
-!!! example "Repàs 26. Altes, canvis i baixes"
+!!! example "Repàs 6.26. Altes, canvis i baixes"
     Fes aquestes operacions, en ordre, i comprova'n el resultat. Després, torna a carregar `institut.sql`.
 
     1. Afegeix el grup `2BB`, de 2n de Batxillerat.
@@ -1155,4 +1166,4 @@ Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a
 ---
 
 !!! quote "Fonts"
-    Mòdul elaborat a partir del curs en vídeo [«Hello SQL»](https://youtu.be/OuJerKzV5T0) de Brais Moure (MoureDev), al qual s'enllaça per lliçons, i del seu repositori de codi [mouredev/hello-sql](https://github.com/mouredev/hello-sql) ([llicència Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)). Canvis respecte del repositori: no se'n reprodueix el codi literalment; els exemples s'han reescrit per a la base de dades `institut`, amb comentaris en català, i la taula `users` del fitxer `hello_mysql.sql` és una reconstrucció pròpia. Les opcions d'instal·lació amb XAMPP i phpMyAdmin segueixen la proposta del [«Tema 4. Bases de datos relacionales»](https://lopegonzalez.es/eso-y-bachillerato/programacion-y-computacion-2o-bachillerato/tema-4-bases-de-datos-relacionales/) de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Són propis: la base de dades `institut`, les explicacions, els exercicis, el repte i totes les solucions, provades amb MariaDB.
+    Unitat elaborada a partir del curs en vídeo [«Hello SQL»](https://youtu.be/OuJerKzV5T0) de Brais Moure (MoureDev), al qual s'enllaça per lliçons, i del seu repositori de codi [mouredev/hello-sql](https://github.com/mouredev/hello-sql) ([llicència Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)). Canvis respecte del repositori: no se'n reprodueix el codi literalment; els exemples s'han reescrit per a la base de dades `institut`, amb comentaris en català, i la taula `users` del fitxer `hello_mysql.sql` és una reconstrucció pròpia. Les opcions d'instal·lació amb XAMPP i phpMyAdmin segueixen la proposta del [«Tema 4. Bases de datos relacionales»](https://lopegonzalez.es/eso-y-bachillerato/programacion-y-computacion-2o-bachillerato/tema-4-bases-de-datos-relacionales/) de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Són propis: la base de dades `institut`, les explicacions, els exercicis, el repte i totes les solucions, provades amb MariaDB.

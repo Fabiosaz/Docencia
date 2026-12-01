@@ -1,19 +1,19 @@
-# SQL: taules i dades relacionades
+# Unitat 6. SQL (II): taules i dades relacionades
 
-Al mòdul anterior vas consultar i modificar les dades d'una base de dades que ja existia, i sempre d'una taula cada vegada. En aquest mòdul fas les dues passes que falten: **crear l'estructura** d'una base de dades (taules, restriccions i relacions) a partir d'un disseny, i **combinar dades de diverses taules** en una sola consulta amb `JOIN`.
+A la [primera part](u6-sql-consultes.md) vas consultar i modificar les dades d'una base de dades que ja existia, i sempre d'una taula cada vegada. En aquesta segona part fas les dues passes que falten: **crear l'estructura** d'una base de dades (taules, restriccions i relacions) a partir d'un disseny, i **combinar dades de diverses taules** en una sola consulta amb `JOIN`.
 
-| Fitxa del mòdul | |
+| Fitxa de la unitat (part II) | |
 | --- | --- |
 | **Nivell** | PTD II |
-| **Requisits previs** | [Fonaments i disseny](fonaments.md) i [SQL: consultar i modificar dades](sql.md) |
-| **Vídeo** | [Curs «Hello SQL» de MoureDev](https://youtu.be/OuJerKzV5T0), lliçons 12 a 17 (unes 2 hores) |
+| **Requisits previs** | [Unitat 5](../materials/bd/fonaments.md) i [primera part d'aquesta unitat](u6-sql-consultes.md) |
+| **Vídeo** | [Curs «Hello SQL» de MoureDev](https://youtu.be/OuJerKzV5T0), lliçons 12, 13 i 15 a 17 (unes 2 hores). La 14, sobre els tipus de relació, és de la unitat 5 |
 | **Durada orientativa** | 8-10 sessions |
 | **Relació amb el currículum** | PTD II, criteris d'avaluació 3.1 (restriccions d'integritat associades a les claus) i 3.2 (crear les taules amb el llenguatge de definició de dades; consultes combinades de diverses taules). Sabers: DDL |
 
 !!! tip "Abans de començar"
-    Fes servir la base de dades `institut` del mòdul anterior ([`institut.sql`](fitxers/institut.sql)). Si l'has modificada, torna-la a carregar per partir de les dades originals: els resultats de les solucions corresponen a aquestes dades.
+    Fes servir la base de dades `institut` de la primera part ([`institut.sql`](fitxers/institut.sql)). Si l'has modificada, torna-la a carregar per partir de les dades originals: els resultats de les solucions corresponen a aquestes dades.
 
-## 1. Crear i esborrar bases de dades
+## 6.11. Crear i esborrar bases de dades
 
 > **Vídeo:** [`CREATE DATABASE`](https://youtu.be/OuJerKzV5T0?t=11064) · [`DROP DATABASE`](https://youtu.be/OuJerKzV5T0?t=11180)
 
@@ -36,7 +36,7 @@ CREATE DATABASE IF NOT EXISTS biblioteca;
 !!! info "Les eines gràfiques també escriuen SQL"
     phpMyAdmin i MySQL Workbench permeten crear bases de dades i taules amb formularis i botons. Per darrere, però, generen les mateixes instruccions SQL que aprendràs aquí, i normalment te les mostren abans d'executar-les. Saber escriure-les et permet entendre què fa l'eina i guardar l'estructura en un fitxer `.sql` per tornar-la a crear quan vulguis, com fa [`institut.sql`](fitxers/institut.sql).
 
-## 2. Crear taules
+## 6.12. Crear taules
 
 > **Vídeo:** [`CREATE TABLE`](https://youtu.be/OuJerKzV5T0?t=11292) · [`NOT NULL`](https://youtu.be/OuJerKzV5T0?t=11619) · [`UNIQUE`](https://youtu.be/OuJerKzV5T0?t=11787) · [`PRIMARY KEY`](https://youtu.be/OuJerKzV5T0?t=11911) · [`CHECK`](https://youtu.be/OuJerKzV5T0?t=12121) · [`DEFAULT`](https://youtu.be/OuJerKzV5T0?t=12243) · [`AUTO_INCREMENT`](https://youtu.be/OuJerKzV5T0?t=12362) · [`DROP TABLE`](https://youtu.be/OuJerKzV5T0?t=12412)
 
@@ -55,7 +55,7 @@ CREATE TABLE alumnes (
 );
 ```
 
-Les restriccions són la manera de fer complir, dins la base de dades, les regles d'integritat que vas estudiar al [mòdul de fonaments](fonaments.md#5-integritat-de-les-dades):
+Les restriccions són la manera de fer complir, dins la base de dades, les regles d'integritat que vas estudiar a la [unitat 5](../materials/bd/fonaments.md#5-integritat-de-les-dades):
 
 | Restricció | Què obliga | Exemple |
 | --- | --- | --- |
@@ -92,7 +92,7 @@ Per veure l'estructura d'una taula ja creada:
 DESCRIBE alumnes;
 ```
 
-!!! example "Exercici 1. Detecta els errors"
+!!! example "Exercici 6.8. Detecta els errors"
     Aquesta instrucció vol crear una taula de llibres, però té quatre problemes de disseny o de sintaxi. Troba'ls i corregeix-los.
 
     ```sql
@@ -126,7 +126,7 @@ DESCRIBE alumnes;
 
         L'ISBN és `VARCHAR` i no `INT` perquè pot dur guions i perquè no s'hi fan operacions matemàtiques. El mateix passa amb els telèfons o els codis postals: si un número no serveix per calcular, se sol guardar com a text.
 
-## 3. Modificar taules: `ALTER TABLE`
+## 6.13. Modificar taules: `ALTER TABLE`
 
 > **Vídeo:** [`ALTER TABLE`](https://youtu.be/OuJerKzV5T0?t=12461) · [`ADD`](https://youtu.be/OuJerKzV5T0?t=12578) · [`RENAME COLUMN`](https://youtu.be/OuJerKzV5T0?t=12624) · [`MODIFY COLUMN`](https://youtu.be/OuJerKzV5T0?t=12675) · [`DROP COLUMN`](https://youtu.be/OuJerKzV5T0?t=12712)
 
@@ -146,8 +146,8 @@ ALTER TABLE grups
 ADD CONSTRAINT fk_grups_tutor FOREIGN KEY (tutor_id) REFERENCES professors(professor_id);
 ```
 
-!!! example "Exercici 2. El tutor de cada grup"
-    Al mòdul de fonaments vas veure que el tutor depèn del grup, no de l'alumne, i que per complir la tercera forma normal s'ha de guardar a la taula `grups`. Fes-ho ara a la base de dades `institut`:
+!!! example "Exercici 6.9. El tutor de cada grup"
+    A la unitat 5 vas veure que el tutor depèn del grup, no de l'alumne, i que per complir la tercera forma normal s'ha de guardar a la taula `grups`. Fes-ho ara a la base de dades `institut`:
 
     1. Afegeix a `grups` la columna `tutor_id`. Cada professor pot ser tutor d'un sol grup.
     2. Converteix-la en clau forana que apunti a `professors`.
@@ -171,18 +171,18 @@ ADD CONSTRAINT fk_grups_tutor FOREIGN KEY (tutor_id) REFERENCES professors(profe
 
         El `UNIQUE` fa que la relació sigui **1:1**: sense ell, un professor podria ser tutor de diversos grups i seria una relació 1:N. El primer intent falla per valor duplicat, i el segon, perquè no existeix el professor 9 (integritat referencial).
 
-        Pots continuar fent servir la base de dades amb aquesta columna nova: els exercicis següents no hi depenen, excepte el 5.
+        Pots continuar fent servir la base de dades amb aquesta columna nova: els exercicis següents no hi depenen, excepte el 6.12.
 
-## 4. Relacions entre taules
+## 6.14. Relacions entre taules
 
 > **Vídeo:** [lliçó 15, «Creación de tablas relacionadas»](https://youtu.be/OuJerKzV5T0?t=13428) · [taules 1:1](https://youtu.be/OuJerKzV5T0?t=13490) · [1:N](https://youtu.be/OuJerKzV5T0?t=13732) · [N:M](https://youtu.be/OuJerKzV5T0?t=14313) · [lliçó 16, «Almacenamiento de datos relacionados»](https://youtu.be/OuJerKzV5T0?t=14635)
 
-Al [mòdul de fonaments](fonaments.md#44-del-diagrama-e-r-al-model-relacional) vas aprendre a passar cada tipus de relació al model relacional. En SQL, queda així:
+A la [unitat 5](../materials/bd/fonaments.md#44-del-diagrama-e-r-al-model-relacional) vas aprendre a passar cada tipus de relació al model relacional. En SQL, queda així:
 
 | Relació | Com es crea | A l'institut |
 | --- | --- | --- |
 | **1:N** | Clau forana a la taula del costat N | `alumnes.grup_id` → `grups` |
-| **1:1** | Clau forana **amb `UNIQUE`** a una de les dues taules | `grups.tutor_id` → `professors` (exercici 2) |
+| **1:1** | Clau forana **amb `UNIQUE`** a una de les dues taules | `grups.tutor_id` → `professors` (exercici 6.9) |
 | **N:M** | Taula intermèdia amb dues claus foranes; la clau primària sol ser la parella | `notes` (alumne_id, assignatura_id) |
 
 !!! warning "Una relació 1:1 necessita `UNIQUE`"
@@ -193,8 +193,8 @@ Al [mòdul de fonaments](fonaments.md#44-del-diagrama-e-r-al-model-relacional) v
 
 Quan s'**insereixen** dades relacionades, primer van les files a les quals s'apunta i després les que apunten: primer el grup, després els alumnes del grup; primer l'alumne i l'assignatura, després la nota.
 
-!!! example "Exercici 3. Crea la base de dades de la biblioteca"
-    Al repte del mòdul de fonaments vas dissenyar la base de dades de la biblioteca de l'institut. Ara crea-la en SQL i omple-la amb unes quantes dades de prova. Si no vas fer aquell repte, mira'n abans la solució al [mòdul de fonaments](fonaments.md#7-repte).
+!!! example "Exercici 6.10. Crea la base de dades de la biblioteca"
+    Al repte de la unitat 5 vas dissenyar la base de dades de la biblioteca de l'institut. Ara crea-la en SQL i omple-la amb unes quantes dades de prova. Si no vas fer aquell repte, mira'n abans la solució a la [unitat 5](../materials/bd/fonaments.md#7-repte).
 
     1. Escriu un script que esborri la base de dades `biblioteca` si existeix, la torni a crear i hi creï totes les taules amb les seves restriccions.
     2. Insereix almenys tres autors, tres llibres (un d'ells amb tres exemplars), tres usuaris i cinc préstecs, alguns ja retornats i d'altres no.
@@ -288,15 +288,15 @@ Quan s'**insereixen** dades relacionades, primer van les files a les quals s'apu
         - **Llibre i exemplar són entitats diferents**: el llibre és l'obra (títol, autors, ISBN) i l'exemplar és cada còpia física que es pot prestar. Si hi hagués una sola taula, el títol i els autors es repetirien per a cada còpia.
         - Un préstec **pendent** és el que té `data_retorn` a `NULL`.
         - `DEFAULT (CURRENT_DATE)`, amb parèntesis, posa la data del dia. Funciona amb MariaDB i amb MySQL 8.0.13 o posterior.
-        - La regla «màxim tres llibres alhora» **no** es pot imposar només amb `CHECK`, perquè depèn d'altres files de la taula. Es controla des de l'aplicació o amb un *trigger*, que veuràs al mòdul d'SQL avançat.
+        - La regla «màxim tres llibres alhora» **no** es pot imposar només amb `CHECK`, perquè depèn d'altres files de la taula. Es controla des de l'aplicació o amb un *trigger*, que veuràs a la [unitat 8](../materials/bd/sql-avancat.md).
 
-## 5. Consultar dades relacionades: `JOIN`
+## 6.15. Consultar dades relacionades: `JOIN`
 
 > **Vídeo:** [lliçó 17, «Consulta de datos relacionados»](https://youtu.be/OuJerKzV5T0?t=16013) · [`INNER JOIN`](https://youtu.be/OuJerKzV5T0?t=16101) · [`LEFT JOIN`](https://youtu.be/OuJerKzV5T0?t=17045) · [`RIGHT JOIN`](https://youtu.be/OuJerKzV5T0?t=17399)
 
 Les dades normalitzades estan repartides en diverses taules: la taula `notes` només té números. Per veure el nom de l'alumne i el de l'assignatura al costat de cada nota, s'han de **combinar** les taules. Això ho fa `JOIN`.
 
-### 5.1. `INNER JOIN`
+### 6.15.1. `INNER JOIN`
 
 `JOIN` (o `INNER JOIN`, que és el mateix) combina cada fila d'una taula amb les files de l'altra que compleixen la condició indicada a `ON`. Normalment, la condició és que la clau forana d'una coincideixi amb la clau primària de l'altra:
 
@@ -329,7 +329,7 @@ JOIN assignatures s ON n.assignatura_id = s.assignatura_id;
 !!! warning "No t'oblidis de l'`ON`"
     Sense la condició `ON`, MySQL combina **cada** fila d'una taula amb **totes** les de l'altra (producte cartesià). `alumnes JOIN grups` sense `ON` retorna 10 × 4 = 40 files, la majoria sense sentit. El vídeo mostra aquest error a l'inici de la lliçó d'`INNER JOIN`.
 
-### 5.2. `LEFT JOIN` i `RIGHT JOIN`
+### 6.15.2. `LEFT JOIN` i `RIGHT JOIN`
 
 `LEFT JOIN` retorna **totes** les files de la taula de l'esquerra (la del `FROM`), tant si tenen parella a l'altra taula com si no. Quan no en tenen, les columnes de l'altra taula surten a `NULL`:
 
@@ -365,7 +365,7 @@ Ara surten els deu alumnes, i el Joan apareix amb el grup a `NULL`.
     WHERE n.alumne_id IS NULL;
     ```
 
-!!! example "Exercici 4"
+!!! example "Exercici 6.11"
     1. Llista de totes les assignatures amb el nom complet del professor que les imparteix. Han de sortir també les que no tenen professor.
     2. Alumnes que no tenen cap nota.
     3. Notes dels alumnes del grup 1BA, amb el nom complet de l'alumne i el nom de l'assignatura, ordenades per llinatges i, dins cada alumne, de la nota més alta a la més baixa. Filtra pel nom del grup, `'1BA'`, no pel seu identificador.
@@ -407,7 +407,7 @@ Ara surten els deu alumnes, i el Joan apareix amb el grup a `NULL`.
         3. Vuit notes: tres de l'Aina, tres d'en Biel i dues de la Carla.
         4. Carla (9,75), Aina (8,50), Elena (7,50), Dani (6,25) i Biel (4,75), totes de Programació i Tractament de Dades I.
 
-### 5.3. `JOIN` amb `GROUP BY`
+### 6.15.3. `JOIN` amb `GROUP BY`
 
 Els `JOIN` es combinen amb tot el que ja saps: `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`… Primer es combinen les taules i després s'agrupa el resultat:
 
@@ -428,11 +428,11 @@ ORDER BY mitjana DESC;
 | 2BA | 2 | 6.63 |
 | 1BB | 5 | 6.20 |
 
-!!! example "Exercici 5"
+!!! example "Exercici 6.12"
     1. Nombre d'alumnes de cada grup, pel nom del grup.
     2. Nombre de notes i nota mitjana (arrodonida a dos decimals) per departament del professor.
     3. Nom complet dels alumnes que tenen alguna assignatura suspesa i quantes en tenen.
-    4. Nom complet dels alumnes de Palma i nom complet del seu tutor (necessites la columna `tutor_id` de l'exercici 2). Per què no hi surt la Irene, que és de Palma?
+    4. Nom complet dels alumnes de Palma i nom complet del seu tutor (necessites la columna `tutor_id` de l'exercici 6.9). Per què no hi surt la Irene, que és de Palma?
 
     ??? success "Solució"
         ```sql
@@ -470,7 +470,7 @@ ORDER BY mitjana DESC;
         3. Biel Mas Riera, Dani Oliver Serra i Gemma Sastre Pujol, amb una cadascun. S'agrupa per `alumne_id` i no només pel nom perquè dos alumnes es podrien dir igual.
         4. Aina i Carla (tutora Marta Coll), Elena (Pere Llull) i Gemma (Xavier Ramon). La Irene és del 4EA, que no té tutor: l'`INNER JOIN` amb `professors` la descarta. Amb `LEFT JOIN professors` hi sortiria amb el tutor a `NULL`.
 
-## 6. Unir resultats: `UNION`
+## 6.16. Unir resultats: `UNION`
 
 > **Vídeo:** [`UNION`](https://youtu.be/OuJerKzV5T0?t=17536)
 
@@ -488,10 +488,10 @@ SELECT nom, llinatges, 'Professor' FROM professors WHERE departament = 'Tecnolog
 !!! info "`FULL JOIN` amb `UNION`"
     Alguns SGBD tenen `FULL JOIN`, que retorna totes les files de les dues taules, tenguin parella o no. MySQL i MariaDB no en tenen, i per això el vídeo l'obté unint un `LEFT JOIN` i un `RIGHT JOIN` amb `UNION`.
 
-## 7. Repte
+## 6.17. Repte
 
-!!! example "Repte. Consultes per a la biblioteca"
-    Sobre la base de dades `biblioteca` que vas crear a l'exercici 3, escriu les consultes que necessitaria la bibliotecària:
+!!! example "Repte 6.2. Consultes per a la biblioteca"
+    Sobre la base de dades `biblioteca` que vas crear a l'exercici 6.10, escriu les consultes que necessitaria la bibliotecària:
 
     1. Quants d'exemplars hi ha de cada llibre (títol i nombre d'exemplars)?
     2. Quins préstecs estan pendents de retornar? Mostra el nom complet de l'usuari, el títol del llibre i la data del préstec, del més antic al més recent.
@@ -499,7 +499,7 @@ SELECT nom, llinatges, 'Professor' FROM professors WHERE departament = 'Tecnolog
     4. Quins usuaris podrien endur-se un altre llibre, tenint en compte la norma dels tres llibres alhora?
     5. Quins llibres no s'han prestat mai?
 
-    Els resultats depenen de les dades que hagis inserit. Si fas servir les de la solució de l'exercici 3, comprova que els teus resultats coincideixen amb els de la solució.
+    Els resultats depenen de les dades que hagis inserit. Si fas servir les de la solució de l'exercici 6.10, comprova que els teus resultats coincideixen amb els de la solució.
 
     ??? success "Solució"
         ```sql
@@ -540,7 +540,7 @@ SELECT nom, llinatges, 'Professor' FROM professors WHERE departament = 'Tecnolog
         HAVING COUNT(p.prestec_id) = 0;
         ```
 
-        Amb les dades de la solució de l'exercici 3:
+        Amb les dades de la solució de l'exercici 6.10:
 
         1. *La plaça del Diamant*: 3; *Mort de dama*: 1; *Nosaltres, els valencians*: 1.
         2. Aina Ferrer Pons, *Mort de dama*, 2026-10-20; Marta Coll Ripoll, *La plaça del Diamant*, 2026-10-22; i Biel Mas Riera, *La plaça del Diamant*, amb la data del dia que vas inserir el préstec.
@@ -549,11 +549,11 @@ SELECT nom, llinatges, 'Professor' FROM professors WHERE departament = 'Tecnolog
 
         A les consultes 3 i 4, la condició `p.data_retorn IS NULL` va dins l'`ON` i no al `WHERE`. La diferència es nota amb un usuari que **ha retornat tots els seus llibres**: amb la condició a l'`ON`, surt amb 0 pendents; amb la condició al `WHERE`, desapareix del resultat, perquè el `WHERE` s'aplica després del `LEFT JOIN` i descarta totes les seves files, que tenen data de retorn. Prova-ho: insereix un usuari nou amb un sol préstec ja retornat i compara les dues versions.
 
-## 8. Exercicis de repàs
+## 6.18. Exercicis de repàs
 
 Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, agrupacions sobre diverses taules i creació de taules relacionades. Parteix de les dades originals de `institut.sql`.
 
-!!! example "Repàs 1. Alumnes amb el seu grup"
+!!! example "Repàs 6.27. Alumnes amb el seu grup"
     Mostra el nom i els llinatges de cada alumne amb el nom i el curs del seu grup, ordenats pel nom del grup i pels llinatges.
 
     ??? success "Solució"
@@ -580,7 +580,7 @@ Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, a
 
         Hi surten nou alumnes: en Joan no té grup i l'`INNER JOIN` el descarta.
 
-!!! example "Repàs 2. Tots els alumnes, tenguin grup o no"
+!!! example "Repàs 6.28. Tots els alumnes, tenguin grup o no"
     Repeteix la consulta anterior de manera que hi surtin tots els alumnes. Per als que no tenen grup, ha de sortir el text «Sense grup».
 
     ??? success "Solució"
@@ -606,7 +606,7 @@ Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, a
         | Gemma | Sastre Pujol | 2BA |
         | Carla | Vidal Bauzà | 1BA |
 
-!!! example "Repàs 3. Qui imparteix cada assignatura?"
+!!! example "Repàs 6.29. Qui imparteix cada assignatura?"
     Mostra el nom de cada assignatura amb el nom complet i el departament del professor que la imparteix. Han de sortir totes les assignatures.
 
     ??? success "Solució"
@@ -630,7 +630,7 @@ Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, a
 
         `CONCAT` retorna `NULL` si algun dels seus trossos és `NULL`; per això el professor de Tecnologia surt nul.
 
-!!! example "Repàs 4. Les cinc millors notes"
+!!! example "Repàs 6.30. Les cinc millors notes"
     Mostra les cinc notes més altes, amb el nom complet de l'alumne i el nom de l'assignatura.
 
     ??? success "Solució"
@@ -653,7 +653,7 @@ Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, a
         | Elena Garcia Ramis | Llengua Catalana i Literatura I | 8.75 |
         | Aina Ferrer Pons | Programació i Tractament de Dades I | 8.50 |
 
-!!! example "Repàs 5. Les notes de l'Aina"
+!!! example "Repàs 6.31. Les notes de l'Aina"
     Mostra les notes de l'alumna Aina Ferrer Pons, amb el nom de cada assignatura. Filtra pel nom i els llinatges, no per l'identificador.
 
     ??? success "Solució"
@@ -673,7 +673,7 @@ Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, a
         | Matemàtiques I | 7.00 |
         | Llengua Catalana i Literatura I | 9.25 |
 
-!!! example "Repàs 6. Assignatures suspeses"
+!!! example "Repàs 6.32. Assignatures suspeses"
     Mostra el nom complet de l'alumne, el nom de l'assignatura i la nota de totes les notes inferiors a 5.
 
     ??? success "Solució"
@@ -694,7 +694,7 @@ Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, a
         | Gemma Sastre Pujol | Programació i Tractament de Dades II | 4.25 |
         | Biel Mas Riera | Programació i Tractament de Dades I | 4.75 |
 
-!!! example "Repàs 7. La mitjana de cada alumne"
+!!! example "Repàs 6.33. La mitjana de cada alumne"
     Mostra el nom complet de **tots** els alumnes amb el nombre de notes que tenen i la seva mitjana amb dos decimals, de la més alta a la més baixa.
 
     ??? success "Solució"
@@ -725,7 +725,7 @@ Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, a
 
         En Joan no té notes: `COUNT(n.nota)` dona 0 i `AVG` dona `NULL`. Si s'hagués escrit `COUNT(*)`, li comptaria una nota, perquè el `LEFT JOIN` li crea una fila.
 
-!!! example "Repàs 8. La mitjana de cada assignatura"
+!!! example "Repàs 6.34. La mitjana de cada assignatura"
     Mostra el nom de cada assignatura, quants alumnes hi tenen nota i la mitjana amb dos decimals, de la més alta a la més baixa.
 
     ??? success "Solució"
@@ -749,7 +749,7 @@ Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, a
         | Programació i Tractament de Dades II | 2 | 6.63 |
         | Matemàtiques I | 4 | 6.00 |
 
-!!! example "Repàs 9. Alumnes per curs"
+!!! example "Repàs 6.35. Alumnes per curs"
     Mostra quants alumnes hi ha a cada curs (no a cada grup).
 
     ??? success "Solució"
@@ -768,7 +768,7 @@ Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, a
         | 2n de Batxillerat | 2 |
         | 4t d'ESO | 2 |
 
-!!! example "Repàs 10. Notes posades per cada professor"
+!!! example "Repàs 6.36. Notes posades per cada professor"
     Mostra el nom complet de cada professor, quantes notes ha posat i la mitjana d'aquestes notes amb dos decimals.
 
     ??? success "Solució"
@@ -791,7 +791,7 @@ Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, a
         | Laura Bonnín Font | 4 | 7.25 |
         | Xavier Ramon Alzina | 2 | 6.63 |
 
-!!! example "Repàs 11. Els millors de 1r de Batxillerat"
+!!! example "Repàs 6.37. Els millors de 1r de Batxillerat"
     Mostra el nom complet i la mitjana dels alumnes de 1r de Batxillerat que tenen una mitjana de 7 o més.
 
     ??? success "Solució"
@@ -816,7 +816,7 @@ Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, a
 
         El curs es filtra amb `WHERE` (és una condició sobre les files) i la mitjana, amb `HAVING` (és una condició sobre els grups).
 
-!!! example "Repàs 12. El resum de cada grup"
+!!! example "Repàs 6.38. El resum de cada grup"
     Per a cada grup, mostra'n el nom, la nota mitjana amb dos decimals, la nota més alta i el nombre de notes suspeses.
 
     ??? success "Solució"
@@ -840,7 +840,7 @@ Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, a
         | 2BA | 6.63 | 9.00 | 1 |
         | 4EA | 7.38 | 8.25 | 0 |
 
-!!! example "Repàs 13. Notables del departament de Tecnologia"
+!!! example "Repàs 6.39. Notables del departament de Tecnologia"
     Mostra el nom de l'alumne, el de l'assignatura i la nota de les notes de 8 o més posades per professors del departament de Tecnologia.
 
     ??? success "Solució"
@@ -864,7 +864,7 @@ Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, a
 
         La nota de la Irene a l'assignatura Tecnologia (8,25) no hi surt: aquesta assignatura no té professor assignat.
 
-!!! example "Repàs 14. El directori del centre"
+!!! example "Repàs 6.40. El directori del centre"
     Amb `UNION`, fes una llista única de totes les persones del centre amb el nom, els llinatges i una columna `rol` que digui «Alumne» o «Professor», ordenada pels llinatges.
 
     ??? success "Solució"
@@ -894,7 +894,7 @@ Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, a
 
         L'`ORDER BY` final ordena el resultat de tota la unió.
 
-!!! example "Repàs 15. Troba l'error"
+!!! example "Repàs 6.41. Troba l'error"
     Explica què falla en cada consulta i corregeix-la.
 
     ```sql
@@ -925,7 +925,7 @@ Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, a
         2. Les dues taules tenen una columna `nom`: s'ha d'indicar de quina taula és, `a.nom` o `g.nom`.
         3. Per a en Joan, `g.curs` és `NULL`, i la comparació `NULL <> '4t d''ESO'` no és vertadera: el `WHERE` desfà l'efecte del `LEFT JOIN`. S'hi ha d'afegir `OR g.curs IS NULL`. Fixa't també que, dins un text, l'apòstrof s'escriu dues vegades: `'4t d''ESO'`.
 
-!!! example "Repàs 16. Una taula nova: les aules"
+!!! example "Repàs 6.42. Una taula nova: les aules"
     L'institut vol guardar a quina aula fa classe cada grup.
 
     1. Crea la taula `aules`, amb un identificador automàtic, un nom obligatori i que no es pugui repetir, una capacitat que ha de ser positiva i que per defecte és 30, i la planta.
@@ -969,7 +969,7 @@ Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, a
 
         Com que diversos grups podrien compartir aula en hores diferents, la relació és 1:N i la clau forana no du `UNIQUE`. Torna a carregar `institut.sql` abans de continuar.
 
-!!! example "Repàs 17. Una relació N:M: les activitats extraescolars"
+!!! example "Repàs 6.43. Una relació N:M: les activitats extraescolars"
     Els alumnes es poden apuntar a diverses activitats extraescolars, i cada activitat té molts alumnes.
 
     1. Crea la taula `activitats` (identificador automàtic i nom obligatori) i la taula intermèdia `inscripcions`, amb les claus foranes i una clau primària que impedeixi apuntar dues vegades el mateix alumne a la mateixa activitat.
@@ -1012,4 +1012,4 @@ Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, a
 ---
 
 !!! quote "Fonts"
-    Mòdul elaborat a partir del curs en vídeo [«Hello SQL»](https://youtu.be/OuJerKzV5T0) de Brais Moure (MoureDev), al qual s'enllaça per lliçons, i del seu repositori de codi [mouredev/hello-sql](https://github.com/mouredev/hello-sql) ([llicència Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)). Canvis respecte del repositori: no se'n reprodueix el codi literalment; els exemples s'han reescrit per a les bases de dades `institut` i `biblioteca`, amb comentaris en català, i s'hi afegeixen observacions sobre la relació 1:1 i les claus redundants. Són propis: les explicacions, la base de dades `biblioteca`, els exercicis, el repte i totes les solucions, provades amb MariaDB.
+    Unitat elaborada a partir del curs en vídeo [«Hello SQL»](https://youtu.be/OuJerKzV5T0) de Brais Moure (MoureDev), al qual s'enllaça per lliçons, i del seu repositori de codi [mouredev/hello-sql](https://github.com/mouredev/hello-sql) ([llicència Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)). Canvis respecte del repositori: no se'n reprodueix el codi literalment; els exemples s'han reescrit per a les bases de dades `institut` i `biblioteca`, amb comentaris en català, i s'hi afegeixen observacions sobre la relació 1:1 i les claus redundants. Són propis: les explicacions, la base de dades `biblioteca`, els exercicis, el repte i totes les solucions, provades amb MariaDB.

@@ -2,7 +2,7 @@
 
 Aprofundim en la programació amb **Python** i ens endinsam en el tractament de dades.
 
-<div class="grid cards unitats pendents" markdown>
+<div class="grid cards unitats" markdown>
 
 -   :material-sync: Unitat 1 · en preparació
 
@@ -34,11 +34,12 @@ Aprofundim en la programació amb **Python** i ens endinsam en el tractament de 
 
     
 
--   :material-database-search-outline: Unitat 6 · en preparació
+-   :material-database-search-outline: Unitat 6
 
-    SQL
+    [SQL](u6-sql-consultes.md)
 
-    
+    Consultar i modificar dades, crear taules i combinar-les amb `JOIN`. En dues parts, amb el curs «Hello SQL» de MoureDev.
+
 
 -   :material-file-delimited-outline: Unitat 7 · en preparació
 

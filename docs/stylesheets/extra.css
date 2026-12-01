@@ -192,3 +192,7 @@ body[data-md-color-scheme="slate"] .md-typeset .grid.cards.materies > ul > li:nt
 /* Xips de la portada en fila */
 .md-typeset .hero ul.hero__xips { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0; padding: 0; list-style: none; }
 .md-typeset .hero ul.hero__xips li { margin: 0; padding: 0; list-style: none; }
+
+/* Targetes d'unitat encara sense pàgina (sense enllaç) */
+.md-typeset .grid.cards.unitats > ul > li:not(:has(a)) { opacity: .65; border-left-style: dashed; }
+.md-typeset .grid.cards.unitats > ul > li:not(:has(a)):hover { transform: none; box-shadow: none; }

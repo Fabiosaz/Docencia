@@ -1,6 +1,6 @@
 # Bases de dades relacionals: fonaments i disseny
 
-Les aplicacions que fas servir cada dia (la xarxa social, la plataforma de l'institut, el joc en línia) guarden milions de dades i les consulten en mil·lisegons. Ho fan amb **bases de dades**. En aquest mòdul aprendràs com s'organitzen les dades en una base de dades relacional i, sobretot, a **dissenyar-ne una** abans d'escriure cap línia de codi. Al mòdul de [SQL](sql.md) aprendràs a crear-la i consultar-la.
+Les aplicacions que fas servir cada dia (la xarxa social, la plataforma de l'institut, el joc en línia) guarden milions de dades i les consulten en mil·lisegons. Ho fan amb **bases de dades**. En aquest mòdul aprendràs com s'organitzen les dades en una base de dades relacional i, sobretot, a **dissenyar-ne una** abans d'escriure cap línia de codi. Al mòdul de [SQL](../../ptd2/u6-sql-consultes.md) aprendràs a crear-la i consultar-la.
 
 | Fitxa del mòdul | |
 | --- | --- |
@@ -15,7 +15,7 @@ Les aplicacions que fas servir cada dia (la xarxa social, la plataforma de l'ins
 
 ## El curs en vídeo
 
-Aquest mòdul i els tres següents ([SQL: consultar i modificar dades](sql.md), [SQL: taules i dades relacionades](sql-taules.md) i [SQL avançat i accés des de Python](sql-avancat.md)) segueixen el curs «Hello SQL» de Brais Moure (MoureDev), un curs des de zero d'unes set hores. Les primeres lliçons, fins al minut 45 aproximadament, corresponen a aquest mòdul.
+Aquest mòdul, la unitat 6 de PTD II ([SQL: consultar i modificar dades](../../ptd2/u6-sql-consultes.md) i [SQL: taules i dades relacionades](../../ptd2/u6-sql-taules.md)) i el mòdul [SQL avançat i accés des de Python](sql-avancat.md) segueixen el curs «Hello SQL» de Brais Moure (MoureDev), un curs des de zero d'unes set hores. Les primeres lliçons, fins al minut 45 aproximadament, corresponen a aquest mòdul.
 
 <div class="video">
 <iframe src="https://www.youtube-nocookie.com/embed/OuJerKzV5T0" title="Curs «Hello SQL» de MoureDev" loading="lazy" allowfullscreen></iframe>
@@ -24,8 +24,8 @@ Aquest mòdul i els tres següents ([SQL: consultar i modificar dades](sql.md), 
 | Mòdul | Lliçons del vídeo |
 | --- | --- |
 | Fonaments i disseny (aquest) | 1 a 3 i 14 |
-| [SQL: consultar i modificar dades](sql.md) | 4 a 11 |
-| [SQL: taules i dades relacionades](sql-taules.md) | 12 a 17 |
+| Unitat 6 de PTD II, part I: [consultar i modificar dades](../../ptd2/u6-sql-consultes.md) | 4 a 11 |
+| Unitat 6 de PTD II, part II: [taules i dades relacionades](../../ptd2/u6-sql-taules.md) | 12, 13 i 15 a 17 |
 | [SQL avançat i accés des de Python](sql-avancat.md) | 18 a 22 |
 
 ## 1. Dades, informació i bases de dades
@@ -264,7 +264,7 @@ El resultat s'escriu així, amb la clau primària subratllada (o marcada amb PK)
 - **assignatures** (<u>assignatura_id</u>, nom, hores_setmana, *professor_id* → professors)
 - **notes** (<u>*alumne_id* → alumnes, *assignatura_id* → assignatures</u>, nota)
 
-Aquesta és, precisament, la base de dades `institut` amb què faràs els exercicis de SQL: [`institut.sql`](fitxers/institut.sql).
+Aquesta és, precisament, la base de dades `institut` amb què faràs els exercicis de SQL: [`institut.sql`](../../ptd2/fitxers/institut.sql).
 
 !!! example "Exercici 2. Quina cardinalitat?"
     Indica la cardinalitat de cada relació i com la passaries al model relacional:
@@ -455,7 +455,7 @@ El tutor no depèn de l'alumne, sinó del **grup**: `alumne_id` → `grup` → `
     4. Comprova que compleix la 3FN.
     5. Quina regla no es pot garantir només amb el disseny de les taules? Com es podria controlar?
 
-    Al mòdul [SQL: taules i dades relacionades](sql-taules.md) crearàs aquesta base de dades.
+    A la [unitat 6 de PTD II](../../ptd2/u6-sql-taules.md) crearàs aquesta base de dades.
 
     ??? success "Solució orientativa"
         **Entitats**: autor, llibre, exemplar (cada còpia física), usuari i préstec.
