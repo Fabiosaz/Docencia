@@ -16,12 +16,6 @@ Mòduls independents que encara no estan col·locats a cap matèria. Cada mòdul
 
     PTD I, PTD II (itinerari) · Digitalització
 
--   :material-relation-one-to-many: Bases de dades
-
-    [Bases de dades relacionals: fonaments i disseny](bd/fonaments.md)
-
-    PTD II
-
 -   :material-database-cog-outline: Bases de dades
 
     [SQL avançat i accés des de Python](bd/sql-avancat.md)
@@ -36,4 +30,4 @@ Mòduls independents que encara no estan col·locats a cap matèria. Cada mòdul
 
 </div>
 
-Els mòduls de SQL ja s'han col·locat com a [unitat 6 de PTD II](../ptd2/u6-sql-consultes.md). El de fonaments, la unitat 6 i el d'SQL avançat formen una seqüència que segueix el curs en vídeo [«Hello SQL»](https://youtu.be/OuJerKzV5T0) de MoureDev. El de NoSQL només necessita el de fonaments.
+Els mòduls de fonaments i de SQL ja s'han col·locat com a unitats [5](../ptd2/u5-model-er.md) i [6](../ptd2/u6-sql-consultes.md) de PTD II. Les unitats 5 i 6 i el mòdul d'SQL avançat formen una seqüència que segueix el curs en vídeo [«Hello SQL»](https://youtu.be/OuJerKzV5T0) de MoureDev. El de NoSQL només necessita la unitat 5.

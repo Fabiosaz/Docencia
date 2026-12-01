@@ -9,7 +9,7 @@ Les unitats segueixen dos cursos en vídeo de Brais Moure (MoureDev). Cada unita
 | Curs | Unitats |
 | --- | --- |
 | [«Curso de Java y POO desde cero»](https://youtu.be/JOAqpdM36wI), d'unes nou hores | 1 a 4 |
-| [«Hello SQL»](https://youtu.be/OuJerKzV5T0) | 6 |
+| [«Hello SQL»](https://youtu.be/OuJerKzV5T0) | 5 i 6 |
 
 <div class="video">
 <iframe src="https://www.youtube-nocookie.com/embed/JOAqpdM36wI" title="Curs de Java i POO de MoureDev" loading="lazy" allowfullscreen></iframe>
@@ -53,11 +53,11 @@ Les lliçons 74 i 75 («Extras») es fan servir on cal: la lectura de teclat amb
 
     Herència, polimorfisme, abstracció i composició; a la [part II](u4-poo-excepcions.md), excepcions i depuració.
 
--   :material-relation-many-to-many: Unitat 5 · en preparació
+-   :material-relation-many-to-many: Unitat 5
 
-    Model entitat-relació i normalització
+    [Model entitat-relació i normalització](u5-model-er.md)
 
-    
+    Model relacional, claus, diagrames E-R, integritat i formes normals.
 
 -   :material-database-search-outline: Unitat 6
 

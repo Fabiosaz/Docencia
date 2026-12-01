@@ -5,7 +5,7 @@ A la [primera part](u6-sql-consultes.md) vas consultar i modificar les dades d'u
 | Fitxa de la unitat (part II) | |
 | --- | --- |
 | **Nivell** | PTD II |
-| **Requisits previs** | [Unitat 5](../materials/bd/fonaments.md) i [primera part d'aquesta unitat](u6-sql-consultes.md) |
+| **Requisits previs** | [Unitat 5](u5-model-er.md) i [primera part d'aquesta unitat](u6-sql-consultes.md) |
 | **Vídeo** | [Curs «Hello SQL» de MoureDev](https://youtu.be/OuJerKzV5T0), lliçons 12, 13 i 15 a 17 (unes 2 hores). La 14, sobre els tipus de relació, és de la unitat 5 |
 | **Durada orientativa** | 8-10 sessions |
 | **Relació amb el currículum** | PTD II, criteris d'avaluació 3.1 (restriccions d'integritat associades a les claus) i 3.2 (crear les taules amb el llenguatge de definició de dades; consultes combinades de diverses taules). Sabers: DDL |
@@ -55,7 +55,7 @@ CREATE TABLE alumnes (
 );
 ```
 
-Les restriccions són la manera de fer complir, dins la base de dades, les regles d'integritat que vas estudiar a la [unitat 5](../materials/bd/fonaments.md#5-integritat-de-les-dades):
+Les restriccions són la manera de fer complir, dins la base de dades, les regles d'integritat que vas estudiar a la [unitat 5](u5-model-er.md#55-integritat-de-les-dades):
 
 | Restricció | Què obliga | Exemple |
 | --- | --- | --- |
@@ -177,7 +177,7 @@ ADD CONSTRAINT fk_grups_tutor FOREIGN KEY (tutor_id) REFERENCES professors(profe
 
 > **Vídeo:** [lliçó 15, «Creación de tablas relacionadas»](https://youtu.be/OuJerKzV5T0?t=13428) · [taules 1:1](https://youtu.be/OuJerKzV5T0?t=13490) · [1:N](https://youtu.be/OuJerKzV5T0?t=13732) · [N:M](https://youtu.be/OuJerKzV5T0?t=14313) · [lliçó 16, «Almacenamiento de datos relacionados»](https://youtu.be/OuJerKzV5T0?t=14635)
 
-A la [unitat 5](../materials/bd/fonaments.md#44-del-diagrama-e-r-al-model-relacional) vas aprendre a passar cada tipus de relació al model relacional. En SQL, queda així:
+A la [unitat 5](u5-model-er.md#544-del-diagrama-e-r-al-model-relacional) vas aprendre a passar cada tipus de relació al model relacional. En SQL, queda així:
 
 | Relació | Com es crea | A l'institut |
 | --- | --- | --- |
@@ -194,7 +194,7 @@ A la [unitat 5](../materials/bd/fonaments.md#44-del-diagrama-e-r-al-model-relaci
 Quan s'**insereixen** dades relacionades, primer van les files a les quals s'apunta i després les que apunten: primer el grup, després els alumnes del grup; primer l'alumne i l'assignatura, després la nota.
 
 !!! example "Exercici 6.10. Crea la base de dades de la biblioteca"
-    Al repte de la unitat 5 vas dissenyar la base de dades de la biblioteca de l'institut. Ara crea-la en SQL i omple-la amb unes quantes dades de prova. Si no vas fer aquell repte, mira'n abans la solució a la [unitat 5](../materials/bd/fonaments.md#7-repte).
+    Al repte de la unitat 5 vas dissenyar la base de dades de la biblioteca de l'institut. Ara crea-la en SQL i omple-la amb unes quantes dades de prova. Si no vas fer aquell repte, mira'n abans la solució a la [unitat 5](u5-model-er.md#57-repte).
 
     1. Escriu un script que esborri la base de dades `biblioteca` si existeix, la torni a crear i hi creï totes les taules amb les seves restriccions.
     2. Insereix almenys tres autors, tres llibres (un d'ells amb tres exemplars), tres usuaris i cinc préstecs, alguns ja retornats i d'altres no.

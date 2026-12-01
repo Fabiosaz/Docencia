@@ -126,6 +126,7 @@ nav:
       - "Unitat 3. POO I: classes i encapsulació": ptd2/u3-poo-classes.md
       - "Unitat 4. POO II (I): herència i polimorfisme": ptd2/u4-poo-herencia.md
       - "Unitat 4. POO II (II): excepcions i depuració": ptd2/u4-poo-excepcions.md
+      - "Unitat 5. Model entitat-relació i normalització": ptd2/u5-model-er.md
       - "Unitat 6. SQL (I): consultar i modificar dades": ptd2/u6-sql-consultes.md
       - "Unitat 6. SQL (II): taules i dades relacionades": ptd2/u6-sql-taules.md
   - Sobre aquesta web: sobre.md

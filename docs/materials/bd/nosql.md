@@ -5,7 +5,7 @@ Les bases de dades relacionals funcionen molt bé quan saps per endavant quines 
 | Fitxa del mòdul | |
 | --- | --- |
 | **Nivell** | PTD II |
-| **Requisits previs** | [Fonaments i disseny](fonaments.md). Per a l'apartat 3, Python: llistes, diccionaris i fitxers |
+| **Requisits previs** | [Unitat 5 de PTD II, Model entitat-relació i normalització](../../ptd2/u5-model-er.md). Per a l'apartat 3, Python: llistes, diccionaris i fitxers |
 | **Vídeo** | No n'hi ha cap d'associat. El curs «Hello SQL» de MoureDev només tracta bases de dades relacionals |
 | **Durada orientativa** | 6-8 sessions |
 | **Relació amb el currículum** | PTD II, competència específica 3 («utilitzar les bases de dades i els diferents repositoris com a fonts de dades») i criteri d'avaluació 3.3 (formats com CSV i JSON; programes que fan servir fitxers). Sabers: formats d'emmagatzematge d'informació i lectura i escriptura de fitxers. Les bases de dades NoSQL no apareixen explícitament al currículum: són ampliació |

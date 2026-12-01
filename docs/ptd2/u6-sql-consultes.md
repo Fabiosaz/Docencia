@@ -5,7 +5,7 @@
 | Fitxa de la unitat (part I) | |
 | --- | --- |
 | **Nivell** | PTD II |
-| **Requisits previs** | Unitat 5, [Bases de dades relacionals: fonaments i disseny](../materials/bd/fonaments.md), almenys els apartats 1 a 3 |
+| **Requisits previs** | [Unitat 5, Model entitat-relació i normalització](u5-model-er.md), almenys els apartats 5.1 a 5.3 |
 | **Vídeo** | [Curs «Hello SQL» de MoureDev](https://youtu.be/OuJerKzV5T0), lliçons 4 a 11 (unes 2 hores i 15 minuts) |
 | **Durada orientativa** | 8-10 sessions (unes 16-20 tota la unitat) |
 | **Relació amb el currículum** | PTD II, criteri d'avaluació 3.2: realitzar operacions de manipulació de la base de dades (creació, consulta, actualització i eliminació). Sabers: DML i consultes `SELECT` (selecció, filtratge i ordre; operadors de comparació, lògics i aritmètics) |
@@ -17,7 +17,7 @@
 <iframe src="https://www.youtube-nocookie.com/embed/OuJerKzV5T0?start=2752" title="Curs «Hello SQL» de MoureDev, a partir de la lliçó 4" loading="lazy" allowfullscreen></iframe>
 </div>
 
-El vídeo comença a la lliçó 4. Les lliçons 1 a 3 i 14 corresponen a la [unitat 5](../materials/bd/fonaments.md), i les 18 a 22, a la unitat 8.
+El vídeo comença a la lliçó 4. Les lliçons 1 a 3 i 14 corresponen a la [unitat 5](u5-model-er.md), i les 18 a 22, a la unitat 8.
 
 | Part de la unitat | Lliçons del vídeo |
 | --- | --- |
