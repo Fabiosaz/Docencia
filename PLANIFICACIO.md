@@ -146,7 +146,7 @@ Ordre pensat per tenir a punt primer el que s'usa al gener i per fer rotació (D
 
 | # | Matèria | Bloc | Estat |
 | --- | --- | --- | --- |
-| 1 | DIG | **U4 Publicació i difusió**: resum «en poques paraules», vocabulari clau, ≥25 exercicis fàcils amb solució (tria, relaciona, vertader/fals, casos) i pràctica guiada pas a pas | Pendent |
+| 1 | DIG | **U4 Publicació i difusió**: resum «en poques paraules», vocabulari clau, ≥25 exercicis fàcils amb solució (tria, relaciona, vertader/fals, casos) i pràctica guiada pas a pas | **Fet 19-12-2026**: resum, vocabulari (15 termes), esquema SVG propi, 30 exercicis graduats (★/★★/★★★) amb solució i pràctica guiada «La meva recomanació» amb Google Sites + rúbrica de 10 punts |
 | 2 | PTD I | **U5 Iteratives**: ampliar el repàs fins a ≥60 exercicis graduats, incloent-hi traça de bucles i correspondència blocs↔Python (micro:bit) | Pendent |
 | 3 | TEC | **U4 Electrònica digital**: ≥25 exercicis graduats (numeració, taules de veritat, Boole, Karnaugh), comprovats amb Python; pràctica amb simulador | Pendent |
 | 4 | PTD II | **Projecte 2T**: base de dades d'un cas real (E-R → SQL → consultes), lliurables, calendari i rúbrica | Pendent |
@@ -177,6 +177,7 @@ Ordre pensat per tenir a punt primer el que s'usa al gener i per fer rotació (D
 | 29 | DIG | **Neteja**: treure els .mp4 del repositori (substituir per descripció o vídeo de YouTube), revisar fotos de persones i imatges de tercers; exercicis fàcils per a U1-U3 (recuperacions) | Pendent |
 | 30 | PTD I | **Banc d'exàmens 3T** (Docs) | Pendent |
 | 31 | PTD II | NoSQL com a ampliació opcional: decidir si entra a la `nav` | Pendent |
+| 32 | DIG | **U4**: la pàgina encara té 9 captures i fotos de tercers (`img/d4/*.jpg`); afegir-les a la neteja del bloc 29 o substituir-les per esquemes SVG propis | Pendent |
 
 ---
 
@@ -191,6 +192,8 @@ Ordre pensat per tenir a punt primer el que s'usa al gener i per fer rotació (D
 7. **Digitalització (nivell molt baix)**: no es reescriuen les unitats; s'hi afegeix al principi un resum «en poques paraules» i, al final, exercicis fàcils amb solució i una pràctica guiada pas a pas.
 8. **Projectes per trimestre**: PTD I (2T robòtica, 3T aplicació + IA), PTD II (2T base de dades, 3T web amb dades), Tecnologia (2T micro:bit, 3T servei a la comunitat amb IA), Digitalització (2T IA, 3T micro:bit o IA).
 9. **Vídeos i imatges de tercers a Digitalització**: contradiuen CLAUDE.md; es deixen per al bloc 29 perquè no afecten el que s'ha d'impartir primer.
+11. **DIG U4, pràctica amb Google Sites**: s'ha triat perquè és gratuïta, no demana programar i funciona amb el compte de centre. S'ha suposat que l'alumnat té compte de Google de l'institut; si el centre no fa servir Google Workspace, cal canviar l'eina (p. ex. un document compartit o el Moodle del centre). La pràctica no fa publicar res a xarxes socials reals (la difusió és només un pla escrit) i demana no posar noms complets ni fotos de persones.
+12. **DIG, exercicis de nivell baix**: s'hi ha afegit un apartat «Exercicis de repàs» numerat com a 4.6 i la pràctica com a 4.7, seguint la numeració de la unitat. Les opcions de les preguntes de tria es presenten com a llista (a, b, c, d) perquè es llegeixin bé al mòbil.
 10. **`materials/`** és fora de la `nav`: es manté així fins als blocs 16 i 24, que col·loquen SQL avançat i HTML/CSS dins PTD II.
 
 ---
@@ -198,3 +201,4 @@ Ordre pensat per tenir a punt primer el que s'usa al gener i per fer rotació (D
 ## 6. Registre d'execucions
 
 - 2026-12-19: primera execució. Revisió de les quatre matèries, consulta del calendari i creació d'aquest document.
+- 2026-12-19: bloc 1 (DIG U4) publicat. Detectat: imatges de tercers també a U4 (bloc 32).
