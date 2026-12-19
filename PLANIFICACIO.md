@@ -1,0 +1,200 @@
+# Planificació de gener a juny de 2027
+
+Document de treball de la tasca programada que prepara i publica els materials de les quatre matèries. **No es publica** (és fora de `docs/`). Cada execució de la tasca agafa el primer bloc pendent de la [cua](#4-cua-de-blocs-de-feina), fent rotació entre matèries, i el marca com a fet en acabar.
+
+Creat el 19 de desembre de 2026 (primera execució: revisió del contingut, calendari i cua de feina).
+
+---
+
+## 1. Calendari escolar 2026-27 (gener-juny)
+
+!!! warning "Verificació parcial"
+    No s'ha pogut llegir el text de la resolució oficial que fixa el calendari (Resolució del conseller d'Educació i Universitats de 27 de març de 2026, BOIB núm. 41, de 31 de març de 2026): el sumari del BOIB no dona l'enllaç directe al PDF. Les dates següents surten d'una notícia de premsa sobre aquesta resolució i, quan ha estat possible, s'han contrastat amb documents oficials de la Conselleria que la citen. **Cal comprovar-les amb el BOIB abans de fixar dates d'examen.**
+
+| Fet | Data | Font | Estat |
+| --- | --- | --- | --- |
+| Resolució que fixa el calendari | 27-3-2026, BOIB núm. 41 (31-3-2026), modificada per Resolució de 25-6-2026 (BOIB núm. 82, 30-6-2026) | [Sumari BOIB 41](https://intranet.caib.es/eboibfront/pdf/ca/2026/41/sumari/12252) · [BOIB 82](https://intranet.caib.es/eboibfront/pdf/ca/2026/82/1222865) | Oficial |
+| Vacances de Nadal | 23-12-2026 a 6-1-2027 → **tornada dijous 7 de gener** (la tornada és deducció) | [La Voz de Ibiza, 25-3-2026](https://lavozdeibiza.com/actualidad/cuando-empiezan-las-clases-en-baleares-en-2026-calendario-escolar-completo/) | Premsa |
+| Festa escolar unificada | **divendres 26 de febrer de 2027** | [Calendari de vacances del personal ATE 2026-27 (CAIB)](https://www.caib.es/sites/rrhh_educacio/f/561897) i premsa | Oficial |
+| Dia de les Illes Balears | **dilluns 1 de març de 2027** (festa autonòmica fixa) | No llegit a la font; el document ATE remet a l'Acord del Consell de Govern de 13-3-2026 (BOIB núm. 33) | Per verificar |
+| Vacances de Pasqua | **dijous 25 de març a diumenge 4 d'abril de 2027** → tornada dilluns 5 d'abril (Pasqua: 28 de març) | Premsa; coincideix amb la finestra del document ATE (25-3 a 4-4) | Premsa |
+| 1 de maig | Cau en dissabte: no afecta | — | Calculat |
+| Darrer dia de classe de 2n de Batxillerat | **dijous 20 de maig de 2027** (PAU) | Premsa | Premsa |
+| Darrer dia de classe d'ESO i 1r de Batxillerat | **divendres 18 de juny de 2027** | Premsa | Premsa |
+| Dies de lliure disposició | El centre en pot fixar **dos** (no lectius) | Document ATE (punt setè.4 del calendari) | Oficial; **dates de l'IES Son Cladera desconegudes** |
+| Festes locals de Palma | Sant Sebastià, dimecres 20 de gener (habitual a Palma) | No verificat | Per verificar |
+
+### Setmanes lectives
+
+| Set. | Dates | Dies | Observacions |
+| --- | --- | --- | --- |
+| S1 | 7-8 gen | 2 | Tornada de Nadal (dj-dv) |
+| S2 | 11-15 gen | 5 | |
+| S3 | 18-22 gen | 4? | 20 gen Sant Sebastià (per verificar) |
+| S4 | 25-29 gen | 5 | |
+| S5 | 1-5 feb | 5 | |
+| S6 | 8-12 feb | 5 | |
+| S7 | 15-19 feb | 5 | |
+| S8 | 22-26 feb | 4 | 26 feb festa escolar unificada |
+| S9 | 1-5 mar | 4 | 1 mar Dia de les Illes Balears |
+| S10 | 8-12 mar | 5 | |
+| S11 | 15-19 mar | 5 | |
+| S12 | 22-24 mar | 3 | Fi del 2n trimestre (suposat) · vacances del 25-3 al 4-4 |
+| S13 | 5-9 abr | 5 | Inici del 3r trimestre |
+| S14 | 12-16 abr | 5 | |
+| S15 | 19-23 abr | 5 | |
+| S16 | 26-30 abr | 5 | |
+| S17 | 3-7 maig | 5 | |
+| S18 | 10-14 maig | 5 | |
+| S19 | 17-21 maig | 5 | **2n Batx acaba dijous 20** |
+| S20 | 24-28 maig | 5 | |
+| S21 | 31 maig-4 jun | 5 | |
+| S22 | 7-11 jun | 5 | |
+| S23 | 14-18 jun | 5 | Fi de curs ESO i 1r Batx |
+
+Es reserven, a més, els dos dies de lliure disposició (dates desconegudes): cada matèria té una setmana «coixí» per absorbir-los.
+
+---
+
+## 2. Estat actual del contingut (19-12-2026)
+
+| Matèria | Unitats publicades | Exercicis amb solució | Pràctiques / projectes | Observacions |
+| --- | --- | --- | --- | --- |
+| **PTD I** | U1-U11 + projecte final | U1 14 · U2 12 · U3 33 · U4 32 · U5 38 · U6 32 · U7 37 · U8 12 · U9 14 · U10 21 · U11 13 | 7 pràctiques (4 micro:bit, 3 mBot2) amb nivells blocs/Python; 1 projecte (final) | Vídeo MoureDev enllaçat per lliçons. Totes les unitats tenen «Exercicis de repàs», però U1, U2, U8, U9, U11 i U10 en tenen pocs per a «moltíssims». |
+| **PTD II** | U1-U4 (Java/POO, 6 pàgines) · U5 E-R · U6 SQL (2 pàgines) | U1 69 · U2 27 · U3 23 · U4 33 · U5 33 · U6 57 | Cap projecte | U7-U9 «en preparació». HTML, CSS, SQL avançat i NoSQL són a `materials/`, **fora de la `nav`** (mkdocs només en dona un INFO). |
+| **Tecnologia 4t** | U0-U8 + projecte de servei | 4-7 per unitat (49 en total) | 1 projecte (servei a la comunitat) | Pocs exercicis; cap projecte amb micro:bit/mBot2. |
+| **Digitalització 4t** | U1-U7 | **0** | Cap | Unitats llargues i textuals (17-63 KB), pensades per a un nivell mitjà. Moltes imatges de tercers (logos, captures, fotos) i **3 vídeos .mp4 dins el repositori** (U3), contra el que diu CLAUDE.md. Una foto d'una persona pública (U6). |
+
+---
+
+## 3. Temporització setmanal
+
+Supòsits (vegeu [Decisions per revisar](#5-decisions-per-revisar)): PTD I i PTD II, **4 sessions/setmana**; Tecnologia i Digitalització, **3 sessions/setmana**. 2n trimestre: 7-1 a 24-3. 3r trimestre: 5-4 a 18-6 (2n Batx fins al 20-5). Els exàmens són sobretot pràctics (a l'ordinador o al taller) amb una part curta de teoria tipus test.
+
+### 3.1. PTD I (1r Batx) · Python + mBot2/micro:bit · VS Code
+
+Supòsit: al 1r trimestre s'han fet U1-U4 i les pràctiques 1-2.
+
+| Set. | Unitat / contingut | Vídeo MoureDev (Python) | Pràctica |
+| --- | --- | --- | --- |
+| S1-S2 | Repàs U4 · **U5 Iteratives** (`for`, `range`, `while`) | Lliçó 11 | — |
+| S3-S4 | U5 comptadors, acumuladors, bucles niats · repàs | Lliçó 11 | P3 Esquivar obstacles (mBot2) |
+| S5-S6 | **U6 Cadenes** | Lliçó 5 | P5 Missatges xifrats (micro:bit) |
+| S7-S9 | **U7 Llistes, taules, diccionaris, tuples, conjunts** | Lliçons 6-9 | P6 Registre de temperatures |
+| S10-S11 | **Projecte 2T** (mBot2 o micro:bit, blocs↔Python) | — | Projecte |
+| S12 | Examen pràctic 2T + teoria (test) | — | — |
+| S13-S15 | **U10 Funcions i mòduls** | Lliçons 12 i 15 | P4 Seguidor de línia (mBot2) · pràctica nova amb funcions |
+| S16-S17 | **U9 Usabilitat, depuració i excepcions** | Lliçó 14 | P7 Robot gravadora |
+| S18 | **U11 Introducció a les classes** | Lliçó 13 | — |
+| S19 | **U8 Cicle de vida d'un projecte** (base del projecte final) | — | — |
+| S20-S22 | **Projecte 3T**: projecte final (aplicació de terminal) amb ús guiat i declarat de la IA | — | Projecte |
+| S23 | Examen pràctic 3T / recuperacions · presentació de projectes | — | — |
+
+### 3.2. PTD II (2n Batx) · SQL «Hello SQL» + Python + HTML/CSS
+
+Supòsit: al 1r trimestre s'han fet U1-U4 (Java/POO).
+
+| Set. | Unitat / contingut | Vídeo «Hello SQL» | Pràctica |
+| --- | --- | --- | --- |
+| S1-S3 | **U5 Model E-R i normalització** | Lliçons 1-3 i 14 | Exercicis de disseny sobre paper i MySQL Workbench |
+| S4-S6 | **U6 (I) SQL: consultar i modificar** | Lliçons 4-11 | `hello_mysql.sql` · `institut.sql` |
+| S7-S9 | **U6 (II) SQL: taules i `JOIN`** | Lliçons 12, 13, 15-17 | — |
+| S10-S11 | **Projecte 2T**: base de dades d'un cas real (E-R → SQL → consultes) | — | Projecte |
+| S12 | Examen pràctic 2T (SQL) + teoria (test) | — | — |
+| S13-S14 | **U7 Fitxers i formats de dades** amb Python (text, CSV, JSON) | — | — |
+| S15-S16 | **U8 SQL avançat i accés des de Python** (`sqlite3`) | Lliçons 18-22 | — |
+| S17-S18 | **U9 HTML i CSS** (versió condensada) + **Projecte 3T**: Python + SQLite → pàgina HTML/CSS | — | Projecte |
+| S19 | Examen pràctic 3T (dl-dc) · fi de classes dj 20 de maig | — | — |
+
+El 3r trimestre de 2n només té unes 6,5 setmanes (≈ 26 sessions): NoSQL queda com a ampliació opcional.
+
+### 3.3. Tecnologia 4t ESO
+
+Supòsit: al 1r trimestre s'han fet U0-U3.
+
+| Set. | Unitat / contingut | Pràctica |
+| --- | --- | --- |
+| S1-S4 | **U4 Electrònica digital** (numeració, portes, Boole, Karnaugh) | Simulador de portes lògiques |
+| S5-S7 | **U5 Pneumàtica i hidràulica** | Simulació de circuits pneumàtics |
+| S8-S11 | **U6 Control, robòtica i IoT** + **Projecte 2T** amb micro:bit (control i sensors) | Projecte |
+| S12 | Examen 2T (pràctic + teoria) | — |
+| S13-S15 | **U7 Materials i tecnologia sostenible** | — |
+| S16-S17 | **U8 Arquitectura bioclimàtica i transport sostenible** | — |
+| S18-S22 | **Projecte 3T**: servei a la comunitat (amb ús de la IA en la fase d'idees i documentació) | Projecte |
+| S23 | Examen 3T / recuperacions · presentacions | — |
+
+### 3.4. Digitalització 4t ESO (nivell baix)
+
+Supòsit: al 1r trimestre s'han fet U1-U3.
+
+| Set. | Unitat / contingut | Pràctica |
+| --- | --- | --- |
+| S1-S3 | **U4 Publicació i difusió** (versió «en poques paraules» + exercicis fàcils) | Publicar una pàgina senzilla (Google Sites o similar) |
+| S4-S6 | **U5 Seguretat i benestar digital** | Revisar la privacitat del propi mòbil (guió) |
+| S7-S11 | **Projecte 2T amb IA**: campanya de sensibilització sobre seguretat digital creada amb ajuda de la IA | Projecte |
+| S12 | Examen 2T (pràctic + teoria) | — |
+| S13-S16 | **U6 Comerç electrònic** | Comparar una compra en tres botigues (guió) |
+| S17-S19 | **U7 Ciutadania digital crítica** (desinformació, verificació, tràmits) | Verificar notícies i imatges |
+| S20-S22 | **Projecte 3T**: projecte final (micro:bit o IA, a triar) | Projecte |
+| S23 | Examen 3T / recuperacions | — |
+
+---
+
+## 4. Cua de blocs de feina
+
+Ordre pensat per tenir a punt primer el que s'usa al gener i per fer rotació (DIG → PTD I → TEC → PTD II). Cada bloc és factible en una execució. Format dels exercicis nous: graduats (★ bàsic, ★★ mitjà, ★★★ repte), solució a `??? success`, codi executat abans de publicar. Els exàmens van al document privat «Banc d'exàmens · <matèria>» (Claude Docs), mai al repositori.
+
+| # | Matèria | Bloc | Estat |
+| --- | --- | --- | --- |
+| 1 | DIG | **U4 Publicació i difusió**: resum «en poques paraules», vocabulari clau, ≥25 exercicis fàcils amb solució (tria, relaciona, vertader/fals, casos) i pràctica guiada pas a pas | Pendent |
+| 2 | PTD I | **U5 Iteratives**: ampliar el repàs fins a ≥60 exercicis graduats, incloent-hi traça de bucles i correspondència blocs↔Python (micro:bit) | Pendent |
+| 3 | TEC | **U4 Electrònica digital**: ≥25 exercicis graduats (numeració, taules de veritat, Boole, Karnaugh), comprovats amb Python; pràctica amb simulador | Pendent |
+| 4 | PTD II | **Projecte 2T**: base de dades d'un cas real (E-R → SQL → consultes), lliurables, calendari i rúbrica | Pendent |
+| 5 | DIG | **U5 Seguretat i benestar**: resum fàcil, ≥25 exercicis amb solució, pràctica «revisa la privacitat del teu mòbil» | Pendent |
+| 6 | PTD I | **Projecte 2T** amb mBot2 o micro:bit (tres nivells blocs/Python, lliurables, rúbrica) | Pendent |
+| 7 | TEC | **U5 Pneumàtica i hidràulica**: ≥20 exercicis (càlcul de forces, lectura d'esquemes) + pràctica de simulació | Pendent |
+| 8 | PTD II | **U6 SQL**: ≥40 exercicis de repàs nous sobre `institut.sql`, executats amb SQLite/MySQL | Pendent |
+| 9 | DIG | **Projecte 2T amb IA**: campanya de sensibilització (guió pas a pas, ús responsable de la IA, rúbrica senzilla) | Pendent |
+| 10 | PTD I | **U6 Cadenes i U7 Arrays**: ampliar repàs (≥20 nous a cada una) | Pendent |
+| 11 | TEC | **U6 Control i robòtica**: exercicis + **Projecte 2T** amb micro:bit (domòtica o control amb sensors) | Pendent |
+| 12 | PTD II | **U7 Fitxers i formats de dades** (Python: text, CSV, JSON): unitat nova amb molts exercicis | Pendent |
+| 13 | DIG | **U6 Comerç electrònic**: resum fàcil, exercicis amb solució, pràctica de comparació de compres | Pendent |
+| 14 | PTD I | **U10 Funcions**: ampliar repàs + 2 pràctiques noves amb funcions (micro:bit i mBot2) | Pendent |
+| 15 | TEC | **Banc d'exàmens 2T** (Docs) + fitxa de repàs publicable U4-U6 | Pendent |
+| 16 | PTD II | **U8 SQL avançat i accés des de Python**: col·locar `materials/bd/sql-avancat.md` com a unitat 8, adaptar-la i ampliar exercicis | Pendent |
+| 17 | DIG | **U7 Ciutadania digital crítica**: resum fàcil, exercicis, pràctica de verificació | Pendent |
+| 18 | PTD I | **Banc d'exàmens 2T** (Docs): U5-U7, pràctic + test | Pendent |
+| 19 | TEC | **U7 i U8**: ampliar exercicis (≥15 a cada una) | Pendent |
+| 20 | PTD II | **Banc d'exàmens 2T** (Docs): SQL pràctic + test | Pendent |
+| 21 | DIG | **Banc d'exàmens 2T i 3T** (Docs) | Pendent |
+| 22 | PTD I | **U11, U8 i U9**: ampliar repàs (≥15 nous a cada una) | Pendent |
+| 23 | TEC | **Projecte 3T**: adaptar el projecte de servei a la comunitat al calendari, amb ús de la IA i rúbrica | Pendent |
+| 24 | PTD II | **U9 HTML i CSS**: col·locar `materials/web/` a PTD II en versió condensada + **Projecte 3T** (Python + SQLite → HTML/CSS) | Pendent |
+| 25 | DIG | **Projecte 3T** (micro:bit o IA, a triar) | Pendent |
+| 26 | PTD I | **Projecte 3T**: actualitzar el projecte final amb calendari, ús declarat de la IA i rúbrica | Pendent |
+| 27 | TEC | **Banc d'exàmens 3T** (Docs) | Pendent |
+| 28 | PTD II | **Banc d'exàmens 3T** (Docs) + ampliar repàs U3 i U4 (excepcions) | Pendent |
+| 29 | DIG | **Neteja**: treure els .mp4 del repositori (substituir per descripció o vídeo de YouTube), revisar fotos de persones i imatges de tercers; exercicis fàcils per a U1-U3 (recuperacions) | Pendent |
+| 30 | PTD I | **Banc d'exàmens 3T** (Docs) | Pendent |
+| 31 | PTD II | NoSQL com a ampliació opcional: decidir si entra a la `nav` | Pendent |
+
+---
+
+## 5. Decisions per revisar
+
+1. **Calendari**: les dates de Nadal, Pasqua i fi de curs surten de premsa (no s'ha pogut llegir el PDF del BOIB núm. 41). La festa escolar unificada (26-2) i els dos dies de lliure disposició sí que surten d'un document oficial. Falten les dates dels dies de lliure disposició de l'IES Son Cladera i confirmar Sant Sebastià (20-1) i l'1 de març.
+2. **Punt de partida al gener**: s'ha suposat que el 1r trimestre ha cobert PTD I U1-U4, PTD II U1-U4, Tecnologia U0-U3 i Digitalització U1-U3. Si no és així, basta desplaçar les files de la temporització.
+3. **Hores**: PTD I i PTD II a 4 sessions/setmana; Tecnologia i Digitalització a 3.
+4. **Trimestres**: 2T fins al 24-3 (abans de Pasqua); 3T del 5-4 al 18-6 (2n Batx fins al 20-5).
+5. **PTD I, ordre del 3r trimestre**: U10 → U9 → U11 → U8, perquè les funcions fan falta a les pràctiques i la U8 prepara directament el projecte final.
+6. **PTD II, Python al 3r trimestre**: U7 Fitxers (CSV/JSON), U8 SQL des de Python i U9 HTML/CSS. La unitat «Aplicacions en entorns simulats» que hi havia anunciada com a U9 se substitueix per HTML/CSS, que Fabio va demanar, i el projecte 3T ho integra tot (Python llegeix SQLite i genera una web).
+7. **Digitalització (nivell molt baix)**: no es reescriuen les unitats; s'hi afegeix al principi un resum «en poques paraules» i, al final, exercicis fàcils amb solució i una pràctica guiada pas a pas.
+8. **Projectes per trimestre**: PTD I (2T robòtica, 3T aplicació + IA), PTD II (2T base de dades, 3T web amb dades), Tecnologia (2T micro:bit, 3T servei a la comunitat amb IA), Digitalització (2T IA, 3T micro:bit o IA).
+9. **Vídeos i imatges de tercers a Digitalització**: contradiuen CLAUDE.md; es deixen per al bloc 29 perquè no afecten el que s'ha d'impartir primer.
+10. **`materials/`** és fora de la `nav`: es manté així fins als blocs 16 i 24, que col·loquen SQL avançat i HTML/CSS dins PTD II.
+
+---
+
+## 6. Registre d'execucions
+
+- 2026-12-19: primera execució. Revisió de les quatre matèries, consulta del calendari i creació d'aquest document.
