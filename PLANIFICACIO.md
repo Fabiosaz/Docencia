@@ -192,9 +192,9 @@ Ordre pensat per tenir a punt primer el que s'usa al gener i per fer rotació (D
 7. **Digitalització (nivell molt baix)**: no es reescriuen les unitats; s'hi afegeix al principi un resum «en poques paraules» i, al final, exercicis fàcils amb solució i una pràctica guiada pas a pas.
 8. **Projectes per trimestre**: PTD I (2T robòtica, 3T aplicació + IA), PTD II (2T base de dades, 3T web amb dades), Tecnologia (2T micro:bit, 3T servei a la comunitat amb IA), Digitalització (2T IA, 3T micro:bit o IA).
 9. **Vídeos i imatges de tercers a Digitalització**: contradiuen CLAUDE.md; es deixen per al bloc 29 perquè no afecten el que s'ha d'impartir primer.
+10. **`materials/`** és fora de la `nav`: es manté així fins als blocs 16 i 24, que col·loquen SQL avançat i HTML/CSS dins PTD II.
 11. **DIG U4, pràctica amb Google Sites**: s'ha triat perquè és gratuïta, no demana programar i funciona amb el compte de centre. S'ha suposat que l'alumnat té compte de Google de l'institut; si el centre no fa servir Google Workspace, cal canviar l'eina (p. ex. un document compartit o el Moodle del centre). La pràctica no fa publicar res a xarxes socials reals (la difusió és només un pla escrit) i demana no posar noms complets ni fotos de persones.
 12. **DIG, exercicis de nivell baix**: s'hi ha afegit un apartat «Exercicis de repàs» numerat com a 4.6 i la pràctica com a 4.7, seguint la numeració de la unitat. Les opcions de les preguntes de tria es presenten com a llista (a, b, c, d) perquè es llegeixin bé al mòbil.
-10. **`materials/`** és fora de la `nav`: es manté així fins als blocs 16 i 24, que col·loquen SQL avançat i HTML/CSS dins PTD II.
 
 ---
 
