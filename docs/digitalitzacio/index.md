@@ -33,7 +33,7 @@ Aquests blocs es desenvolupen en set unitats:
 
     [Publicació i difusió de continguts](u4-publicacio-i-difusio.md)
 
-    Comunicar, col·laborar, publicar i difondre continguts amb responsabilitat.
+    Comunicar, col·laborar, publicar i difondre continguts amb responsabilitat. 30 exercicis de repàs i pràctica: la teva primera web.
 
 -   :material-shield-lock-outline: Unitat 5 · Bloc 3
 
