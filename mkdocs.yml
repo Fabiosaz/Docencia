@@ -51,6 +51,7 @@ extra_css:
 extra_javascript:
   - javascripts/portes-logiques.js
   - javascripts/conversor-bases.js
+  - javascripts/accessibilitat.js
 
 plugins:
   - search

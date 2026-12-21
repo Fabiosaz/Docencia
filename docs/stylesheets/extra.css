@@ -94,6 +94,7 @@ html[data-materia="sobre"] .md-typeset h1::before { display: none; }
 .md-typeset details.success > summary { background: #16a34a1a; }
 .md-typeset details.success > summary::before { background-color: #16a34a; }
 .md-typeset details.success:not([open]) > summary { color: #15803d; }
+.md-typeset .example details.success:not([open]) > summary { color: #166534; }
 body[data-md-color-scheme="slate"] .md-typeset details.success:not([open]) > summary { color: #4ade80; }
 /* Fonts i atribucions: discretes */
 .md-typeset .admonition.quote { font-size: .68rem; border-color: var(--md-default-fg-color--lighter); }
@@ -170,7 +171,7 @@ body[data-md-color-scheme="slate"] .md-typeset .grid.cards.materies > ul > li:nt
 .md-typeset .grid.cards.unitats > ul > li > p:nth-child(3) { font-size: .7rem; color: var(--md-default-fg-color--light); line-height: 1.5; }
 .md-typeset .grid.cards.unitats .twemoji { width: 1.5rem; height: 1.5rem; padding: .28rem; border-radius: 8px; background: var(--mat-suau); box-sizing: content-box; }
 .md-typeset .grid.cards.unitats .twemoji svg { width: 1.5rem; height: 1.5rem; max-height: none; }
-.md-typeset .grid.cards.unitats.pendents > ul > li { opacity: .65; border-left-style: dashed; }
+.md-typeset .grid.cards.unitats.pendents > ul > li { border-left-style: dashed; }
 .md-typeset .grid.cards.unitats.pendents > ul > li:hover { transform: none; box-shadow: none; }
 
 /* ---------- 9. Detalls ---------- */
@@ -196,7 +197,7 @@ body[data-md-color-scheme="slate"] .md-typeset .grid.cards.materies > ul > li:nt
 .md-typeset .hero ul.hero__xips li { margin: 0; padding: 0; list-style: none; }
 
 /* Targetes d'unitat encara sense pàgina (sense enllaç) */
-.md-typeset .grid.cards.unitats > ul > li:not(:has(a)) { opacity: .65; border-left-style: dashed; }
+.md-typeset .grid.cards.unitats > ul > li:not(:has(a)) { border-left-style: dashed; border-left-color: var(--md-default-fg-color--lighter); background: color-mix(in srgb, var(--md-default-fg-color) 3%, transparent); }
 .md-typeset .grid.cards.unitats > ul > li:not(:has(a)):hover { transform: none; box-shadow: none; }
 
 /* ---------- 10. Aplicacions interactives ---------- */
@@ -286,3 +287,12 @@ body[data-md-color-scheme="slate"] .md-typeset .app-marca { color: #fca5a5; }
 .md-typeset .grid.cards.apps-portada > ul > li { --targeta: var(--c-aplicacions); --md-typeset-a-color: var(--c-aplicacions); --mat-suau: #fdeaee; }
 body[data-md-color-scheme="slate"] .md-typeset .grid.cards.apps-portada > ul > li { --targeta: #fb7185; --md-typeset-a-color: #fb7185; --mat-suau: #be123c38; }
 
+/* ---------- 11. Accessibilitat (contrast i enllaços) ---------- */
+/* Pestanyes: text blanc sencer sobre el color de la matèria; la pestanya activa es marca amb una línia */
+.md-tabs__link { opacity: 1; color: #fff; }
+.md-tabs__item--active .md-tabs__link { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .35em; }
+/* Enllaços dins el text: subratllats, perquè no depenguin només del color */
+.md-typeset :is(p, td, li) > a:not(.md-button, .headerlink), .md-typeset :is(p, td, li) > :is(strong, em) > a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+.md-typeset .grid.cards.unitats > ul > li > p:nth-child(2) a, .md-typeset .grid.cards.materies a, .md-typeset ul.hero__xips > li > a { text-decoration: none; }
+.md-copyright, .md-copyright__highlight { color: var(--md-footer-fg-color--light); }
+.md-typeset table.app-porta__taula caption { white-space: nowrap; }
