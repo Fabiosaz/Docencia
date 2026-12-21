@@ -61,7 +61,7 @@ L'ordre de les lliçons del vídeo no coincideix del tot amb el de les unitats: 
 
     [Estructures iteratives](u5-iteratives.md)
 
-    Bucles `for` i `while`, comptadors, acumuladors i bucles niats.
+    Bucles `for` i `while`, comptadors, acumuladors i bucles niats. Amb un [banc de 46 exercicis més](u5-exercicis.md).
 
 -   :material-format-quote-close: Unitat 6
 

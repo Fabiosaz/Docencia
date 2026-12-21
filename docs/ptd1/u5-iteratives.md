@@ -465,7 +465,7 @@ Els bucles niats seran imprescindibles a la unitat 7 per recórrer taules (llist
 
 ## 5.7. Exercicis de repàs
 
-Més exercicis per practicar tota la unitat, ordenats de menys a més dificultat. Els dos primers es resolen sense ordinador. Abans d'escriure cada programa, decideix si necessites un `for` (saps quantes voltes farà) o un `while` (depèn d'una condició).
+Més exercicis per practicar tota la unitat, ordenats de menys a més dificultat. Si en vols més, el [banc d'exercicis de bucles](u5-exercicis.md) en té 46 de graduats (★, ★★, ★★★), amb traces sense ordinador i exercicis de blocs a Python amb la micro:bit. Els dos primers es resolen sense ordinador. Abans d'escriure cada programa, decideix si necessites un `for` (saps quantes voltes farà) o un `while` (depèn d'una condició).
 
 !!! example "Repàs 5.1. Segueix els bucles"
     Sense executar-los, digues què mostra cada fragment.
