@@ -37,6 +37,12 @@ Projectes tecnològics, electrònica analògica i digital, pneumàtica, control 
 
     Sistemes de numeració, portes lògiques, àlgebra de Boole i mapes de Karnaugh.
 
+-   :material-format-list-checks: Unitat 4 · Exercicis
+
+    [Banc d'exercicis d'electrònica digital](u4-exercicis.md)
+
+    43 exercicis graduats amb solució i una pràctica amb simulador.
+
 -   :material-pipe-valve: Unitat 5
 
     [Pneumàtica i hidràulica](u5-pneumatica-hidraulica.md)

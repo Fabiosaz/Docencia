@@ -271,6 +271,9 @@ Per comprovar els circuits sense muntar-los, pots fer servir aquests simuladors 
 
 ## 4.9. Reptes
 
+!!! tip "Vols practicar més?"
+    Al [banc d'exercicis d'electrònica digital](u4-exercicis.md) hi ha 43 exercicis més, graduats per dificultat i amb solució, i una pràctica per comprovar els circuits en un simulador.
+
 !!! example "Repte 4.1. La caixa forta"
     Una caixa forta té quatre interruptors (A, B, C i D). Només s'obre (S = 1) amb la combinació **A = 1, B = 0, C = 1, D = 1**. A més, un llum d'alarma (L) s'encén si s'activa l'interruptor B, perquè és una trampa. Escriu les funcions S i L, dibuixa el circuit i comprova'l en un simulador.
 
