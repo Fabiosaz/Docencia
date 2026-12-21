@@ -147,7 +147,7 @@ Ordre pensat per tenir a punt primer el que s'usa al gener i per fer rotació (D
 | # | Matèria | Bloc | Estat |
 | --- | --- | --- | --- |
 | 1 | DIG | **U4 Publicació i difusió**: resum «en poques paraules», vocabulari clau, ≥25 exercicis fàcils amb solució (tria, relaciona, vertader/fals, casos) i pràctica guiada pas a pas | **Fet 19-12-2026**: resum, vocabulari (15 termes), esquema SVG propi, 30 exercicis graduats (★/★★/★★★) amb solució i pràctica guiada «La meva recomanació» amb Google Sites + rúbrica de 10 punts |
-| 2 | PTD I | **U5 Iteratives**: ampliar el repàs fins a ≥60 exercicis graduats, incloent-hi traça de bucles i correspondència blocs↔Python (micro:bit) | Pendent |
+| 2 | PTD I | **U5 Iteratives**: ampliar el repàs fins a ≥60 exercicis graduats, incloent-hi traça de bucles i correspondència blocs↔Python (micro:bit) | **Fet 21-12-2026**: pàgina nova «Banc d'exercicis de bucles» (`ptd1/u5-exercicis.md`) amb 46 exercicis graduats ★/★★/★★★ (10 de traça sense ordinador, 8 de `for`, 7 de `while`, 7 de comptadors/`break`, 6 de bucles niats, 8 de blocs↔Python amb micro:bit); la U5 passa de 38 a 84 exercicis. Solucions executades (micro:bit amb simulació de l'API) |
 | 3 | TEC | **U4 Electrònica digital**: ≥25 exercicis graduats (numeració, taules de veritat, Boole, Karnaugh), comprovats amb Python; pràctica amb simulador | Pendent |
 | 4 | PTD II | **Projecte 2T**: base de dades d'un cas real (E-R → SQL → consultes), lliurables, calendari i rúbrica | Pendent |
 | 5 | DIG | **U5 Seguretat i benestar**: resum fàcil, ≥25 exercicis amb solució, pràctica «revisa la privacitat del teu mòbil» | Pendent |
@@ -178,6 +178,7 @@ Ordre pensat per tenir a punt primer el que s'usa al gener i per fer rotació (D
 | 30 | PTD I | **Banc d'exàmens 3T** (Docs) | Pendent |
 | 31 | PTD II | NoSQL com a ampliació opcional: decidir si entra a la `nav` | Pendent |
 | 32 | DIG | **U4**: la pàgina encara té 9 captures i fotos de tercers (`img/d4/*.jpg`); afegir-les a la neteja del bloc 29 o substituir-les per esquemes SVG propis | Pendent |
+| 33 | PTD I | **Comprovar a MakeCode** (amb navegador) els exercicis B5.39-B5.46: que el Python generat pels blocs coincideix amb el publicat (noms `index`, `range`, `IconNames`) | Pendent |
 
 ---
 
@@ -195,6 +196,8 @@ Ordre pensat per tenir a punt primer el que s'usa al gener i per fer rotació (D
 10. **`materials/`** és fora de la `nav`: es manté així fins als blocs 16 i 24, que col·loquen SQL avançat i HTML/CSS dins PTD II.
 11. **DIG U4, pràctica amb Google Sites**: s'ha triat perquè és gratuïta, no demana programar i funciona amb el compte de centre. S'ha suposat que l'alumnat té compte de Google de l'institut; si el centre no fa servir Google Workspace, cal canviar l'eina (p. ex. un document compartit o el Moodle del centre). La pràctica no fa publicar res a xarxes socials reals (la difusió és només un pla escrit) i demana no posar noms complets ni fotos de persones.
 12. **DIG, exercicis de nivell baix**: s'hi ha afegit un apartat «Exercicis de repàs» numerat com a 4.6 i la pràctica com a 4.7, seguint la numeració de la unitat. Les opcions de les preguntes de tria es presenten com a llista (a, b, c, d) perquè es llegeixin bé al mòbil.
+13. **PTD I, bancs d'exercicis en pàgina pròpia**: els exercicis nous de la U5 van a una pàgina separada (`u5-exercicis.md`, a la `nav` just després de la unitat) per no allargar més una unitat que ja fa 31 KB. Es proposa el mateix patró per als blocs 10, 14 i 22 (U6, U7, U10, U8, U9, U11). Numeració B5.n per no confondre'ls amb els «Repàs 5.n» de la unitat.
+14. **PTD I, blocs de MakeCode**: els noms dels blocs s'escriuen en anglès (com a les pràctiques), perquè no s'ha pogut comprovar la traducció catalana de l'editor. Les solucions de micro:bit no s'han provat en una placa ni a MakeCode, sinó amb una simulació de les funcions (vegeu bloc 33).
 
 ---
 
@@ -202,3 +205,4 @@ Ordre pensat per tenir a punt primer el que s'usa al gener i per fer rotació (D
 
 - 2026-12-19: primera execució. Revisió de les quatre matèries, consulta del calendari i creació d'aquest document.
 - 2026-12-19: bloc 1 (DIG U4) publicat. Detectat: imatges de tercers també a U4 (bloc 32).
+- 2026-12-21: bloc 2 (PTD I U5, banc de 46 exercicis) publicat. Afegit el bloc 33 (comprovar els exercicis de micro:bit a MakeCode).
