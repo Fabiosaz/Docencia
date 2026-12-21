@@ -65,6 +65,12 @@ Les lliçons 74 i 75 («Extras») es fan servir on cal: la lectura de teclat amb
 
     Consultar i modificar dades, crear taules i combinar-les amb `JOIN`. En dues parts, amb el curs «Hello SQL» de MoureDev.
 
+-   :material-database-cog-outline: Projecte · 2n trimestre
+
+    [Una base de dades per a un cas real](projecte-2t-base-de-dades.md)
+
+    De l'anàlisi a les consultes: diagrama E-R, script SQL, dades de prova i 15 consultes, amb un exemple resolt i 18 exercicis de preparació.
+
 
 -   :material-file-delimited-outline: Unitat 7 · en preparació
 
