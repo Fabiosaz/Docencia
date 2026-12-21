@@ -13,11 +13,13 @@
   --c-tecnologia: #b45309;
   --c-ptd1: #1d4ed8;
   --c-ptd2: #6d28d9;
+  --c-aplicacions: #be123c;
 }
 html[data-materia="digitalitzacio"] { --mat: #0f766e; --mat-clar: #2dd4bf; --mat-suau: #e3f4f1; --mat-nom: "Digitalització · 4t ESO"; }
 html[data-materia="tecnologia"]     { --mat: #b45309; --mat-clar: #fbbf24; --mat-suau: #fcf1df; --mat-nom: "Tecnologia · 4t ESO"; }
 html[data-materia="ptd1"]           { --mat: #1d4ed8; --mat-clar: #7fb0fb; --mat-suau: #e6eefd; --mat-nom: "PTD I · 1r Batxillerat"; }
 html[data-materia="ptd2"]           { --mat: #6d28d9; --mat-clar: #b39dfa; --mat-suau: #efe9fc; --mat-nom: "PTD II · 2n Batxillerat"; }
+html[data-materia="aplicacions"]    { --mat: #be123c; --mat-clar: #fb7185; --mat-suau: #fdeaee; --mat-nom: "Aplicacions interactives"; }
 html[data-materia="materials"]      { --mat: #475569; --mat-clar: #a5b4c8; --mat-suau: #edf0f4; --mat-nom: "Materials en preparació"; }
 
 html, body[data-md-color-primary="custom"] {
@@ -196,3 +198,91 @@ body[data-md-color-scheme="slate"] .md-typeset .grid.cards.materies > ul > li:nt
 /* Targetes d'unitat encara sense pàgina (sense enllaç) */
 .md-typeset .grid.cards.unitats > ul > li:not(:has(a)) { opacity: .65; border-left-style: dashed; }
 .md-typeset .grid.cards.unitats > ul > li:not(:has(a)):hover { transform: none; box-shadow: none; }
+
+/* ---------- 10. Aplicacions interactives ---------- */
+.md-typeset .app {
+  --app-on: var(--mat); --app-off: #94a3b8; --app-cos: var(--md-default-bg-color);
+  margin: 1.2em 0 1.6em; padding: 1rem 1.1rem 1.2rem; border-radius: 16px;
+  border: 1px solid var(--md-default-fg-color--lightest); border-top: 4px solid var(--md-typeset-a-color);
+  background: color-mix(in srgb, var(--mat-suau) 40%, var(--md-default-bg-color));
+  box-shadow: 0 6px 18px #0000000f;
+}
+body[data-md-color-scheme="slate"] .md-typeset .app { --app-on: var(--mat-clar); --app-off: #64748b; box-shadow: none; }
+.md-typeset .app-meta { font-size: .7rem; color: var(--md-default-fg-color--light); margin: -.4em 0 1.2em; }
+.md-typeset .app-meta p { margin: 0; }
+.md-typeset .app-meta .twemoji { color: var(--md-typeset-a-color); }
+/* Opcions (ràdio) com a píndoles grans, fàcils de tocar */
+.md-typeset .app-opcions { border: 0; margin: 0 0 .9rem; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.md-typeset .app-opcions legend { font-weight: 700; font-size: .72rem; margin-bottom: .4rem; padding: 0; }
+.md-typeset .app-opcions label {
+  position: relative; display: inline-flex; align-items: center; min-height: 2.2rem; padding: 0 .85rem;
+  border-radius: 99px; border: 1.5px solid var(--md-default-fg-color--lighter); cursor: pointer;
+  font-size: .72rem; font-weight: 700; background: var(--md-default-bg-color);
+}
+.md-typeset .app-opcions input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.md-typeset .app-opcions label:has(input:checked) { background: var(--md-typeset-a-color); border-color: var(--md-typeset-a-color); color: var(--md-default-bg-color); }
+.md-typeset .app-opcions label:has(input:focus-visible) { outline: 3px solid var(--md-typeset-a-color); outline-offset: 2px; }
+/* Porta: entrades, símbol i LED */
+.md-typeset .app-porta { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: .8rem; align-items: center; }
+.md-typeset .app-porta__entrades { display: flex; flex-direction: column; gap: .6rem; }
+.md-typeset .app-porta__dibuix svg { display: block; width: 100%; max-width: 20rem; margin: 0 auto; }
+.md-typeset .app-interruptor, .md-typeset .app-botons button {
+  min-height: 2.75rem; padding: .3rem .9rem; border-radius: 12px; cursor: pointer; font: inherit; font-size: .74rem; font-weight: 700;
+  border: 2px solid var(--md-typeset-a-color); color: var(--md-typeset-a-color); background: var(--md-default-bg-color);
+  transition: background-color .15s, color .15s;
+}
+.md-typeset .app-interruptor[aria-pressed="true"] { background: var(--md-typeset-a-color); color: var(--md-default-bg-color); }
+.md-typeset .app-interruptor:focus-visible, .md-typeset .app-botons button:focus-visible, .md-typeset .app-entrada:focus-visible { outline: 3px solid var(--md-typeset-a-color); outline-offset: 2px; }
+.md-typeset .app-led { display: flex; flex-direction: column; align-items: center; gap: .3rem; font-weight: 700; font-size: .8rem; min-width: 4rem; }
+.md-typeset .app-led__bombeta { width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 3px solid var(--md-default-fg-color); background: var(--app-off); transition: background-color .2s, box-shadow .2s; }
+.md-typeset .app-led--on .app-led__bombeta { background: var(--app-on); box-shadow: 0 0 0 6px color-mix(in srgb, var(--app-on) 30%, transparent), 0 0 22px var(--app-on); }
+.md-typeset .app-porta__info { font-size: .74rem; margin: .8rem 0 .5rem; }
+/* Taules de les aplicacions */
+.md-typeset .app-taula-scroll { overflow-x: auto; }
+.md-typeset table.app-taula { display: table; margin: .6rem 0; border-collapse: collapse; font-size: .74rem; font-family: var(--md-code-font-family); background: var(--md-default-bg-color); border-radius: 10px; overflow: hidden; }
+.md-typeset table.app-taula caption { font-family: var(--md-text-font-family); font-size: .68rem; color: var(--md-default-fg-color--light); text-align: left; padding-bottom: .3rem; }
+.md-typeset table.app-taula th, .md-typeset table.app-taula td { padding: .3rem .8rem; text-align: center; border: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset table.app-taula th { background: var(--mat-suau); }
+.md-typeset table.app-taula .app-fila-actual td, .md-typeset table.app-taula .app-fila-u td { background: color-mix(in srgb, var(--md-typeset-a-color) 14%, transparent); }
+.md-typeset table.app-taula .app-fila-actual td:first-child { box-shadow: inset 4px 0 0 var(--md-typeset-a-color); }
+.md-typeset table.app-taula .app-fila-error td { background: #dc262626; }
+.md-typeset table.app-taula .app-fila-zero td { color: var(--md-default-fg-color--light); }
+.md-typeset .app-marca { color: #b91c1c; font-family: var(--md-text-font-family); font-size: .66rem; }
+body[data-md-color-scheme="slate"] .md-typeset .app-marca { color: #fca5a5; }
+/* Camps de text i botons de símbols */
+.md-typeset .app-camp { display: block; font-weight: 700; font-size: .72rem; margin: .5rem 0 .25rem; }
+.md-typeset .app-camp span { font-weight: 400; color: var(--md-default-fg-color--light); }
+.md-typeset .app-entrada {
+  width: 100%; box-sizing: border-box; min-height: 2.75rem; padding: .4rem .8rem; border-radius: 12px; font-size: .95rem;
+  font-family: var(--md-code-font-family); color: var(--md-default-fg-color); background: var(--md-default-bg-color);
+  border: 2px solid var(--md-default-fg-color--lighter);
+}
+.md-typeset .app-botons { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: .7rem 0 0; }
+.md-typeset .app-botons button { min-width: 2.75rem; font-family: var(--md-code-font-family); font-size: .85rem; }
+.md-typeset .app-botons--exemples span { font-size: .7rem; font-weight: 700; color: var(--md-default-fg-color--light); }
+.md-typeset .app-botons--exemples button { font-family: var(--md-text-font-family); font-size: .7rem; border-width: 1.5px; min-height: 2.75rem; }
+.md-typeset .app-expr__lectura, .md-typeset .app-expr__canonica { font-size: .76rem; }
+.md-typeset .app-expr__canonica { overflow-wrap: anywhere; }
+.md-typeset .app-error { padding: .6rem .8rem; border-radius: 10px; background: #dc26261f; border-left: 4px solid #dc2626; font-size: .74rem; }
+.md-typeset .app-veredicte { padding: .6rem .8rem; border-radius: 10px; font-weight: 700; font-size: .76rem; }
+.md-typeset .app-veredicte--si { background: #16a34a1f; border-left: 4px solid #16a34a; }
+.md-typeset .app-veredicte--no { background: #dc26261f; border-left: 4px solid #dc2626; }
+/* Conversor de bases */
+.md-typeset .app-resultats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr)); gap: .5rem; margin: 1rem 0; }
+.md-typeset .app-resultat { padding: .6rem .8rem; border-radius: 12px; background: var(--md-default-bg-color); border: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset .app-resultat span { display: block; font-size: .64rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--md-typeset-a-color); }
+.md-typeset .app-resultat strong { font-family: var(--md-code-font-family); font-size: .95rem; overflow-wrap: anywhere; }
+.md-typeset .app h3 { margin-top: 1.2em; font-size: .85rem; }
+.md-typeset .app-grups { display: flex; flex-wrap: wrap; gap: .5rem; }
+.md-typeset .app-grup { display: flex; flex-direction: column; align-items: center; gap: .15rem; padding: .5rem .7rem; border-radius: 12px; background: var(--md-default-bg-color); border: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset .app-grup strong { font-family: var(--md-code-font-family); font-size: 1.05rem; color: var(--md-typeset-a-color); }
+@media (max-width: 600px) {
+  .md-typeset .app { padding: .8rem .7rem 1rem; }
+  .md-typeset .app-porta { grid-template-columns: 1fr auto; }
+  .md-typeset .app-porta__entrades { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; }
+  .md-typeset .app-porta__entrades .app-interruptor { flex: 1 1 8rem; }
+}
+/* Portada: targetes d'aplicacions amb el color de la secció */
+.md-typeset .grid.cards.apps-portada > ul > li { --targeta: var(--c-aplicacions); --md-typeset-a-color: var(--c-aplicacions); --mat-suau: #fdeaee; }
+body[data-md-color-scheme="slate"] .md-typeset .grid.cards.apps-portada > ul > li { --targeta: #fb7185; --md-typeset-a-color: #fb7185; --mat-suau: #be123c38; }
+

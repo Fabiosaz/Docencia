@@ -16,6 +16,7 @@ Materials de classe de **Fabio Saz** per a l'ESO i el Batxillerat: teoria, exerc
 <li><a href="tecnologia/" style="--xip:#b45309">Tecnologia</a></li>
 <li><a href="ptd1/" style="--xip:#1d4ed8">PTD I</a></li>
 <li><a href="ptd2/" style="--xip:#6d28d9">PTD II</a></li>
+<li><a href="aplicacions/" style="--xip:#be123c">Aplicacions</a></li>
 </ul>
 
 </div>
@@ -61,6 +62,26 @@ Materials de classe de **Fabio Saz** per a l'ESO i el Batxillerat: teoria, exerc
     Funcions i recursivitat, programació orientada a objectes, bases de dades, SQL, fitxers i aplicacions en entorns simulats.
 
     [:octicons-arrow-right-24: Accedeix](ptd2/index.md)
+
+</div>
+
+## Aplicacions interactives
+
+Per experimentar amb el que s'explica a classe, des de l'ordinador o el mòbil i sense registre. [Totes les aplicacions :octicons-arrow-right-24:](aplicacions/index.md)
+
+<div class="grid cards unitats apps-portada" markdown>
+
+-   :material-gate-and: Tecnologia · U4
+
+    [Laboratori de portes lògiques](aplicacions/portes-logiques.md)
+
+    Interruptors, LED i taules de veritat que es calculen soles.
+
+-   :material-swap-horizontal: Tecnologia · PTD I
+
+    [Conversor de bases pas a pas](aplicacions/conversor-bases.md)
+
+    Decimal, binari i hexadecimal, amb tots els passos a la vista.
 
 </div>
 

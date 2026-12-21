@@ -48,6 +48,10 @@ theme:
 extra_css:
   - stylesheets/extra.css
 
+extra_javascript:
+  - javascripts/portes-logiques.js
+  - javascripts/conversor-bases.js
+
 plugins:
   - search
 
@@ -131,4 +135,8 @@ nav:
       - "Unitat 5. Model entitat-relació i normalització": ptd2/u5-model-er.md
       - "Unitat 6. SQL (I): consultar i modificar dades": ptd2/u6-sql-consultes.md
       - "Unitat 6. SQL (II): taules i dades relacionades": ptd2/u6-sql-taules.md
+  - Aplicacions:
+      - aplicacions/index.md
+      - "Laboratori de portes lògiques": aplicacions/portes-logiques.md
+      - "Conversor de bases pas a pas": aplicacions/conversor-bases.md
   - Sobre aquesta web: sobre.md

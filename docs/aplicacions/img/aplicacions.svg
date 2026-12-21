@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-labelledby="t d">
+  <title id="t">Aplicacions interactives</title>
+  <desc id="d">Una finestra de navegador amb dos interruptors connectats a una porta AND que encén un LED, al costat d'una taula de veritat i d'un nombre binari convertit a hexadecimal.</desc>
+  <rect width="640" height="260" rx="18" fill="#f8fafc"/>
+  <!-- finestra -->
+  <rect x="28" y="24" width="584" height="212" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <path d="M28 38a14 14 0 0 1 14-14h556a14 14 0 0 1 14 14v18H28z" fill="#e2e8f0"/>
+  <circle cx="48" cy="40" r="5" fill="#f87171"/><circle cx="64" cy="40" r="5" fill="#fbbf24"/><circle cx="80" cy="40" r="5" fill="#34d399"/>
+  <rect x="104" y="33" width="300" height="14" rx="7" fill="#fff"/>
+  <!-- interruptors -->
+  <g font-family="Atkinson Hyperlegible, Arial, sans-serif" font-weight="700">
+    <rect x="52" y="86" width="64" height="34" rx="17" fill="#be123c"/><circle cx="99" cy="103" r="12" fill="#fff"/>
+    <text x="40" y="108" font-size="15" fill="#1e293b" text-anchor="end">A</text>
+    <rect x="52" y="150" width="64" height="34" rx="17" fill="#be123c"/><circle cx="99" cy="167" r="12" fill="#fff"/>
+    <text x="40" y="172" font-size="15" fill="#1e293b" text-anchor="end">B</text>
+  </g>
+  <!-- cables i porta AND -->
+  <g stroke="#be123c" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M118 103h40v22h22"/><path d="M118 167h40v-22h22"/><path d="M262 135h40"/>
+  </g>
+  <path d="M180 105h44a30 30 0 0 1 0 60h-44z" fill="#fde8ec" stroke="#1e293b" stroke-width="4" stroke-linejoin="round"/>
+  <text x="206" y="141" font-family="Atkinson Hyperlegible, Arial, sans-serif" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">AND</text>
+  <!-- LED encès -->
+  <circle cx="324" cy="135" r="30" fill="#fecdd3" opacity=".7"/>
+  <circle cx="324" cy="135" r="18" fill="#e11d48" stroke="#1e293b" stroke-width="3"/>
+  <circle cx="318" cy="129" r="5" fill="#fff" opacity=".8"/>
+  <!-- taula de veritat -->
+  <g font-family="JetBrains Mono, monospace" font-size="14" fill="#1e293b" text-anchor="middle">
+    <rect x="384" y="74" width="196" height="122" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="384" y="74" width="196" height="24" rx="10" fill="#e2e8f0"/>
+    <text x="420" y="91" font-weight="700">A</text><text x="470" y="91" font-weight="700">B</text><text x="530" y="91" font-weight="700">S</text>
+    <text x="420" y="116">0</text><text x="470" y="116">0</text><text x="530" y="116">0</text>
+    <text x="420" y="139">0</text><text x="470" y="139">1</text><text x="530" y="139">0</text>
+    <text x="420" y="162">1</text><text x="470" y="162">0</text><text x="530" y="162">0</text>
+    <rect x="392" y="170" width="180" height="22" rx="6" fill="#fde8ec"/>
+    <text x="420" y="186" font-weight="700">1</text><text x="470" y="186" font-weight="700">1</text><text x="530" y="186" font-weight="700" fill="#be123c">1</text>
+  </g>
+  <!-- conversió -->
+  <g font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">
+    <rect x="52" y="200" width="528" height="2" fill="#e2e8f0"/>
+    <text x="64" y="225" fill="#1e293b">1100 1000₂</text>
+    <text x="214" y="225" fill="#64748b">→</text>
+    <text x="244" y="225" fill="#be123c">C8₁₆</text>
+    <text x="304" y="225" fill="#64748b">→</text>
+    <text x="334" y="225" fill="#1e293b">200₁₀</text>
+  </g>
+</svg>
