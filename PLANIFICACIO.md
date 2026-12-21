@@ -149,7 +149,7 @@ Ordre pensat per tenir a punt primer el que s'usa al gener i per fer rotació (D
 | 1 | DIG | **U4 Publicació i difusió**: resum «en poques paraules», vocabulari clau, ≥25 exercicis fàcils amb solució (tria, relaciona, vertader/fals, casos) i pràctica guiada pas a pas | **Fet 19-12-2026**: resum, vocabulari (15 termes), esquema SVG propi, 30 exercicis graduats (★/★★/★★★) amb solució i pràctica guiada «La meva recomanació» amb Google Sites + rúbrica de 10 punts |
 | 2 | PTD I | **U5 Iteratives**: ampliar el repàs fins a ≥60 exercicis graduats, incloent-hi traça de bucles i correspondència blocs↔Python (micro:bit) | **Fet 21-12-2026**: pàgina nova «Banc d'exercicis de bucles» (`ptd1/u5-exercicis.md`) amb 46 exercicis graduats ★/★★/★★★ (10 de traça sense ordinador, 8 de `for`, 7 de `while`, 7 de comptadors/`break`, 6 de bucles niats, 8 de blocs↔Python amb micro:bit); la U5 passa de 38 a 84 exercicis. Solucions executades (micro:bit amb simulació de l'API) |
 | 3 | TEC | **U4 Electrònica digital**: ≥25 exercicis graduats (numeració, taules de veritat, Boole, Karnaugh), comprovats amb Python; pràctica amb simulador | **Fet 21-12-2026**: pàgina nova «Banc d'exercicis d'electrònica digital» (`tecnologia/u4-exercicis.md`) amb 43 exercicis ★/★★/★★★ (10 de numeració, 11 de portes i taules, 7 de Boole, 9 de Karnaugh de 2-4 variables, 6 de disseny) i pràctica amb CircuitVerse/Logisim + rúbrica de 10 punts; 3 esquemes SVG propis. Solucions comprovades amb SymPy |
-| 4 | PTD II | **Projecte 2T**: base de dades d'un cas real (E-R → SQL → consultes), lliurables, calendari i rúbrica | Pendent |
+| 4 | PTD II | **Projecte 2T**: base de dades d'un cas real (E-R → SQL → consultes), lliurables, calendari i rúbrica | **Fet 21-12-2026**: pàgina `ptd2/projecte-2t-base-de-dades.md` amb requisits (5-8 taules, N:M, 3FN, ≥15 consultes per tipus), 8 casos per triar, calendari de 8 sessions, exemple resolt complet (protectora d'animals: E-R, model relacional, decisions, proves de restriccions; fitxer `protectora.sql`), 18 exercicis graduats amb solució, ús de la IA, llista de comprovació i rúbrica de 10 punts. Tot executat amb MariaDB 10.11 |
 | 5 | DIG | **U5 Seguretat i benestar**: resum fàcil, ≥25 exercicis amb solució, pràctica «revisa la privacitat del teu mòbil» | Pendent |
 | 6 | PTD I | **Projecte 2T** amb mBot2 o micro:bit (tres nivells blocs/Python, lliurables, rúbrica) | Pendent |
 | 7 | TEC | **U5 Pneumàtica i hidràulica**: ≥20 exercicis (càlcul de forces, lectura d'esquemes) + pràctica de simulació | Pendent |
@@ -180,6 +180,7 @@ Ordre pensat per tenir a punt primer el que s'usa al gener i per fer rotació (D
 | 32 | DIG | **U4**: la pàgina encara té 9 captures i fotos de tercers (`img/d4/*.jpg`); afegir-les a la neteja del bloc 29 o substituir-les per esquemes SVG propis | Pendent |
 | 33 | PTD I | **Comprovar a MakeCode** (amb navegador) els exercicis B5.39-B5.46: que el Python generat pels blocs coincideix amb el publicat (noms `index`, `range`, `IconNames`) | Pendent |
 | 34 | TEC | **U4, unificar les imatges**: els 8 SVG antics de la U4 (portes, Karnaugh) no tenen el fons `#f8fafc` ni `<figure>` amb peu; regenerar-los com els nous (`u4-ex-circuit-*.svg`) | Pendent |
+| 35 | PTD II | **Projecte 2T, plantilla del document de disseny** (Markdown/ODT descarregable amb els apartats de les fases 1-3 i la declaració d'IA) i, al Banc d'exàmens privat, una solució de referència d'un dels 8 casos per orientar la correcció | Pendent |
 
 ---
 
@@ -200,6 +201,7 @@ Ordre pensat per tenir a punt primer el que s'usa al gener i per fer rotació (D
 13. **PTD I, bancs d'exercicis en pàgina pròpia**: els exercicis nous de la U5 van a una pàgina separada (`u5-exercicis.md`, a la `nav` just després de la unitat) per no allargar més una unitat que ja fa 31 KB. Es proposa el mateix patró per als blocs 10, 14 i 22 (U6, U7, U10, U8, U9, U11). Numeració B5.n per no confondre'ls amb els «Repàs 5.n» de la unitat.
 14. **PTD I, blocs de MakeCode**: els noms dels blocs s'escriuen en anglès (com a les pràctiques), perquè no s'ha pogut comprovar la traducció catalana de l'editor. Les solucions de micro:bit no s'han provat en una placa ni a MakeCode, sinó amb una simulació de les funcions (vegeu bloc 33).
 15. **TEC, banc d'exercicis en pàgina pròpia**: s'aplica el mateix patró que a PTD I (pàgina `u4-exercicis.md`, numeració E4.n, enllaç des de la unitat i targeta a l'índex). S'hi ha afegit la suma binària i el semisumador, que la unitat no explica: l'enunciat de l'E4.9 dona la regla. La pràctica recomana CircuitVerse (sense instal·lació); no s'ha comprovat la interfície actual de CircuitVerse ni de Logisim, per això els passos són genèrics.
+16. **PTD II, projecte 2T**: s'ha fet per parelles, 8 sessions (S10-S11) i demostració a la darrera sessió per comprovar l'autoria. L'exemple resolt (protectora) i la biblioteca de la U5 no es poden triar com a cas. Ús de la IA: permès per generar dades de prova, explicar errors i revisar la redacció, amb declaració; no permès per fer el diagrama ni les consultes. No s'exigeixen subconsultes perquè són de la U8; `DATEDIFF` s'explica a l'enunciat de l'exercici P.13. Les proves s'han fet amb MariaDB 10.11 (no amb MySQL 8): els missatges d'error de `CHECK` són diferents a MySQL, per això la pàgina no els copia literalment.
 
 ---
 
@@ -209,6 +211,7 @@ Ordre pensat per tenir a punt primer el que s'usa al gener i per fer rotació (D
 - 2026-12-19: bloc 1 (DIG U4) publicat. Detectat: imatges de tercers també a U4 (bloc 32).
 - 2026-12-21: bloc 2 (PTD I U5, banc de 46 exercicis) publicat. Afegit el bloc 33 (comprovar els exercicis de micro:bit a MakeCode).
 - 2026-12-21: bloc 3 (TEC U4, banc de 43 exercicis i pràctica amb simulador) publicat. Afegit el bloc 34 (unificar les imatges antigues de la U4).
+- 2026-12-21: bloc 4 (PTD II, projecte 2T de bases de dades amb exemple resolt i 18 exercicis) publicat. Afegit el bloc 35 (plantilla del document de disseny i solució de referència privada).
 
 ---
 
