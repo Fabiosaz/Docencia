@@ -209,3 +209,34 @@ Ordre pensat per tenir a punt primer el que s'usa al gener i per fer rotació (D
 - 2026-12-19: bloc 1 (DIG U4) publicat. Detectat: imatges de tercers també a U4 (bloc 32).
 - 2026-12-21: bloc 2 (PTD I U5, banc de 46 exercicis) publicat. Afegit el bloc 33 (comprovar els exercicis de micro:bit a MakeCode).
 - 2026-12-21: bloc 3 (TEC U4, banc de 43 exercicis i pràctica amb simulador) publicat. Afegit el bloc 34 (unificar les imatges antigues de la U4).
+
+---
+
+## 7. Disseny i aplicacions
+
+Feina d'una tasca programada diferent de la de continguts (dies senars). No toca els textos de les unitats.
+
+### Fet
+
+- **2026-12-21**: secció nova **Aplicacions** (`docs/aplicacions/`, a la `nav` abans de «Sobre aquesta web», xip i bloc a la portada, color propi `#be123c`).
+  - *Laboratori de portes lògiques* (TEC U4): porta amb interruptors i LED, taula de veritat de qualsevol expressió amb A-D, mintermes i suma de productes canònica, i comprovació d'equivalència d'una simplificació.
+  - *Conversor de bases pas a pas* (TEC U4, PTD I): decimal ↔ binari ↔ hexadecimal fins a 65 535, amb divisions successives, pesos de posició i grups de 4 bits.
+  - JavaScript propi sense dependències (`docs/javascripts/`), sense dades ni `localStorage`. Resultats comprovats amb Node contra els exemples i exercicis de la unitat 4.
+  - Accessibilitat general: pestanyes amb text blanc sencer (abans no arribaven al contrast mínim sobre el color de cada matèria), enllaços del text subratllats, peu de pàgina i targetes «pendents» amb més contrast, i taules amples desplaçables amb el teclat (`accessibilitat.js`). Auditoria axe (WCAG 2 A/AA) sense errors a la portada i a les pàgines d'aplicacions, en clar a 1280 px i en fosc a 375 px.
+
+### Pròximes passes (una per execució)
+
+| # | Feina | Estat |
+| --- | --- | --- |
+| D1 | Enllaçar el **Passaport Europeu** quan existeixi a la web de l'institut (ara és una targeta «en preparació» sense enllaç) | Pendent |
+| D2 | App **Traçador de bucles** (PTD I U5): pas a pas d'un programa curt amb la taula de variables, sense intèrpret extern | Pendent |
+| D3 | App **Circuits i llei d'Ohm** (TEC U0): sèrie i paral·lel amb valors editables | Pendent |
+| D4 | Il·lustracions SVG pròpies per a les capçaleres dels índexs de matèria | Pendent |
+| D5 | Enllaçar cada app des de l'índex de la seva matèria (targeta, sense tocar el text de la unitat) | Pendent |
+
+### Decisions per revisar
+
+- **D-1. Primeres apps de Tecnologia U4** en lloc d'una de PTD I: la unitat 4 i el seu banc d'exercicis acaben de publicar-se i les dues apps hi encaixen directament. El traçador de bucles necessita més feina i queda per a una altra execució.
+- **D-2. Color de la secció Aplicacions**: grana (`#be123c`, `#fb7185` en mode fosc), diferent dels quatre colors de matèria.
+- **D-3. El Passaport Europeu** encara no existeix a la web de l'institut; s'hi ha posat una targeta sense enllaç que diu que s'enllaçarà quan es publiqui.
+- **D-4. Enllaços subratllats a tota la web**: canvi visual petit però general, fet per complir WCAG 1.4.1 (l'enllaç no es distingia només pel color). Els títols de les targetes i els xips de la portada no se subratllen.
