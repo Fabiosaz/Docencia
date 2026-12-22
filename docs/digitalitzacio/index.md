@@ -39,7 +39,7 @@ Aquests blocs es desenvolupen en set unitats:
 
     [Seguretat i benestar digital](u5-seguretat-i-benestar.md)
 
-    Protegir els dispositius, les dades i la salut física i mental.
+    Protegir els dispositius, les dades i la salut física i mental. 30 exercicis de repàs i pràctica: revisa la seguretat del teu mòbil.
 
 -   :material-cart-outline: Unitat 6 · Bloc 4
 

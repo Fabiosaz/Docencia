@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Com fer una contrasenya llarga i fàcil de recordar. Pas 1: pensa una frase que només entenguis tu, per exemple: El meu ca Bruno menja 2 galetes a les 8 del vespre! Pas 2: agafa la primera lletra de cada paraula i conserva els nombres i els signes. Resultat: EmcBm2gal8dv!, que té 13 caràcters amb majúscules, minúscules, nombres i un símbol. Avís: no facis servir aquest exemple, que ja és públic, i no repeteixis la mateixa contrasenya a llocs diferents.">
+<defs><marker id="fl5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#64748b"/></marker></defs>
+<rect width="720" height="300" rx="16" fill="#f8fafc"/>
+<text x="360" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Una contrasenya llarga i fàcil de recordar</text>
+<rect x="24" y="56" width="672" height="64" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="40" y="80" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="start">1. Pensa una frase que només entenguis tu</text>
+<text x="40" y="104" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="start">«El meu ca Bruno menja 2 galetes a les 8 del vespre!»</text>
+<line x1="360" y1="124" x2="360" y2="146" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl5)"/>
+<rect x="24" y="150" width="672" height="64" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="40" y="174" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#b45309" text-anchor="start">2. Primera lletra de cada paraula + els nombres i els signes</text>
+<text x="40" y="200" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e293b" text-anchor="start">E m c B m 2 g a l 8 d v !   →   EmcBm2gal8dv!  (13 caràcters)</text>
+<rect x="24" y="232" width="672" height="48" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="360" y="262" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#991b1b" text-anchor="middle">No copiïs aquest exemple (ja és públic) i fes una contrasenya diferent per a cada compte</text>
+</svg>
