@@ -98,5 +98,8 @@ El Python que fas servir en aquests entorns s'assembla molt al que programes a V
 
 </div>
 
+!!! tip "Projecte del 2n trimestre"
+    Quan hàgiu fet almenys una pràctica, les podeu combinar al [projecte del 2n trimestre](../projecte-2t-dispositius.md): un programa per a la micro:bit o l'mBot2 que recull dades en una llista, les analitza i en mostra un resum.
+
 !!! warning "Codi provat en simulació"
     Les solucions s'han comprovat amb simulacions de les llibreries de la micro:bit i de l'mBot2, no amb els dispositius reals. Si alguna instrucció no funciona a la vostra versió de l'editor, compara-la amb el Python que genera l'editor a partir dels blocs.

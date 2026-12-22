@@ -75,6 +75,12 @@ L'ordre de les lliçons del vídeo no coincideix del tot amb el de les unitats: 
 
     Llistes, taules, diccionaris, tuples i conjunts.
 
+-   :material-robot-outline: Projecte del 2n trimestre
+
+    [Un dispositiu que recull dades i les analitza](projecte-2t-dispositius.md)
+
+    micro:bit o mBot2 en tres nivells (blocs, blocs → Python, Python), amb 2 exemples resolts, 20 exercicis i rúbrica.
+
 -   :material-chart-timeline-variant: Unitat 8
 
     [Cicle de vida d'un projecte](u8-cicle-de-vida.md)
