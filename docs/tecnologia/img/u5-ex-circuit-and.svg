@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="600" height="480" role="img">
+<title>Control amb les dues mans d'un cilindre de doble efecte</title>
+<rect width="600" height="480" fill="#f8fafc"/>
+<rect x="260" y="40" width="150" height="40" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="290,40 290,80" stroke="#111827" stroke-width="3" fill="none"/>
+<rect x="290" y="56.0" width="160" height="8" stroke="#111827" stroke-width="2" fill="none"/>
+<text x="335.0" y="30" font-size="13" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif" fill="#111827">1A · cilindre de doble efecte</text>
+<rect x="260" y="140" width="72" height="72" stroke="#111827" stroke-width="2" fill="none"/>
+<rect x="332" y="140" width="72" height="72" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="296.0,212 278.0,140" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="278.0,140 284.548461875981,147.6398721886445 275.817179374673,149.82269281397149" fill="#111827"/>
+<polyline points="314.0,140 321.2,212" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="321.2,212 315.82679917286606,203.4924320237046 324.782133884756,202.59689855251563" fill="#111827"/>
+<polyline points="270.8,212 270.8,202" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="264.8,202 276.8,202" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="368.0,212 386.0,140" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="386.0,140 388.182820625327,149.82269281397149 379.451538124019,147.6398721886445" fill="#111827"/>
+<polyline points="350.0,140 342.8,212" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="342.8,212 339.217866115244,202.59689855251563 348.17320082713394,203.4924320237046" fill="#111827"/>
+<polyline points="393.2,212 393.2,202" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="387.2,202 399.2,202" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="404,176.0 408,183.0 412,169.0 416,183.0 420,169.0 424,183.0 428,169.0 432,176.0" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="260,176.0 250,170.0 250,182.0" stroke="#111827" stroke-width="2" fill="none"/>
+<text x="440" y="181.0" font-size="13" text-anchor="start" font-weight="normal" font-family="Helvetica, Arial, sans-serif" fill="#111827">1V4</text>
+<polyline points="342.8,212 342.8,222" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="342.8,222 335.8,234 349.8,234" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="393.2,212 393.2,222" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="393.2,222 386.2,234 400.2,234" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="368.0,212 368.0,228" stroke="#111827" stroke-width="2" fill="none"/>
+<circle cx="368.0" cy="238" r="10" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="368.0,232 363.0,241 373.0,241" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="350.0,140 350.0,110 272,110 272,80" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="386.0,140 386.0,110 398,110 398,80" stroke="#111827" stroke-width="2" fill="none"/>
+<text x="356.0" y="132" font-size="11" text-anchor="start" font-weight="normal" font-family="Helvetica, Arial, sans-serif" fill="#111827">4</text>
+<text x="392.0" y="132" font-size="11" text-anchor="start" font-weight="normal" font-family="Helvetica, Arial, sans-serif" fill="#111827">2</text>
+<rect x="142.0" y="257.0" width="56" height="26" stroke="#111827" stroke-width="2" fill="none"/>
+<rect x="161" y="264" width="18" height="12" fill="#111827"/>
+<polyline points="154.0,260.0 154.0,280.0" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="186.0,260.0 186.0,280.0" stroke="#111827" stroke-width="2" fill="none"/>
+<text x="205" y="252" font-size="13" text-anchor="start" font-weight="normal" font-family="Helvetica, Arial, sans-serif" fill="#111827">1V3 · simultaneïtat</text>
+<polyline points="170,257.0 170,176.0 250,176.0" stroke="#111827" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<rect x="50" y="350" width="60" height="60" stroke="#111827" stroke-width="2" fill="none"/>
+<rect x="110" y="350" width="60" height="60" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="65.0,410 65.0,350" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="65.0,350 69.5,359.0 60.5,359.0" fill="#111827"/>
+<polyline points="95.0,410 95.0,400" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="89.0,400 101.0,400" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="125.0,350 155.0,410" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="155.0,410 146.95015528100078,403.9626164607506 155.0,399.93769410125094" fill="#111827"/>
+<polyline points="125.0,410 125.0,400" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="119.0,400 131.0,400" stroke="#111827" stroke-width="2" fill="none"/>
+<rect x="250" y="350" width="60" height="60" stroke="#111827" stroke-width="2" fill="none"/>
+<rect x="310" y="350" width="60" height="60" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="265.0,410 265.0,350" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="265.0,350 269.5,359.0 260.5,359.0" fill="#111827"/>
+<polyline points="295.0,410 295.0,400" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="289.0,400 301.0,400" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="325.0,350 355.0,410" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="355.0,410 346.9501552810008,403.9626164607506 355.0,399.93769410125094" fill="#111827"/>
+<polyline points="325.0,410 325.0,400" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="319.0,400 331.0,400" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="50,380.0 36,380.0" stroke="#111827" stroke-width="2" fill="none"/>
+<path d="M 36 371.0 A 9 9 0 0 0 36 389.0" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="170,380.0 174,387.0 178,373.0 182,387.0 186,373.0 190,387.0 194,373.0 198,380.0" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="250,380.0 236,380.0" stroke="#111827" stroke-width="2" fill="none"/>
+<path d="M 236 371.0 A 9 9 0 0 0 236 389.0" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="370,380.0 374,387.0 378,373.0 382,387.0 386,373.0 390,387.0 394,373.0 398,380.0" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="155.0,410 155.0,420" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="155.0,420 148.0,432 162.0,432" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="355.0,410 355.0,420" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="355.0,420 348.0,432 362.0,432" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="125.0,410 125.0,426" stroke="#111827" stroke-width="2" fill="none"/>
+<circle cx="125.0" cy="436" r="10" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="125.0,430 120.0,439 130.0,439" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="325.0,410 325.0,426" stroke="#111827" stroke-width="2" fill="none"/>
+<circle cx="325.0" cy="436" r="10" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="325.0,430 320.0,439 330.0,439" stroke="#111827" stroke-width="2" fill="none"/>
+<text x="110" y="470" font-size="13" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif" fill="#111827">1V1 · mà esquerra</text>
+<text x="310" y="470" font-size="13" text-anchor="middle" font-weight="normal" font-family="Helvetica, Arial, sans-serif" fill="#111827">1V2 · mà dreta</text>
+<polyline points="125.0,350 125.0,270 142.0,270" stroke="#111827" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<polyline points="325.0,350 325.0,270 198.0,270" stroke="#111827" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+</svg>

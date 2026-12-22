@@ -258,6 +258,9 @@ Aquesta és l'**equació de continuïtat**. Per això, quan tapes una part de la
 
 Els circuits pneumàtics es dissenyen i es proven amb simuladors abans de muntar-los. El més conegut als centres educatius és **FluidSIM**, de l'empresa Festo, que necessita llicència. L'Aula de Martín enllaça una [activitat interactiva de circuits pneumàtics bàsics](https://www.educa2.madrid.org/web/educamadrid/principal/files/a1c18b06-dde8-4e44-98a0-49f0e0f2c425/Cuestiones_Tecnologia_Industrial/Circuitos_neumatica.htm) d'EducaMadrid per practicar.
 
+!!! tip "Més exercicis"
+    Al [banc d'exercicis de pneumàtica i hidràulica](u5-exercicis.md) hi ha 42 exercicis més, graduats per dificultat i amb solució (pressió, forces, consum, lectura d'esquemes, disseny de circuits i hidràulica), i una pràctica per simular circuits pas a pas.
+
 ## 5.9. Reptes
 
 !!! example "Repte 5.1. Braç hidràulic amb xeringues"

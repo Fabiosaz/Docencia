@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img">
+<title>Quatre símbols de vàlvules distribuïdores per identificar</title>
+<rect width="640" height="340" fill="#f8fafc"/>
+<rect x="60" y="50" width="60" height="60" stroke="#111827" stroke-width="2" fill="none"/>
+<rect x="120" y="50" width="60" height="60" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="75.0,110 75.0,50" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="75.0,50 79.5,59.0 70.5,59.0" fill="#111827"/>
+<polyline points="105.0,110 105.0,100" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="99.0,100 111.0,100" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="135.0,50 165.0,110" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="165.0,110 156.95015528100078,103.96261646075057 165.0,99.93769410125095" fill="#111827"/>
+<polyline points="135.0,110 135.0,100" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="129.0,100 141.0,100" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="60,80.0 46,80.0" stroke="#111827" stroke-width="2" fill="none"/>
+<path d="M 46 71.0 A 9 9 0 0 0 46 89.0" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="180,80.0 184,87.0 188,73.0 192,87.0 196,73.0 200,87.0 204,73.0 208,80.0" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="165.0,110 165.0,120" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="165.0,120 158.0,132 172.0,132" stroke="#111827" stroke-width="2" fill="none"/>
+<text x="120" y="30" font-size="16" text-anchor="middle" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#111827">A</text>
+<rect x="390" y="50" width="60" height="60" stroke="#111827" stroke-width="2" fill="none"/>
+<rect x="450" y="50" width="60" height="60" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="405.0,50 435.0,110" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="435.0,110 426.9501552810008,103.96261646075057 435.0,99.93769410125095" fill="#111827"/>
+<polyline points="405.0,110 405.0,100" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="399.0,100 411.0,100" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="465.0,110 465.0,50" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="465.0,50 469.5,59.0 460.5,59.0" fill="#111827"/>
+<polyline points="495.0,110 495.0,100" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="489.0,100 501.0,100" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="390,80.0 376,80.0" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="376,80.0 366,66.0" stroke="#111827" stroke-width="2" fill="none"/>
+<circle cx="365" cy="65.0" r="3" fill="#111827"/>
+<polyline points="510,80.0 514,87.0 518,73.0 522,87.0 526,73.0 530,87.0 534,73.0 538,80.0" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="495.0,110 495.0,120" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="495.0,120 488.0,132 502.0,132" stroke="#111827" stroke-width="2" fill="none"/>
+<text x="450" y="30" font-size="16" text-anchor="middle" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#111827">B</text>
+<rect x="50" y="200" width="72" height="72" stroke="#111827" stroke-width="2" fill="none"/>
+<rect x="122" y="200" width="72" height="72" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="86.0,272 68.0,200" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="68.0,200 74.54846187598099,207.6398721886445 65.817179374673,209.82269281397149" fill="#111827"/>
+<polyline points="104.0,200 111.19999999999999,272" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="111.19999999999999,272 105.82679917286606,263.49243202370457 114.78213388475595,262.5968985525156" fill="#111827"/>
+<polyline points="60.8,272 60.8,262" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="54.8,262 66.8,262" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="158.0,272 176.0,200" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="176.0,200 178.182820625327,209.82269281397149 169.451538124019,207.6398721886445" fill="#111827"/>
+<polyline points="140.0,200 132.8,272" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="132.8,272 129.21786611524405,262.5968985525156 138.17320082713397,263.49243202370457" fill="#111827"/>
+<polyline points="183.2,272 183.2,262" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="177.2,262 189.2,262" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="194,236.0 198,243.0 202,229.0 206,243.0 210,229.0 214,243.0 218,229.0 222,236.0" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="50,236.0 40,230.0 40,242.0" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="132.8,272 132.8,282" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="132.8,282 125.80000000000001,294 139.8,294" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="183.2,272 183.2,282" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="183.2,282 176.2,294 190.2,294" stroke="#111827" stroke-width="2" fill="none"/>
+<text x="122" y="185" font-size="16" text-anchor="middle" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#111827">C</text>
+<rect x="380" y="200" width="72" height="72" stroke="#111827" stroke-width="2" fill="none"/>
+<rect x="452" y="200" width="72" height="72" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="416.0,272 398.0,200" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="398.0,200 404.548461875981,207.6398721886445 395.817179374673,209.82269281397149" fill="#111827"/>
+<polyline points="434.0,200 441.2,272" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="441.2,272 435.82679917286606,263.49243202370457 444.782133884756,262.5968985525156" fill="#111827"/>
+<polyline points="390.8,272 390.8,262" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="384.8,262 396.8,262" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="488.0,272 506.0,200" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="506.0,200 508.182820625327,209.82269281397149 499.451538124019,207.6398721886445" fill="#111827"/>
+<polyline points="470.0,200 462.8,272" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="462.8,272 459.217866115244,262.5968985525156 468.17320082713394,263.49243202370457" fill="#111827"/>
+<polyline points="513.2,272 513.2,262" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="507.20000000000005,262 519.2,262" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="380,236.0 366,236.0" stroke="#111827" stroke-width="2" fill="none"/>
+<path d="M 366 227.0 A 9 9 0 0 0 366 245.0" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="524,236.0 528,243.0 532,229.0 536,243.0 540,229.0 544,243.0 548,229.0 552,236.0" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="462.8,272 462.8,282" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="462.8,282 455.8,294 469.8,294" stroke="#111827" stroke-width="2" fill="none"/>
+<polyline points="513.2,272 513.2,282" stroke="#111827" stroke-width="2" fill="none"/>
+<polygon points="513.2,282 506.20000000000005,294 520.2,294" stroke="#111827" stroke-width="2" fill="none"/>
+<text x="452" y="185" font-size="16" text-anchor="middle" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#111827">D</text>
+</svg>

@@ -49,6 +49,12 @@ Projectes tecnològics, electrònica analògica i digital, pneumàtica, control 
 
     Pressió, cilindres, vàlvules i circuits pneumàtics i hidràulics.
 
+-   :material-format-list-checks: Unitat 5 · Exercicis
+
+    [Banc d'exercicis de pneumàtica i hidràulica](u5-exercicis.md)
+
+    42 exercicis graduats amb solució i una pràctica de simulació de circuits.
+
 -   :material-robot-outline: Unitat 6
 
     [Control, robòtica i Internet de les coses](u6-control-robotica-iot.md)
