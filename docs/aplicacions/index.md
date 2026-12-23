@@ -23,6 +23,12 @@ Petites aplicacions interactives per practicar el que s'explica a les unitats: s
 
     Decimal, binari i hexadecimal amb les divisions, els pesos i els grups de 4 bits a la vista.
 
+-   :material-flash-outline: Tecnologia · U0
+
+    [Circuits i llei d'Ohm](circuits-ohm.md)
+
+    Sèrie, paral·lel i mixt: canvia tensions i resistències i mira el corrent, les tensions i les potències.
+
 </div>
 
 ## En preparació
@@ -40,12 +46,6 @@ Petites aplicacions interactives per practicar el que s'explica a les unitats: s
     Traçador de bucles
 
     Executa un programa línia a línia i mira com canvien les variables.
-
--   :material-flash-outline: Tecnologia · U0
-
-    Circuits i llei d'Ohm
-
-    Canvia resistències i tensions i observa el corrent en sèrie i en paral·lel.
 
 </div>
 

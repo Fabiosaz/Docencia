@@ -51,6 +51,7 @@ extra_css:
 extra_javascript:
   - javascripts/portes-logiques.js
   - javascripts/conversor-bases.js
+  - javascripts/circuits-ohm.js
   - javascripts/accessibilitat.js
 
 plugins:
@@ -145,4 +146,5 @@ nav:
       - aplicacions/index.md
       - "Laboratori de portes lògiques": aplicacions/portes-logiques.md
       - "Conversor de bases pas a pas": aplicacions/conversor-bases.md
+      - "Circuits i llei d'Ohm": aplicacions/circuits-ohm.md
   - Sobre aquesta web: sobre.md

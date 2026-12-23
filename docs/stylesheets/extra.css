@@ -284,6 +284,30 @@ body[data-md-color-scheme="slate"] .md-typeset .app-marca { color: #fca5a5; }
   .md-typeset .app-porta__entrades .app-interruptor { flex: 1 1 8rem; }
 }
 /* Portada: targetes d'aplicacions amb el color de la secció */
+/* Circuits i llei d'Ohm */
+.md-typeset .app-ohm__camps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: 0 .8rem; }
+.md-typeset .app-ohm__camps .app-entrada { width: 100%; box-sizing: border-box; }
+.md-typeset .app-ohm__camps [hidden], .md-typeset .app-ohm__n[hidden] { display: none; }
+.md-typeset .app-ohm__dibuix { margin: 1rem 0 .2rem; padding: .4rem; border-radius: 12px; background: var(--md-default-bg-color); border: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset .app-ohm__dibuix svg { display: block; width: 100%; max-width: 34rem; height: auto; margin: 0 auto; }
+.md-typeset .app-ohm__dibuix .cir-fil { fill: none; stroke: var(--md-default-fg-color); stroke-width: 2.2; stroke-linejoin: round; }
+.md-typeset .app-ohm__dibuix .cir-flux { fill: none; stroke: var(--app-on); stroke-width: 3.2; stroke-linecap: round; stroke-dasharray: 2 12; animation: cir-flux 1s linear infinite; }
+.md-typeset .app-ohm__dibuix .cir-flux--quiet { animation: none; }
+.md-typeset .app-ohm__dibuix .cir-fons { fill: var(--md-default-bg-color); }
+.md-typeset .app-ohm__dibuix .cir-r { fill: none; stroke: var(--md-default-fg-color); stroke-width: 2.4; stroke-linejoin: round; }
+.md-typeset .app-ohm__dibuix .cir-pila { stroke: var(--md-default-fg-color); stroke-width: 3; }
+.md-typeset .app-ohm__dibuix .cir-pila--curt { stroke-width: 6; }
+.md-typeset .app-ohm__dibuix .cir-node { fill: var(--md-default-fg-color); }
+.md-typeset .app-ohm__dibuix text { fill: var(--md-default-fg-color); font-family: var(--md-text-font-family); font-size: 13px; }
+.md-typeset .app-ohm__dibuix .cir-nom { font-weight: 700; }
+.md-typeset .app-ohm__dibuix .cir-signe { font-weight: 700; font-size: 15px; }
+.md-typeset .app-ohm__dibuix:empty { display: none; }
+.md-typeset .app-botons .app-ohm__animacio { font-family: var(--md-text-font-family); font-size: .72rem; min-height: 2.75rem; }
+.md-typeset .app-ohm__dibuix .cir-val--i { fill: var(--md-typeset-a-color); font-weight: 700; }
+.md-typeset .app-ohm__sortida ol { font-size: .74rem; }
+@keyframes cir-flux { to { stroke-dashoffset: -14; } }
+@media (prefers-reduced-motion: reduce) { .md-typeset .app-ohm__dibuix .cir-flux { animation: none; } }
+
 .md-typeset .grid.cards.apps-portada > ul > li { --targeta: var(--c-aplicacions); --md-typeset-a-color: var(--c-aplicacions); --mat-suau: #fdeaee; }
 body[data-md-color-scheme="slate"] .md-typeset .grid.cards.apps-portada > ul > li { --targeta: #fb7185; --md-typeset-a-color: #fb7185; --mat-suau: #be123c38; }
 

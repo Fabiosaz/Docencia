@@ -83,6 +83,12 @@ Per experimentar amb el que s'explica a classe, des de l'ordinador o el mòbil i
 
     Decimal, binari i hexadecimal, amb tots els passos a la vista.
 
+-   :material-flash-outline: Tecnologia · U0
+
+    [Circuits i llei d'Ohm](aplicacions/circuits-ohm.md)
+
+    Sèrie, paral·lel i mixt, amb el corrent que es mou pels fils.
+
 </div>
 
 ## Què hi trobaràs
