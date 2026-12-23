@@ -7,7 +7,7 @@ La matèria s'organitza en quatre blocs de sabers bàsics:
 3. Seguretat i benestar digital.
 4. Ciutadania digital crítica.
 
-Aquests blocs es desenvolupen en set unitats:
+Aquests blocs es desenvolupen en set unitats i un projecte per trimestre:
 
 <div class="grid cards unitats" markdown>
 
@@ -40,6 +40,12 @@ Aquests blocs es desenvolupen en set unitats:
     [Seguretat i benestar digital](u5-seguretat-i-benestar.md)
 
     Protegir els dispositius, les dades i la salut física i mental. 30 exercicis de repàs i pràctica: revisa la seguretat del teu mòbil.
+
+-   :material-bullhorn-outline: Projecte · 2n trimestre
+
+    [Una campanya de seguretat digital amb ajuda de la IA](projecte-2t-campanya-ia.md)
+
+    Cartell i missatges per a 1r d'ESO, amb el semàfor de la IA, guia de prompts, exemple resolt, 24 exercicis i rúbrica.
 
 -   :material-cart-outline: Unitat 6 · Bloc 4
 

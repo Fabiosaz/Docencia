@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-label="Semàfor de l'ús de la IA al projecte. Verd, pots fer-ho: demanar idees d'eslògans, que t'expliqui una paraula, que revisi l'ortografia i que et suggereixi colors o disposició. Groc, amb compte: dades i xifres, que has de comprovar en una font fiable; imatges generades, sense persones reals i revisant-les; textos llargs, que has de llegir, entendre i escurçar. Vermell, mai: posar-hi dades personals teves o d'altres, fer imatges de persones reals, inventar fonts o copiar sense declarar-ho.">
+<rect width="720" height="520" rx="16" fill="#f8fafc"/>
+<text x="360" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Semàfor de la IA al projecte</text>
+<rect x="22" y="56" width="676" height="138" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<circle cx="70" cy="125" r="30" fill="#15803d"/>
+<text x="118" y="84" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#15803d" text-anchor="start">VERD · Pots fer-ho</text>
+<text x="118" y="110" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="start">· Demanar idees d&#x27;eslògans i de consells</text>
+<text x="118" y="133" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="start">· Que t&#x27;expliqui una paraula que no entens</text>
+<text x="118" y="156" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="start">· Que revisi l&#x27;ortografia del teu text</text>
+<text x="118" y="179" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="start">· Que et suggereixi colors o com repartir el cartell</text>
+<rect x="22" y="208" width="676" height="138" rx="12" fill="#fef3c7" stroke="#a16207" stroke-width="2"/>
+<circle cx="70" cy="277" r="30" fill="#eab308"/>
+<text x="118" y="236" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#a16207" text-anchor="start">GROC · Amb compte</text>
+<text x="118" y="262" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="start">· Dades i xifres: comprova-les en una font fiable</text>
+<text x="118" y="285" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="start">· Imatges generades: sense persones reals; revisa-les</text>
+<text x="118" y="308" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="start">· Textos llargs: llegeix-los, entén-los i escurça&#x27;ls</text>
+<text x="118" y="331" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="start">· Tot el que en facis servir: apunta-ho al diari</text>
+<rect x="22" y="360" width="676" height="138" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<circle cx="70" cy="429" r="30" fill="#b91c1c"/>
+<text x="118" y="388" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#b91c1c" text-anchor="start">VERMELL · Mai</text>
+<text x="118" y="414" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="start">· Posar-hi dades personals teves o d&#x27;altres</text>
+<text x="118" y="437" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="start">· Fer imatges o vídeos de persones reals</text>
+<text x="118" y="460" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="start">· Inventar fonts o creure&#x27;t fonts que no existeixen</text>
+<text x="118" y="483" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="start">· Presentar com a teu el que ha fet la IA sense dir-ho</text>
+</svg>
