@@ -138,6 +138,7 @@ nav:
       - "Unitat 5. Model entitat-relació i normalització": ptd2/u5-model-er.md
       - "Unitat 6. SQL (I): consultar i modificar dades": ptd2/u6-sql-consultes.md
       - "Unitat 6. SQL (II): taules i dades relacionades": ptd2/u6-sql-taules.md
+      - "Unitat 6. Banc d'exercicis d'SQL": ptd2/u6-exercicis.md
       - "Projecte del 2n trimestre: una base de dades per a un cas real": ptd2/projecte-2t-base-de-dades.md
   - Aplicacions:
       - aplicacions/index.md

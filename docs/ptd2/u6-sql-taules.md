@@ -551,7 +551,7 @@ SELECT nom, llinatges, 'Professor' FROM professors WHERE departament = 'Tecnolog
 
 ## 6.18. Exercicis de repàs
 
-Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, agrupacions sobre diverses taules i creació de taules relacionades. Parteix de les dades originals de `institut.sql`.
+Disset exercicis més sobre la base de dades `institut`: consultes amb `JOIN`, agrupacions sobre diverses taules i creació de taules relacionades. Si en vols més, el [banc d'exercicis d'SQL](u6-exercicis.md) en té 57 de graduats (★, ★★, ★★★), amb consultes per llegir sense ordinador i errors per trobar. Parteix de les dades originals de `institut.sql`.
 
 !!! example "Repàs 6.27. Alumnes amb el seu grup"
     Mostra el nom i els llinatges de cada alumne amb el nom i el curs del seu grup, ordenats pel nom del grup i pels llinatges.

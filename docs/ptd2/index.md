@@ -63,7 +63,7 @@ Les lliçons 74 i 75 («Extras») es fan servir on cal: la lectura de teclat amb
 
     [SQL](u6-sql-consultes.md)
 
-    Consultar i modificar dades, crear taules i combinar-les amb `JOIN`. En dues parts, amb el curs «Hello SQL» de MoureDev.
+    Consultar i modificar dades, crear taules i combinar-les amb `JOIN`. En dues parts, amb el curs «Hello SQL» de MoureDev, i un [banc de 57 exercicis més](u6-exercicis.md).
 
 -   :material-database-cog-outline: Projecte · 2n trimestre
 

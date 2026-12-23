@@ -618,7 +618,7 @@ DELETE FROM alumnes WHERE alumne_id = 11;
 
 ## 6.10. Exercicis de repàs
 
-Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a més dificultat. Escriu cada consulta abans de mirar la solució i compara el teu resultat amb el que s'hi mostra. Tots es resolen amb una sola taula.
+Vint-i-sis exercicis més sobre la base de dades `institut`, ordenats de menys a més dificultat. Si en vols més, el [banc d'exercicis d'SQL](u6-exercicis.md) en té 57 de graduats (★, ★★, ★★★), amb consultes per llegir sense ordinador i errors per trobar. Escriu cada consulta abans de mirar la solució i compara el teu resultat amb el que s'hi mostra. Tots es resolen amb una sola taula.
 
 !!! example "Repàs 6.1. Els grups"
     Mostra el nom i el curs de tots els grups, ordenats pel nom.
