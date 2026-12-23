@@ -67,13 +67,13 @@ L'ordre de les lliçons del vídeo no coincideix del tot amb el de les unitats: 
 
     [Cadenes de caràcters](u6-cadenes.md)
 
-    Índexs, llesques, mètodes de text i el xifratge de Cèsar.
+    Índexs, llesques, mètodes de text i el xifratge de Cèsar. Amb un [banc de 32 exercicis més](u6-exercicis.md).
 
 -   :material-table: Unitat 7
 
     [Arrays: llistes i taules](u7-arrays.md)
 
-    Llistes, taules, diccionaris, tuples i conjunts.
+    Llistes, taules, diccionaris, tuples i conjunts. Amb un [banc de 34 exercicis més](u7-exercicis.md).
 
 -   :material-robot-outline: Projecte del 2n trimestre
 

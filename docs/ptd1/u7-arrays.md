@@ -674,7 +674,7 @@ print(robotica - escacs)   # diferència: de robòtica, però no d'escacs
 
 ## 7.5. Exercicis de repàs
 
-Més exercicis per practicar tota la unitat, ordenats de menys a més dificultat. Els dos primers es resolen sense ordinador. En molts d'ells es demana resoldre «a mà», amb bucles, el que Python ja fa amb una funció: és la millor manera d'entendre què passa per dins.
+Més exercicis per practicar tota la unitat, ordenats de menys a més dificultat. Si en vols més, el [banc d'exercicis de llistes, taules i col·leccions](u7-exercicis.md) en té 34 de graduats (★, ★★, ★★★), amb traces sense ordinador, algorismes de cerca i ordenació, taules, diccionaris i llistes a la micro:bit. Els dos primers es resolen sense ordinador. En molts d'ells es demana resoldre «a mà», amb bucles, el que Python ja fa amb una funció: és la millor manera d'entendre què passa per dins.
 
 !!! example "Repàs 7.1. Segueix la llista"
     Escriu com queda la llista després de cada instrucció, sense executar el programa.

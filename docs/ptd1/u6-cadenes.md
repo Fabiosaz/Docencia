@@ -429,7 +429,7 @@ El xifratge de Cèsar és **molt insegur**: com que només hi ha 25 claus possib
 
 ## 6.6. Exercicis de repàs
 
-Més exercicis per practicar tota la unitat, ordenats de menys a més dificultat. Els dos primers es resolen sense ordinador. Recorda que els mètodes de les cadenes no les modifiquen: retornen una cadena nova.
+Més exercicis per practicar tota la unitat, ordenats de menys a més dificultat. Si en vols més, el [banc d'exercicis de cadenes](u6-exercicis.md) en té 32 de graduats (★, ★★, ★★★), amb exercicis sense ordinador, de validació de dades i de cadenes a la micro:bit. Els dos primers es resolen sense ordinador. Recorda que els mètodes de les cadenes no les modifiquen: retornen una cadena nova.
 
 !!! example "Repàs 6.1. Índexs i llesques"
     Amb `s = "Mallorca"`, quin és el resultat de cada expressió? Respon sense executar-les.
