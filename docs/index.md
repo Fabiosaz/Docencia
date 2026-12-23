@@ -89,6 +89,12 @@ Per experimentar amb el que s'explica a classe, des de l'ordinador o el mòbil i
 
     Sèrie, paral·lel i mixt, amb el corrent que es mou pels fils.
 
+-   :material-passport: Unió Europea · 1r Batx.
+
+    [Passaport Europeu :octicons-link-external-16:](https://iessoncladera.com/web_new/ca/aplicacions/passaport-europeu/)
+
+    La Unió Europea amb reptes i segells, a la web de l'institut.
+
 </div>
 
 ## Què hi trobaràs
