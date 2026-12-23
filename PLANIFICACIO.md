@@ -241,16 +241,21 @@ Feina d'una tasca programada diferent de la de continguts (dies senars). No toca
   - *Conversor de bases pas a pas* (TEC U4, PTD I): decimal ↔ binari ↔ hexadecimal fins a 65 535, amb divisions successives, pesos de posició i grups de 4 bits.
   - JavaScript propi sense dependències (`docs/javascripts/`), sense dades ni `localStorage`. Resultats comprovats amb Node contra els exemples i exercicis de la unitat 4.
   - Accessibilitat general: pestanyes amb text blanc sencer (abans no arribaven al contrast mínim sobre el color de cada matèria), enllaços del text subratllats, peu de pàgina i targetes «pendents» amb més contrast, i taules amples desplaçables amb el teclat (`accessibilitat.js`). Auditoria axe (WCAG 2 A/AA) sense errors a la portada i a les pàgines d'aplicacions, en clar a 1280 px i en fosc a 375 px.
+- **2026-12-23**:
+  - *Circuits i llei d'Ohm* (TEC U0, `aplicacions/circuits-ohm.md` + `javascripts/circuits-ohm.js`): sèrie i paral·lel amb 2 o 3 resistències i mixt R₁ + R₂ // R₃; esquema SVG generat amb el corrent animat (botó per aturar-lo, i aturat amb `prefers-reduced-motion`), resultats en mA/µA, kΩ/MΩ i mW, taula de V, I i P per element, avís quan una resistència passa de 0,25 W, passos del càlcul i 4 botons amb els exemples de la unitat. Càlculs comprovats amb Node contra els exercicis 0.3 i 0.4 i l'exemple de circuit mixt; la solució del «Prova-ho» també s'ha calculat amb el mateix codi.
+  - *Passaport Europeu* enllaçat a l'índex d'Aplicacions i a la portada (targeta amb icona d'enllaç extern).
+  - QA: `mkdocs build --strict` sense avisos; axe (WCAG 2.1 A/AA) sense incidències a la portada, Aplicacions i l'app nova, en clar a 1280 px i en fosc a 375 px; sense desbordament horitzontal; provat canvi de connexió, exemples i error d'entrada.
 
 ### Pròximes passes (una per execució)
 
 | # | Feina | Estat |
 | --- | --- | --- |
-| D1 | Enllaçar el **Passaport Europeu** quan existeixi a la web de l'institut (ara és una targeta «en preparació» sense enllaç) | Pendent |
+| D1 | Enllaçar el **Passaport Europeu** quan existeixi a la web de l'institut | Fet (2026-12-23) |
 | D2 | App **Traçador de bucles** (PTD I U5): pas a pas d'un programa curt amb la taula de variables, sense intèrpret extern | Pendent |
-| D3 | App **Circuits i llei d'Ohm** (TEC U0): sèrie i paral·lel amb valors editables | Pendent |
+| D3 | App **Circuits i llei d'Ohm** (TEC U0): sèrie i paral·lel amb valors editables | Fet (2026-12-23) |
 | D4 | Il·lustracions SVG pròpies per a les capçaleres dels índexs de matèria | Pendent |
 | D5 | Enllaçar cada app des de l'índex de la seva matèria (targeta, sense tocar el text de la unitat) | Pendent |
+| D6 | Canviar l'enllaç del Passaport Europeu quan la web de l'institut passi de `/web_new/` a l'arrel del domini | Pendent (depèn del centre) |
 
 ### Decisions per revisar
 
@@ -258,3 +263,6 @@ Feina d'una tasca programada diferent de la de continguts (dies senars). No toca
 - **D-2. Color de la secció Aplicacions**: grana (`#be123c`, `#fb7185` en mode fosc), diferent dels quatre colors de matèria.
 - **D-3. El Passaport Europeu** encara no existeix a la web de l'institut; s'hi ha posat una targeta sense enllaç que diu que s'enllaçarà quan es publiqui.
 - **D-4. Enllaços subratllats a tota la web**: canvi visual petit però general, fet per complir WCAG 1.4.1 (l'enllaç no es distingia només pel color). Els títols de les targetes i els xips de la portada no se subratllen.
+- **D-5. Enllaç al Passaport Europeu a l'adreça de prova** (`https://iessoncladera.com/web_new/ca/aplicacions/passaport-europeu/`): és on es publica ara la versió nova de la web de l'institut. Quan el centre la mogui a l'arrel, l'enllaç s'haurà de canviar (tasca D6); són dues línies, a `docs/index.md` i `docs/aplicacions/index.md`.
+- **D-6. Circuit mixt fix** (R₁ en sèrie amb R₂ // R₃), el mateix tipus que l'exemple i l'exercici 0.4 de la unitat. Altres combinacions (dos paral·lels en sèrie, etc.) farien la interfície massa complexa per a una primera versió.
+- **D-7. Límits de l'app de circuits**: pila de 0,1 a 50 V i resistències d'1 Ω a 1 MΩ, en corrent continu, per mantenir-se dins el que es fa al taller i evitar resultats sense sentit.
