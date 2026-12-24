@@ -1,0 +1,83 @@
+{
+  "centre": "Taller de tecnologia",
+  "actualitzat": "2027-04-01",
+  "articles": [
+    {
+      "codi": "MB-01",
+      "nom": "micro:bit V2",
+      "categoria": "placa",
+      "quantitat": 24,
+      "ubicacio": "Armari 1",
+      "prestecs": [
+        {
+          "grup": "4tA",
+          "data": "2027-03-10",
+          "unitats": 8
+        },
+        {
+          "grup": "1rBatx",
+          "data": "2027-03-22",
+          "unitats": 10
+        }
+      ]
+    },
+    {
+      "codi": "MB-02",
+      "nom": "mBot2",
+      "categoria": "robot",
+      "quantitat": 10,
+      "ubicacio": "Armari 2",
+      "prestecs": [
+        {
+          "grup": "1rBatx",
+          "data": "2027-03-15",
+          "unitats": 6
+        }
+      ]
+    },
+    {
+      "codi": "SN-01",
+      "nom": "Sensor d'ultrasons",
+      "categoria": "sensor",
+      "quantitat": 12,
+      "ubicacio": "Calaix 3",
+      "prestecs": []
+    },
+    {
+      "codi": "SN-02",
+      "nom": "Sensor de temperatura",
+      "categoria": "sensor",
+      "quantitat": 15,
+      "ubicacio": "Calaix 3",
+      "prestecs": [
+        {
+          "grup": "4tB",
+          "data": "2027-03-18",
+          "unitats": 5
+        }
+      ]
+    },
+    {
+      "codi": "AC-01",
+      "nom": "Servomotor",
+      "categoria": "actuador",
+      "quantitat": 8,
+      "ubicacio": "Calaix 4",
+      "prestecs": []
+    },
+    {
+      "codi": "AC-02",
+      "nom": "Tira de LED",
+      "categoria": "actuador",
+      "quantitat": 6,
+      "ubicacio": "Calaix 4",
+      "prestecs": [
+        {
+          "grup": "4tA",
+          "data": "2027-03-10",
+          "unitats": 2
+        }
+      ]
+    }
+  ]
+}

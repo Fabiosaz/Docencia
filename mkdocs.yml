@@ -146,6 +146,8 @@ nav:
       - "Unitat 6. SQL (II): taules i dades relacionades": ptd2/u6-sql-taules.md
       - "Unitat 6. Banc d'exercicis d'SQL": ptd2/u6-exercicis.md
       - "Projecte del 2n trimestre: una base de dades per a un cas real": ptd2/projecte-2t-base-de-dades.md
+      - "Unitat 7. Fitxers i formats de dades": ptd2/u7-fitxers-formats.md
+      - "Unitat 7. Banc d'exercicis de fitxers i formats": ptd2/u7-exercicis.md
   - Aplicacions:
       - aplicacions/index.md
       - "Laboratori de portes lògiques": aplicacions/portes-logiques.md

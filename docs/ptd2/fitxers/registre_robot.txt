@@ -1,0 +1,16 @@
+# registre del robot: temps (s), acció, distància a l'obstacle (cm)
+0.0 avança 80
+0.5 avança 64
+1.0 avança 47
+1.5 avança 31
+2.0 gira 18
+2.5 gira 25
+3.0 avança 52
+3.5 avança 40
+4.0 avança 27
+4.5 gira 15
+5.0 gira 9
+5.5 enrere 9
+6.0 gira 30
+6.5 avança 75
+7.0 atura 75

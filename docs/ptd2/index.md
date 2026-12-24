@@ -71,12 +71,11 @@ Les lliçons 74 i 75 («Extras») es fan servir on cal: la lectura de teclat amb
 
     De l'anàlisi a les consultes: diagrama E-R, script SQL, dades de prova i 15 consultes, amb un exemple resolt i 18 exercicis de preparació.
 
+-   :material-file-delimited-outline: Unitat 7
 
--   :material-file-delimited-outline: Unitat 7 · en preparació
+    [Fitxers i formats de dades](u7-fitxers-formats.md)
 
-    Fitxers i formats de dades
-
-    
+    Tornam a Python: llegir i escriure fitxers de text, CSV i JSON, convertir formats i netejar dades. Amb 24 exercicis i un [banc de 39 més](u7-exercicis.md).
 
 -   :material-database-arrow-right-outline: Unitat 8 · en preparació
 
