@@ -61,6 +61,18 @@ Projectes tecnològics, electrònica analògica i digital, pneumàtica, control 
 
     Sensors, actuadors, controladors, robòtica, IoT i domòtica.
 
+-   :material-format-list-checks: Unitat 6 · Exercicis
+
+    [Banc d'exercicis de control, robòtica i IoT](u6-exercicis.md)
+
+    42 exercicis graduats amb solució: sensors, senyals, programes, robots i IoT.
+
+-   :material-home-automation: Projecte 2T
+
+    [Una maqueta domòtica amb micro:bit](projecte-2t-casa-intelligent.md)
+
+    Sensors, actuadors i ràdio en grups de 3, amb exemple resolt i rúbrica.
+
 -   :material-recycle: Unitat 7
 
     [Materials i tecnologia sostenible](u7-materials-sostenibles.md)

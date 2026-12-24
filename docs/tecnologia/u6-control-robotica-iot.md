@@ -335,6 +335,9 @@ Per practicar el control i la robòtica farem servir les **pràctiques amb micro
 | [6. Registre de temperatures](../ptd1/practiques/microbit-6-temperatures.md) | Recollida i anàlisi de dades d'un sensor |
 | [7. El robot gravadora](../ptd1/practiques/mbot2-7-gravadora.md) | Programació de moviments d'un robot |
 
+!!! tip "Més exercicis i el projecte del trimestre"
+    Al [banc d'exercicis de control, robòtica i IoT](u6-exercicis.md) hi ha 42 exercicis més, graduats per dificultat i amb solució (sistemes de control, sensors i actuadors, càlculs amb senyals, traça i escriptura de programes, robòtica, IoT i IA). El repte 6.2 es fa com a [projecte del 2n trimestre: una maqueta domòtica amb micro:bit](projecte-2t-casa-intelligent.md).
+
 ## 6.10. Reptes
 
 !!! example "Repte 6.1. Termòstat amb micro:bit"

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img">
+<title>Esquema del projecte: sensors, micro:bit de la maqueta, actuadors i micro:bit central per ràdio</title>
+<rect width="760" height="330" fill="#f8fafc"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111827"/></marker></defs>
+<g font-family="Helvetica, Arial, sans-serif" fill="#111827" font-size="14">
+<rect x="10" y="10" width="560" height="310" rx="14" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6" fill="none"/>
+<text x="290" y="306" text-anchor="middle" font-weight="bold" fill="#475569">La maqueta</text>
+<rect x="30" y="60" width="150" height="220" rx="10" stroke="#111827" stroke-width="2" fill="#dbeafe"/>
+<text x="105" y="85" text-anchor="middle" font-weight="bold">Sensors</text>
+<text x="105" y="115" text-anchor="middle">temperatura</text>
+<text x="105" y="140" text-anchor="middle">llum</text>
+<text x="105" y="165" text-anchor="middle">botons A i B</text>
+<text x="105" y="190" text-anchor="middle">acceleròmetre</text>
+<text x="105" y="215" text-anchor="middle">pins: porta,</text>
+<text x="105" y="235" text-anchor="middle">humitat…</text>
+<text x="105" y="265" text-anchor="middle" font-size="12" fill="#475569">LLEGIR</text>
+<rect x="215" y="105" width="150" height="130" rx="10" stroke="#111827" stroke-width="2" fill="#e2e8f0"/>
+<text x="290" y="140" text-anchor="middle" font-weight="bold">micro:bit</text>
+<text x="290" y="162" text-anchor="middle">controlador</text>
+<text x="290" y="190" text-anchor="middle" font-size="12">bucle infinit:</text>
+<text x="290" y="208" text-anchor="middle" font-size="12">si… llavors…</text>
+<text x="290" y="226" text-anchor="middle" font-size="12" fill="#475569">DECIDIR</text>
+<rect x="400" y="60" width="150" height="220" rx="10" stroke="#111827" stroke-width="2" fill="#dcfce7"/>
+<text x="475" y="85" text-anchor="middle" font-weight="bold">Actuadors</text>
+<text x="475" y="115" text-anchor="middle">LED (llums,</text>
+<text x="475" y="135" text-anchor="middle">ventilador)</text>
+<text x="475" y="160" text-anchor="middle">pantalla</text>
+<text x="475" y="185" text-anchor="middle">so</text>
+<text x="475" y="210" text-anchor="middle">servo (barrera,</text>
+<text x="475" y="230" text-anchor="middle">persiana)</text>
+<text x="475" y="265" text-anchor="middle" font-size="12" fill="#475569">ACTUAR</text>
+<line x1="180" y1="170" x2="212" y2="170" stroke="#111827" stroke-width="2" marker-end="url(#f)"/>
+<line x1="365" y1="170" x2="397" y2="170" stroke="#111827" stroke-width="2" marker-end="url(#f)"/>
+<rect x="600" y="105" width="145" height="130" rx="10" stroke="#111827" stroke-width="2" fill="#fef3c7"/>
+<text x="672" y="140" text-anchor="middle" font-weight="bold">micro:bit</text>
+<text x="672" y="162" text-anchor="middle">central</text>
+<text x="672" y="190" text-anchor="middle" font-size="12">mostra dades</text>
+<text x="672" y="208" text-anchor="middle" font-size="12">i avisa</text>
+<path d="M290,105 L290,40 L672,40 L672,102" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4" fill="none" marker-end="url(#f)"/>
+<text x="620" y="32" text-anchor="middle" font-size="13" fill="#92400e">ràdio (IoT)</text>
+</g>
+</svg>
