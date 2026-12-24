@@ -6,6 +6,39 @@ El **comerç electrònic** (en anglès, ***e-commerce***) és un fenomen global 
 
 En aquesta unitat aprofundirem en els diversos aspectes del comerç electrònic: des de la seva evolució històrica i la diversitat de models de negoci fins a les tecnologies que el fan possible i les dificultats a què s'enfronta. Analitzarem com s'adapten els diferents tipus de plataformes i negocis digitals a les necessitats canviants dels consumidors i com es gestionen aspectes clau com les transaccions econòmiques, la seguretat o la integració de tecnologies noves i molt disruptives, com les criptomonedes.
 
+!!! abstract "En poques paraules"
+    - **Comerç electrònic** = comprar i vendre per **internet**. Té avantatges (obert sempre, comparar preus, comprar de qualsevol lloc) i inconvenients (no pots tocar el producte, retards, fraus).
+    - Hi ha **molts de negocis digitals**: botigues en línia (**B2C**, **B2B**, **C2C**), *dropshipping*, afiliació, *marketplaces*, subscripcions i autònoms. Tots necessiten **visites** (trànsit web) per vendre.
+    - Les **factures digitals** valen igual que les de paper.
+    - Es pot pagar amb **targeta** (crèdit o dèbit), **passarel·les** (PayPal, Bizum...), **moneders** al mòbil, **transferència**, **criptomonedes** o **a terminis**. Cada forma té els seus riscs.
+    - Abans de pagar, **comprova** el preu total, qui ven, les opinions, les devolucions i que el pagament sigui segur. **Si és massa barat per ser veritat, desconfia.**
+
+<figure markdown="span">
+  ![Cinc passes d'una compra en línia: triar el producte, pagar a la passarel·la, autorització del banc, enviament i factura digital](img/d6/compra-en-linia.svg){ width="720" }
+  <figcaption>El camí d'una compra en línia. Cada passa té un apartat de la unitat: botigues (6.2), pagament (6.4), factura (6.3) i seguretat (6.5).</figcaption>
+</figure>
+
+### Vocabulari clau
+
+| Paraula | Què vol dir (fàcil) |
+| --- | --- |
+| **Comerç electrònic** | Comprar i vendre productes o serveis per internet. |
+| **B2C** | Una empresa ven a una persona (per exemple, una botiga de roba en línia). |
+| **B2B** | Una empresa ven a una altra empresa. |
+| **C2C** | Una persona ven a una altra persona (per exemple, roba de segona mà en una aplicació). |
+| ***Dropshipping*** | Vens un producte que no tens: el proveïdor l'envia directament al client. |
+| **Afiliació** | Recomanes un producte amb un enllaç especial i cobres una petita comissió si algú el compra. |
+| ***Marketplace*** | Web on molts de venedors diferents venen els seus productes en un sol lloc. |
+| **Subscripció** | Pagues una quota cada mes (o cada any) per un servei. |
+| **Trànsit web** | Les visites que arriben a un web. Sense visites no hi ha vendes. |
+| **SEO** | Millorar un web perquè surti més amunt a Google. |
+| **Factura digital** | Factura en format electrònic (PDF, XML...). Val igual que la de paper. |
+| **Passarel·la de pagament** | Servei que cobra el pagament de manera segura entre la botiga i el banc. |
+| **Moneder electrònic** | Aplicació del mòbil que guarda les targetes per pagar sense treure-les. |
+| **Criptomoneda** | Moneda digital que no controla cap banc central. El seu valor puja i baixa molt. |
+| **Pagament a terminis (BNPL)** | Compres ara i pagues després, en diverses quotes. Pot acabar en deutes. |
+| ***Phishing*** | Engany amb un correu, missatge o web fals per robar-te dades o doblers. |
+
 ## 6.1. Introducció al comerç electrònic
 
 El **comerç electrònic** és una de les revolucions més importants en la manera com es relacionen avui les empreses i els consumidors. Des d'uns inicis modestos fins a convertir-se en una força dominant del món empresarial, ha evolucionat per oferir una gran varietat de plataformes i oportunitats que superen les barreres tradicionals del comerç.
@@ -632,7 +665,550 @@ En aquest web tens moltíssims recursos per aprendre a protegir-te de tot tipus 
 
 ![Logotip de l'INCIBE](img/d6/logo-incibe.png){ width="300" }
 
+### 6.5.3. Abans de comprar: cinc comprovacions
+
+Tot el que has vist en aquest apartat es pot resumir en **cinc comprovacions** que convé fer sempre **abans de pagar**, sobretot si és la primera vegada que compres en una botiga.
+
+<figure markdown="span">
+  ![Llista de cinc comprovacions abans de pagar: preu total, qui ven, opinions, devolucions i pagament segur, amb un avís final: si és massa barat, desconfia](img/d6/cinc-comprovacions.svg){ width="680" }
+  <figcaption>Cinc comprovacions abans de pagar en una botiga en línia.</figcaption>
+</figure>
+
+1. **Preu total.** Suma-hi l'enviament i els extres. Un producte barat amb un enviament car pot sortir més car que un altre.
+2. **Qui ven?** Una botiga seriosa té un **avís legal** (sovint a la part de baix del web) amb el nom de l'empresa, el NIF i una adreça. Si no hi és, desconfia.
+3. **Opinions.** Cerca opinions de la botiga **en altres webs**. Si totes les opinions són de 5 estrelles i només surten al mateix web, desconfia.
+4. **Devolucions.** Mira quants de dies tens per tornar el producte i **qui paga l'enviament de tornada**.
+5. **Pagament segur.** L'adreça ha de començar per **https**. El candau vol dir que la connexió és xifrada, **no** que la botiga sigui de fiar. **No paguis mai** amb una transferència o un Bizum a una persona o botiga que no coneixes.
+
+!!! info "El dret de desistiment (14 dies)"
+    A la Unió Europea, quan compres **a una empresa** per internet, normalment tens **14 dies** des que reps el producte per tornar-lo **sense haver de donar cap explicació**. Si la botiga no diu el contrari, l'enviament de tornada el pagues **tu**. Si el producte és defectuós, el retorn el paga la botiga.
+
+    Hi ha **excepcions**: productes fets a mida o personalitzats, productes que es fan malbé ràpidament (menjar fresc), discos, pel·lícules o programes precintats si els has obert, entrades per a una data concreta... I **les compres a un particular** (per exemple, una persona que ven roba usada en una aplicació de segona mà) **no** tenen aquest dret.
+
+    Font: [«Returns and the right of withdrawal»](https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm), Your Europe (Comissió Europea), consultat el desembre de 2026.
+
+## 6.6. Exercicis de repàs
+
+Exercicis per repassar tota la unitat, del més fàcil (★) al més difícil (★★★). Respon primer tot sol i després obre la solució per comprovar-ho. Per als exercicis de càlcul pots fer servir la calculadora.
+
+### A. El comerç electrònic: història, avantatges i tendències
+
+!!! example "Repàs 6.1 ★ Vertader o fals"
+    1. El comerç electrònic és comprar i vendre productes o serveis per internet.
+    2. Amazon i eBay es van fundar als anys noranta.
+    3. Els primers sistemes de transferència electrònica de fons (EFT) són del segle XXI.
+    4. Una botiga en línia pot estar oberta 24 hores al dia, 7 dies a la setmana.
+    5. Al comerç electrònic sempre pots tocar i provar el producte abans de comprar-lo.
+    6. Les botigues en línia no paguen el lloguer d'un local físic.
+
+    ??? success "Solució"
+        1. **V**.
+        2. **V**.
+        3. **F**. Són dels **anys seixanta**.
+        4. **V**.
+        5. **F**. La **manca d'experiència tàctil** és un dels inconvenients.
+        6. **V**. És un dels motius de la **reducció de costos**.
+
+!!! example "Repàs 6.2 ★ Ordena la història"
+    Ordena aquests fets del més antic al més recent:
+
+    - **a)** Es funden Amazon i eBay.
+    - **b)** Apareix el sistema EDI per intercanviar documents comercials.
+    - **c)** Primers sistemes de transferència electrònica de fons (EFT).
+    - **d)** Amb els ordinadors personals apareixen les primeres botigues virtuals.
+
+    ??? success "Solució"
+        **c → b → d → a**: EFT (anys seixanta), EDI (anys setanta), primeres botigues virtuals (anys vuitanta) i Amazon i eBay (anys noranta).
+
+!!! example "Repàs 6.3 ★ Avantatge o inconvenient?"
+    Digues si cada frase és un **avantatge** (A) o un **inconvenient** (I) del comerç electrònic:
+
+    1. Pots comparar preus i opinions abans de comprar.
+    2. Si no hi ha cobertura, no pots comprar.
+    3. Una botiga petita pot vendre a tot el món.
+    4. El paquet arriba una setmana tard.
+    5. La botiga et recomana productes segons el que has mirat.
+    6. Algú et roba les dades de la targeta.
+    7. No has de pagar dependents ni local.
+    8. Hi ha tantes botigues que és molt difícil destacar.
+
+    ??? success "Solució"
+        Avantatges: **1, 3, 5 i 7** (facilitat per comparar, accés global, personalització i reducció de costos).
+
+        Inconvenients: **2, 4, 6 i 8** (dependència de la connectivitat, retards en el lliurament, seguretat i privacitat, i saturació del mercat).
+
+!!! example "Repàs 6.4 ★ Tria l'opció correcta"
+    Què és l'**omnicanalitat**?
+
+    - **a)** Vendre només a través de les xarxes socials.
+    - **b)** Que el client pugui comprar pel canal que vulgui (web, aplicació o botiga) amb la mateixa experiència.
+    - **c)** Tenir molts de canals de YouTube per fer publicitat.
+    - **d)** Enviar els paquets per vaixell, avió i camió alhora.
+
+    ??? success "Solució"
+        **b)** Per exemple, comprar per internet i recollir-ho a la botiga física. Les altres opcions no tenen res a veure amb la definició.
+
+!!! example "Repàs 6.5 ★★ Relaciona cada tendència amb un exemple"
+    | Tendència | Exemple |
+    | --- | --- |
+    | 1. Personalització | a) Una botiga de roba fa servir embalatges reciclats. |
+    | 2. Bots de conversa | b) Compres una camiseta directament des d'un vídeo d'una xarxa social. |
+    | 3. Comerç social | c) Un web de sèries et recomana títols segons el que has vist. |
+    | 4. Omnicanalitat | d) Una finestra del web respon les teves preguntes a qualsevol hora. |
+    | 5. Sostenibilitat | e) Demanes el cafè amb l'aplicació i el recols a la botiga. |
+
+    ??? success "Solució"
+        **1-c**, **2-d**, **3-b**, **4-e** i **5-a**.
+
+!!! example "Repàs 6.6 ★★ El vaixell encallat"
+    El 2021 el vaixell *Ever Given* va bloquejar el canal de Suez durant una setmana. Quin **inconvenient** del comerç electrònic mostra aquest fet? Explica en una frase com pot afectar una persona que ha comprat un producte fabricat a l'altra punta del món.
+
+    ??? success "Solució"
+        Mostra els **retards en el lliurament**: el comerç electrònic global depèn del transport. Una persona que ha comprat un producte que viatjava en vaixell pot rebre'l **molt més tard** del que li havien dit, perquè el vaixell no pot passar.
+
+### B. Tipus de negocis digitals
+
+!!! example "Repàs 6.7 ★ B2C, B2B o C2C?"
+    Classifica cada compra:
+
+    1. Compres unes sabatilles al web d'una marca.
+    2. Un restaurant compra 200 cadires a una fàbrica per internet.
+    3. Vens el teu patinet usat a una altra persona amb una aplicació.
+    4. Una empresa compra llicències de programari per als seus ordinadors.
+    5. La teva tia compra un llibre en una llibreria en línia.
+    6. Compres una jaqueta de segona mà que penja un altre usuari.
+
+    ??? success "Solució"
+        - **B2C**: 1 i 5 (empresa → persona).
+        - **B2B**: 2 i 4 (empresa → empresa).
+        - **C2C**: 3 i 6 (persona → persona).
+
+!!! example "Repàs 6.8 ★ Tria l'opció correcta"
+    En el *dropshipping*, **qui envia el producte** al client?
+
+    - **a)** El venedor, des del seu magatzem.
+    - **b)** El client l'ha d'anar a cercar a la botiga.
+    - **c)** El proveïdor o majorista, directament.
+    - **d)** L'empresa de publicitat que ha fet l'anunci.
+
+    ??? success "Solució"
+        **c)** El venedor **no té** el producte: quan algú compra, el venedor el compra al proveïdor i és el proveïdor qui l'envia al client.
+
+!!! example "Repàs 6.9 ★★ Ordena el *dropshipping*"
+    Ordena les passes:
+
+    - **a)** El proveïdor empaqueta el producte i l'envia al client.
+    - **b)** El venedor crea la botiga en línia i hi publica productes que no té.
+    - **c)** El venedor compra el producte al proveïdor.
+    - **d)** Un client compra i paga a la botiga.
+
+    ??? success "Solució"
+        **b → d → c → a**. El venedor guanya la diferència entre el que paga el client i el que paga ell al proveïdor (el marge).
+
+!!! example "Repàs 6.10 ★★ Vertader o fals: el *dropshipping*"
+    1. Per començar, no cal comprar un estoc gran de productes.
+    2. El venedor controla com arriba empaquetat el producte.
+    3. Aconseguir clients pot sortir molt car (publicitat, web, xarxes).
+    4. Les devolucions són fàcils i les paga el proveïdor.
+    5. Els temps d'entrega solen ser més llargs que si tens el teu magatzem.
+
+    ??? success "Solució"
+        1. **V**. Només es compra el producte quan ja s'ha venut.
+        2. **F**. No controla l'empaquetatge ni l'enviament, i això pot perjudicar la imatge de la marca.
+        3. **V**.
+        4. **F**. Les devolucions són un maldecap i els costos els assumeix el **venedor**.
+        5. **V**.
+
+!!! example "Repàs 6.11 ★★ Quant guanya un afiliat?"
+    Na Marta té un blog de cuina amb enllaços d'afiliat. Fes servir les dades de l'apartat 6.2.3: un **3 %** de les visites clica l'enllaç, un **2 %** dels clics acaba comprant i l'afiliat cobra un **3,5 %** de les vendes.
+
+    Aquest mes el blog ha tengut **10.000 visites** i cada compra és, de mitjana, de **40 €**.
+
+    1. Quantes persones han clicat l'enllaç?
+    2. Quantes compres hi ha hagut?
+    3. Quants d'euros s'han venut?
+    4. Quant cobra na Marta?
+
+    ??? success "Solució"
+        1. Clics: 10.000 × 0,03 = **300**.
+        2. Compres: 300 × 0,02 = **6**.
+        3. Vendes: 6 × 40 € = **240 €**.
+        4. Comissió: 240 € × 0,035 = **8,40 €**.
+
+        Amb 10.000 visites, només 8,40 € al mes. Per això la unitat diu que l'afiliació només surt a compte si tens **moltíssim de trànsit**.
+
+!!! example "Repàs 6.12 ★★★ Quantes visites calen?"
+    Amb les mateixes dades de l'exercici anterior, quantes **visites** hauria de tenir el blog de na Marta per guanyar **100 €** al mes? Fes-ho passa a passa.
+
+    ??? success "Solució"
+        1. Vendes necessàries: 100 € ÷ 0,035 = **2.857,14 €**.
+        2. Compres: 2.857,14 € ÷ 40 € = 71,43 → calen **72 compres** (no pot haver-hi mitja compra; arrodonim cap amunt).
+        3. Clics: 72 ÷ 0,02 = **3.600 clics**.
+        4. Visites: 3.600 ÷ 0,03 = **120.000 visites**.
+
+        Calen unes **120.000 visites al mes** per guanyar 100 €.
+
+!!! example "Repàs 6.13 ★ Relaciona cada negoci amb el seu model"
+    | Negoci | Model |
+    | --- | --- |
+    | 1. Pagues cada mes per jugar a una biblioteca de videojocs. | a) *Marketplace* |
+    | 2. Un web reuneix milers de venedors d'artesania. | b) Afiliació |
+    | 3. Una dissenyadora ofereix els seus serveis en una plataforma per a autònoms. | c) Subscripció |
+    | 4. Un *youtuber* posa un enllaç especial a la descripció i cobra si compres. | d) *Dropshipping* |
+    | 5. Una botiga ven fundes de mòbil que envia directament un proveïdor de l'estranger. | e) Treballadors autònoms |
+
+    ??? success "Solució"
+        **1-c**, **2-a**, **3-e**, **4-b** i **5-d**.
+
+!!! example "Repàs 6.14 ★★ Quant gastes en subscripcions?"
+    Una família paga cada mes tres subscripcions: una de sèries de **9,99 €**, una de música de **5,99 €** i una de videojocs de **12,99 €**.
+
+    1. Quant paga cada mes?
+    2. Quant paga en un any?
+    3. La de sèries ofereix un **pla anual de 99 €**. Quant s'estalviarien en un any si el triassin?
+
+    ??? success "Solució"
+        1. 9,99 + 5,99 + 12,99 = **28,97 € al mes**.
+        2. 28,97 × 12 = **347,64 € a l'any**.
+        3. Pagant cada mes: 9,99 × 12 = 119,88 €. Amb el pla anual: 99 €. Estalvi: 119,88 − 99 = **20,88 €**.
+
+        Per això a les empreses els interessen les subscripcions: són **ingressos que arriben cada mes**.
+
+!!! example "Repàs 6.15 ★ Com arriben les visites?"
+    Relaciona cada estratègia per generar trànsit web amb el que fa:
+
+    | Estratègia | Què fa |
+    | --- | --- |
+    | 1. SEO | a) Pagues cada vegada que algú clica el teu anunci. |
+    | 2. Publicitat de pagament per clic | b) Envies ofertes a la llista de subscriptors. |
+    | 3. Màrqueting a les xarxes socials | c) Millores el web perquè surti més amunt a Google. |
+    | 4. Màrqueting per correu electrònic | d) Dues marques que no competeixen treuen un producte junts. |
+    | 5. Màrqueting de continguts | e) Publiques vídeos i històries per atreure seguidors cap al web. |
+    | 6. Col·laboracions | f) Escrius articles útils en un blog sobre el teu tema. |
+
+    ??? success "Solució"
+        **1-c**, **2-a**, **3-e**, **4-b**, **5-f** i **6-d**.
+
+!!! example "Repàs 6.16 ★★ Surt a compte l'anunci?"
+    Una botiga paga **0,40 €** per cada clic d'un anunci. Aquest mes l'anunci ha rebut **500 clics** i un **2 %** dels clics han acabat en compra. Cada compra deixa a la botiga **15 €** de benefici.
+
+    1. Quant ha costat l'anunci?
+    2. Quantes compres ha portat?
+    3. Quant de benefici han deixat aquestes compres?
+    4. La botiga hi ha guanyat o hi ha perdut? Quant?
+
+    ??? success "Solució"
+        1. 500 × 0,40 € = **200 €**.
+        2. 500 × 0,02 = **10 compres**.
+        3. 10 × 15 € = **150 €**.
+        4. 150 € − 200 € = **−50 €**: hi ha **perdut 50 €**. Tenir visites no basta: han de **comprar**.
+
+!!! example "Repàs 6.17 ★★ Ser autònom per internet"
+    Digues si cada frase és un **avantatge** (A) o un **inconvenient** (I) de treballar com a autònom en plataformes digitals:
+
+    1. Pots treballar des de qualsevol lloc.
+    2. Un mes guanyes molt i l'altre gairebé res.
+    3. Pots trobar clients d'altres països.
+    4. No tens vacances pagades.
+    5. Tu decideixes l'horari.
+    6. Hi ha moltíssima competència.
+
+    ??? success "Solució"
+        Avantatges: **1, 3 i 5** (flexibilitat, mercat global i autonomia).
+
+        Inconvenients: **2, 4 i 6** (ingressos inestables, sense beneficis laborals i competència ferotge).
+
+### C. Factures i formes de pagament
+
+!!! example "Repàs 6.18 ★ Vertader o fals: factures digitals"
+    1. Una factura digital té la mateixa informació que una de paper.
+    2. Una factura digital no té validesa legal.
+    3. Facturae és un format de factura electrònica molt utilitzat a Espanya.
+    4. La signatura digital serveix per demostrar que la factura no s'ha modificat.
+    5. FACe és la plataforma de l'Administració per rebre factures electròniques.
+    6. Les factures digitals gasten més paper que les tradicionals.
+
+    ??? success "Solució"
+        1. **V**.
+        2. **F**. Té la **mateixa validesa** que la de paper si compleix la normativa.
+        3. **V**.
+        4. **V**. També certifica que prové de l'emissor legítim.
+        5. **V**.
+        6. **F**. Redueixen el consum de paper (**sostenibilitat**).
+
+!!! example "Repàs 6.19 ★ Crèdit o dèbit?"
+    Digues si cada frase parla d'una targeta de **crèdit** (C) o de **dèbit** (D):
+
+    1. Els doblers surten del compte immediatament.
+    2. Pots gastar ara i pagar el mes que ve.
+    3. Només pots gastar el que tens al compte.
+    4. Pagar a terminis pot comportar interessos.
+    5. Ajuda a controlar les despeses i evitar deutes.
+
+    ??? success "Solució"
+        **Crèdit**: 2 i 4. **Dèbit**: 1, 3 i 5.
+
+!!! example "Repàs 6.20 ★ Tria l'opció correcta"
+    Què fa una **passarel·la de pagament**?
+
+    - **a)** Envia el paquet des del magatzem fins a casa.
+    - **b)** Fa d'intermediària segura entre el web de la botiga i el banc.
+    - **c)** Fabrica targetes de crèdit noves.
+    - **d)** Escriu les opinions dels clients.
+
+    ??? success "Solució"
+        **b)** Captura les dades de pagament, les envia xifrades al banc i torna la resposta (autoritzat o rebutjat) a la botiga.
+
+!!! example "Repàs 6.21 ★★ Ordena el pagament"
+    Ordena el que passa quan pagues en una botiga en línia:
+
+    - **a)** La passarel·la informa la botiga si el pagament s'ha acceptat.
+    - **b)** Escrius les dades de la targeta i prems «Pagar».
+    - **c)** El banc autoritza o rebutja el pagament.
+    - **d)** La passarel·la envia les dades xifrades al banc.
+
+    ??? success "Solució"
+        **b → d → c → a**. Tot això passa en pocs segons.
+
+!!! example "Repàs 6.22 ★ Relaciona cada forma de pagament"
+    | Forma de pagament | Descripció |
+    | --- | --- |
+    | 1. Bizum | a) Aplicació del mòbil que guarda les targetes i paga acostant el mòbil al datàfon. |
+    | 2. Moneder electrònic | b) Moneda digital que no controla cap banc central. |
+    | 3. Transferència SEPA | c) Pagament ràpid només amb el número de telèfon. |
+    | 4. Criptomoneda | d) Compres ara i pagues en quotes. |
+    | 5. Pagament a terminis (BNPL) | e) Targeta que crees per a una sola compra i després elimines. |
+    | 6. Targeta virtual | f) Enviar euros d'un compte bancari a un altre dins d'Europa. |
+
+    ??? success "Solució"
+        **1-c**, **2-a**, **3-f**, **4-b**, **5-d** i **6-e**.
+
+!!! example "Repàs 6.23 ★★ Compra ara, paga després"
+    Una rentadora costa **420 €**. La botiga ofereix dues opcions de pagament a terminis:
+
+    - **Opció 1**: 3 quotes sense interessos. Si pagues una quota tard, hi ha una **comissió de 10 €**.
+    - **Opció 2**: 12 quotes de **37,50 €**.
+
+    1. Quant és cada quota de l'opció 1?
+    2. Quant pagaries en total amb l'opció 1 si pagues **una** quota tard?
+    3. Quant pagaries en total amb l'opció 2? Quants d'euros més que el preu?
+    4. Quin risc d'aquesta forma de pagament explica la unitat?
+
+    ??? success "Solució"
+        1. 420 ÷ 3 = **140 €** cada quota.
+        2. 420 + 10 = **430 €**.
+        3. 12 × 37,50 = **450 €**, és a dir, **30 € més** (un 7,14 % més que el preu).
+        4. Que és fàcil **acumular deutes** perquè no pagues res al principi, i que hi pot haver **comissions per retard o despeses de gestió**.
+
+!!! example "Repàs 6.24 ★★ Vertader o fals: criptomonedes"
+    1. Les criptomonedes les controla el Banc d'Espanya.
+    2. Funcionen amb la tecnologia *blockchain* (cadena de blocs).
+    3. El Bitcoin va ser la primera criptomoneda.
+    4. El seu valor és sempre estable.
+    5. Al voltant de les criptomonedes hi ha moltes estafes.
+
+    ??? success "Solució"
+        1. **F**. No les controla **cap entitat central**.
+        2. **V**.
+        3. **V**. Es va crear el 2009.
+        4. **F**. Pot **pujar i baixar molt** en poc temps.
+        5. **V**. No són una inversió segura.
+
+### D. Comprar amb seguretat
+
+!!! example "Repàs 6.25 ★ Tria l'opció correcta"
+    L'**autenticació en dues passes (2FA)** normalment combina...
+
+    - **a)** dues contrasenyes diferents.
+    - **b)** una cosa que saps (la contrasenya) i una cosa que tens (un codi al mòbil).
+    - **c)** el nom d'usuari i el correu electrònic.
+    - **d)** el número de la targeta i la data de caducitat.
+
+    ??? success "Solució"
+        **b)** Si algú et roba la contrasenya, encara li falta el codi que arriba al **teu** mòbil.
+
+!!! example "Repàs 6.26 ★★ Detecta el *phishing*"
+    Has rebut aquest SMS (inventat per a l'exercici). Troba **quatre senyals** que indiquen que és un engany i digues què has de fer.
+
+    > «AVIS: El seu paquet esta retingut a la duana. Pagui 1,99 EUR de taxes en les proximes 2 hores o sera retornat: http://paquet-entrega-taxes.xyz/pagar»
+
+    ??? success "Solució"
+        Senyals (n'hi ha més de quatre):
+
+        - **Urgència**: «en les pròximes 2 hores».
+        - Et demana **doblers** (encara que siguin pocs: el que volen són les **dades de la targeta**).
+        - L'enllaç **no és d'una empresa coneguda** i comença per **http**, sense la «s».
+        - Errors d'ortografia i sense accents.
+        - No diu **quin paquet** ni de quina botiga, ni el teu nom.
+
+        Què has de fer: **no clicar l'enllaç**, no respondre i esborrar el missatge. Si esperes un paquet, comprova-ho entrant tu mateix a la botiga on l'has comprat.
+
+!!! example "Repàs 6.27 ★★ Quin frau és?"
+    Relaciona cada cas amb el tipus de frau:
+
+    1. Algú fa compres amb una targeta clonada.
+    2. Un correu que sembla del teu banc et demana la contrasenya.
+    3. Un client rep el paquet, però diu al banc que no li ha arribat per recuperar els doblers.
+    4. Algú fa servir el nom, l'adreça i el DNI d'una altra persona per comprar.
+
+    Tipus: **a)** *phishing* · **b)** robatori d'identitat · **c)** frau amb targetes · **d)** frau amistós.
+
+    ??? success "Solució"
+        **1-c**, **2-a**, **3-d** i **4-b**.
+
+!!! example "Repàs 6.28 ★★ El puc tornar?"
+    Fes servir el requadre del **dret de desistiment** (apartat 6.5.3). Digues si cada persona té dret a tornar el producte en 14 dies sense donar explicacions:
+
+    1. Na Laia ha comprat una samarreta en una botiga en línia i la va rebre fa 5 dies.
+    2. En Joan ha encarregat una tassa amb la seva foto imprimida.
+    3. Na Clara ha comprat un videojoc en disc precintat i ja l'ha obert.
+    4. En Pau ha comprat una jaqueta usada a una altra persona en una aplicació de segona mà.
+    5. N'Aina ha comprat uns auriculars a una botiga en línia i els va rebre fa 20 dies.
+
+    ??? success "Solució"
+        1. **Sí**: compra a una empresa i és dins els 14 dies.
+        2. **No**: és un producte **personalitzat**.
+        3. **No**: és un producte **precintat que s'ha obert**.
+        4. **No**: les compres **a un particular** no tenen aquest dret.
+        5. **No**: han passat **més de 14 dies** (si els auriculars no funcionen, sí que pot reclamar, però per una altra via: la garantia).
+
+### E. Repàs de tota la unitat
+
+!!! example "Repàs 6.29 ★★★ Un negoci de fundes de mòbil"
+    Un amic vol vendre fundes de mòbil per internet amb *dropshipping* i pensa que «és doblers fàcils». Dona-li **tres consells** basats en la unitat: un sobre el **model de negoci**, un sobre el **trànsit web** i un sobre la **seguretat** dels pagaments.
+
+    ??? success "Solució"
+        Resposta orientativa (n'hi ha d'altres de correctes):
+
+        - **Model de negoci**: no controlarà l'enviament ni l'empaquetatge, les devolucions les haurà de pagar ell i depèn de l'estoc del proveïdor. Ha de triar molt bé el proveïdor.
+        - **Trànsit web**: sense visites no vendrà res. Haurà de combinar estratègies (xarxes socials, SEO, publicitat), i la publicitat costa doblers (exercici 6.16).
+        - **Seguretat**: que faci servir una **passarel·la de pagament** coneguda amb **https**, i que no demani mai transferències a desconeguts.
+
+        Comprova que cada consell surt de la unitat i que no promet guanys segurs.
+
+!!! example "Repàs 6.30 ★★★ Guia de compra segura per a la família"
+    Escriu una guia curta (de **6 a 8 consells**) perquè una persona de la teva família que compra per primera vegada per internet ho faci amb seguretat. Fes frases curtes que comencin amb un verb.
+
+    ??? success "Solució"
+        Comprova que la teva guia:
+
+        - Té de **6 a 8 consells** curts que comencen amb un verb («Comprova...», «Cerca...», «No paguis...»).
+        - Inclou les **cinc comprovacions** de l'apartat 6.5.3: preu total, qui ven, opinions, devolucions i pagament segur.
+        - Parla del ***phishing***: no clicar enllaços de missatges que demanen pagar o posar dades.
+        - Recomana l'**autenticació en dues passes** o una **targeta virtual** per pagar.
+        - Recorda el **dret de desistiment** (14 dies, si compres a una empresa).
+        - No té cap consell fals o perillós (per exemple, «paga sempre per transferència, que és més segur»).
+
+## 6.7. Pràctica guiada: compara una compra en tres botigues
+
+En aquesta pràctica faràs com si haguessis de comprar un producte i el compararàs en **tres botigues en línia**. **No compraràs res**: només miraràs, ompliràs una fitxa i decidiràs on el compraries i per què.
+
+!!! info "Abans de començar"
+    - **No facis cap compra, no creïs cap compte i no escriguis cap dada personal** (nom, adreça, telèfon ni targeta) en cap web.
+    - Tria un producte de **menys de 60 €** que podries necessitar (uns auriculars, una motxilla, un llibre, un cable de càrrega...). Totes tres botigues han de vendre **el mateix producte** (mateixa marca i model) o un de molt semblant.
+    - Almenys **una** de les tres botigues ha de ser un *marketplace* o una aplicació de segona mà, perquè hi vegis diferències.
+    - Si no tens ordinador o el web no deixa veure les dades, fes la **versió B** (al final).
+    - **Durada**: dues sessions.
+
+### La fitxa
+
+Copia aquesta taula en un document i omple-la a mesura que fas els passos.
+
+| Què comprov | Botiga 1 | Botiga 2 | Botiga 3 |
+| --- | --- | --- | --- |
+| Nom de la botiga i tipus (B2C, *marketplace*, C2C) | | | |
+| Preu del producte | | | |
+| Preu de l'enviament | | | |
+| **Preu total** | | | |
+| Quan arriba | | | |
+| Qui ven (empresa o particular) i si té avís legal | | | |
+| Opinions en altres webs | | | |
+| Devolucions: quants dies i qui paga el retorn | | | |
+| Formes de pagament | | | |
+| L'adreça comença per **https** | | | |
+
+### Pas 1. Tria el producte
+
+Escriu quin producte has triat i per què el necessitaries. Apunta la **marca i el model**, perquè comparis el mateix producte a les tres botigues.
+
+### Pas 2. Cerca tres botigues
+
+Cerca el producte i tria **tres botigues diferents**. Escriu a la fitxa el nom i el tipus de cada una: és una empresa que ven els seus productes (B2C), un *marketplace* amb molts de venedors o una aplicació on venen particulars (C2C)?
+
+### Pas 3. El preu total
+
+Apunta el preu del producte i el de l'enviament i **suma'ls**. Mira també si hi ha **extres** (per exemple, un recàrrec per pagar d'una manera concreta). Si l'enviament depèn del codi postal, fes servir el **del centre**, no el de casa teva.
+
+### Pas 4. Qui ven?
+
+Cerca l'**avís legal** (normalment, a la part de baix de la pàgina). Apunta si hi ha el nom de l'empresa, un NIF i una adreça. No cal copiar-los: escriu només **sí** o **no**. En un *marketplace*, mira si ven la mateixa plataforma o un altre venedor.
+
+### Pas 5. Opinions
+
+Cerca opinions de cada botiga **en un altre web** (no a la mateixa botiga). Escriu-ne un resum d'una línia: moltes o poques, bones o dolentes.
+
+### Pas 6. Devolucions
+
+Cerca la pàgina de **devolucions** de cada botiga. Apunta **quants de dies** tens i **qui paga** l'enviament de tornada. Recorda el dret de desistiment de l'apartat 6.5.3: si compres a un **particular**, normalment no el tens.
+
+### Pas 7. Pagament
+
+Apunta **quines formes de pagament** accepta (targeta, PayPal, Bizum, a terminis...) i si l'adreça comença per **https**. Per veure les formes de pagament **no cal arribar a la pantalla de pagar**: sovint surten a la part de baix del web o a les preguntes freqüents.
+
+### Pas 8. La meva decisió
+
+Davall de la fitxa, escriu **on compraries el producte** i explica-ho en **tres frases**: una sobre el **preu total**, una sobre la **confiança** (qui ven, opinions, pagament) i una sobre les **devolucions**. Si alguna botiga **no** et dona confiança, explica per què.
+
+### Versió B: tres botigues inventades
+
+Si no fas la pràctica amb botigues reals, omple la fitxa amb aquestes tres botigues **inventades** que venen els mateixos auriculars:
+
+| Dada | Botiga A | Botiga B | Venedor C |
+| --- | --- | --- | --- |
+| Tipus | Botiga en línia d'una empresa | Web d'una botiga desconeguda | Particular en una aplicació de segona mà |
+| Preu del producte | 39,90 € | 24,99 € | 30,00 € (usats, «com nous») |
+| Enviament | 4,95 € | Gratis | 3,49 € |
+| Quan arriba | 2-3 dies | 15-30 dies | 3-5 dies |
+| Avís legal | Sí: nom de l'empresa, NIF i adreça | No n'hi ha | No n'hi ha (és una persona) |
+| Opinions | Moltes en altres webs, la majoria bones | Només al mateix web, totes de 5 estrelles | 12 valoracions bones del venedor a l'aplicació |
+| Devolucions | 14 dies; el retorn el pagues tu (3,50 €) | «No s'admeten devolucions» | No n'accepta |
+| Pagament | Targeta, PayPal o Bizum, amb https | Només transferència a un compte estranger | Pagament dins l'aplicació |
+| Adreça | https | https | https |
+
+Respon:
+
+1. Quin és el **preu total** a cada botiga?
+2. Quina és la més barata? Hi compraries? Per què?
+3. Quant més cara és la botiga A que la C?
+4. Si compres a la botiga A i després tornes els auriculars, quant costa l'enviament de tornada i qui el paga?
+5. On compraries? Justifica-ho en tres frases (preu, confiança i devolucions).
+
+??? success "Solució de la versió B"
+    1. **A**: 39,90 + 4,95 = **44,85 €**. **B**: 24,99 + 0 = **24,99 €**. **C**: 30,00 + 3,49 = **33,49 €**.
+    2. La més barata és la **B**, però **no s'hi hauria de comprar**: no té avís legal, les opinions només són al seu web i totes de 5 estrelles, no accepta devolucions (quan normalment, si compres a una empresa, tens 14 dies) i només deixa pagar per **transferència a un compte estranger**, que és molt difícil de recuperar si és una estafa. És el cas de «massa barat per ser veritat».
+    3. 44,85 − 33,49 = **11,36 €** més cara.
+    4. Costa **3,50 €** i el pagues **tu**, com diu la botiga (és el que passa normalment si la botiga no diu el contrari). Per això convé pensar-s'ho bé abans de comprar.
+    5. Resposta orientativa: la **botiga A** és la més segura. És la més cara (44,85 €), però és una **empresa identificada**, té **bones opinions en altres webs**, permet pagar amb **targeta, PayPal o Bizum** amb https i tens **14 dies** per tornar-los. El **venedor C** també pot ser una opció raonable si t'estimes més estalviar 11,36 € i acceptes que són **usats** i que **no els pots tornar**, perquè és un particular. La **botiga B**, mai.
+
+### Llista de comprovació i avaluació
+
+Cada punt val **1 punt** (total: 10).
+
+- [ ] Has triat **un producte concret** (marca i model) de menys de 60 €.
+- [ ] Has comparat **tres botigues** i n'has escrit el **tipus** (B2C, *marketplace* o C2C).
+- [ ] Has calculat bé el **preu total** a les tres (producte + enviament + extres).
+- [ ] Has apuntat **quan arriba** a cada una.
+- [ ] Has comprovat si cada botiga té **avís legal**.
+- [ ] Has cercat **opinions en altres webs** i n'has fet un resum.
+- [ ] Has apuntat les **devolucions** (dies i qui paga el retorn) i saps si tens dret de desistiment.
+- [ ] Has apuntat les **formes de pagament** i si l'adreça és **https**.
+- [ ] La **decisió** té tres frases (preu, confiança i devolucions) i és coherent amb la fitxa.
+- [ ] **No has comprat res ni has escrit cap dada personal** en cap web.
+
+!!! warning "Recorda"
+    En aquesta pràctica **no s'ha de pagar res ni fer cap compte**. Si un web et demana dades per veure el preu o et surt una finestra que diu que has guanyat un premi, **tanca-la** i tria una altra botiga.
+
 ---
 
 !!! quote "Font"
-    Unitat traduïda i adaptada de [«Tema 6. Comercio electrónico»](https://lopegonzalez.es/eso-y-bachillerato/digitalizacion-4o-eso/tema-6-comercio-electronico/), de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis: traducció al català, adaptació al currículum de les Illes Balears i reorganització del format. S'han actualitzat les dades sobre El Salvador, Google Wallet i Samsung Wallet; s'ha afegit un avís sobre els riscs de les criptomonedes; s'han generalitzat algunes afirmacions sobre empreses concretes que no s'han pogut verificar, i s'ha suprimit un exemple de butlletí de pagament. Els vídeos són en castellà.
+    Unitat traduïda i adaptada de [«Tema 6. Comercio electrónico»](https://lopegonzalez.es/eso-y-bachillerato/digitalizacion-4o-eso/tema-6-comercio-electronico/), de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis: traducció al català, adaptació al currículum de les Illes Balears i reorganització del format. S'han actualitzat les dades sobre El Salvador, Google Wallet i Samsung Wallet; s'ha afegit un avís sobre els riscs de les criptomonedes; s'han generalitzat algunes afirmacions sobre empreses concretes que no s'han pogut verificar, i s'ha suprimit un exemple de butlletí de pagament. Els vídeos són en castellà. El resum «En poques paraules», el vocabulari, els esquemes de la compra en línia i de les cinc comprovacions (SVG propis, CC BY-NC-SA 4.0), l'apartat 6.5.3, els exercicis de repàs (6.6) i la pràctica guiada (6.7) són d'elaboració pròpia; el requadre del dret de desistiment resumeix la pàgina de [Your Europe](https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm) (Comissió Europea). Les dades dels exercicis de càlcul i de les botigues de la versió B són inventades. Les fotos, captures i logotips de la unitat són de les seves entitats o autors; es revisaran més endavant per substituir-los per material propi o amb llicència lliure.

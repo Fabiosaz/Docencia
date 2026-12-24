@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img" aria-label="Com funciona una compra en línia, en cinc passes. Primer, tries el producte a la botiga web. Segon, pagues a la passarel·la de pagament, amb connexió xifrada. Tercer, el banc autoritza o rebutja el pagament. Quart, la botiga t'envia el producte a casa o el vas a recollir. Cinquè, reps la factura digital i la guardes. Davall: si el producte no t'agrada, normalment tens 14 dies per tornar-lo si l'has comprat a una empresa.">
+<rect width="720" height="270" rx="16" fill="#f8fafc"/>
+<text x="360" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Una compra en línia en cinc passes</text>
+<rect x="14.0" y="58" width="124" height="128" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="76.0" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8" text-anchor="middle">1. Tries</text>
+<text x="76.0" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">el producte</text>
+<text x="76.0" y="150" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">a la botiga web</text>
+<path d="M140.0 122 L154.0 122" stroke="#475569" stroke-width="2.5"/><path d="M154.0 116 L160.0 122 L154.0 128 Z" fill="#475569"/>
+<rect x="156.0" y="58" width="124" height="128" rx="12" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="218.0" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#6d28d9" text-anchor="middle">2. Pagues</text>
+<text x="218.0" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">a la passarel·la</text>
+<text x="218.0" y="150" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">(connexió xifrada)</text>
+<path d="M282.0 122 L296.0 122" stroke="#475569" stroke-width="2.5"/><path d="M296.0 116 L302.0 122 L296.0 128 Z" fill="#475569"/>
+<rect x="298.0" y="58" width="124" height="128" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="360.0" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#b45309" text-anchor="middle">3. El banc</text>
+<text x="360.0" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">diu sí o no</text>
+<text x="360.0" y="150" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">al pagament</text>
+<path d="M424.0 122 L438.0 122" stroke="#475569" stroke-width="2.5"/><path d="M438.0 116 L444.0 122 L438.0 128 Z" fill="#475569"/>
+<rect x="440.0" y="58" width="124" height="128" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="502.0" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#15803d" text-anchor="middle">4. T'ho</text>
+<text x="502.0" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">envien a casa</text>
+<text x="502.0" y="150" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">o ho recolliràs</text>
+<path d="M566.0 122 L580.0 122" stroke="#475569" stroke-width="2.5"/><path d="M580.0 116 L586.0 122 L580.0 128 Z" fill="#475569"/>
+<rect x="582.0" y="58" width="124" height="128" rx="12" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="644.0" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#be185d" text-anchor="middle">5. Reps</text>
+<text x="644.0" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">la factura</text>
+<text x="644.0" y="150" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">digital i ho guardes</text>
+<rect x="24" y="206" width="672" height="44" rx="10" fill="#e2e8f0"/>
+<text x="360" y="234" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1e293b" text-anchor="middle">No t'agrada? Si l'has comprat a una empresa, normalment tens 14 dies per tornar-lo.</text>
+</svg>

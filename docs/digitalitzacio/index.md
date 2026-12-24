@@ -51,7 +51,7 @@ Aquests blocs es desenvolupen en set unitats i un projecte per trimestre:
 
     [Comerç electrònic](u6-comerc-electronic.md)
 
-    Negocis digitals, factures, formes de pagament i compres segures.
+    Negocis digitals, factures, formes de pagament i compres segures. 30 exercicis de repàs i pràctica: compara una compra en tres botigues.
 
 -   :material-account-group-outline: Unitat 7 · Bloc 4
 

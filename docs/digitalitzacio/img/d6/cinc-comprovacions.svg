@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-label="Cinc comprovacions abans de pagar. Una, el preu total: producte, enviament i extres. Dues, qui ven: l'avís legal ha de dir el nom, el NIF i l'adreça de l'empresa. Tres, les opinions: cerca-les en altres webs, no només a la botiga. Quatre, les devolucions: quants dies tens i qui paga el retorn. Cinc, pagament segur: adreça amb https i mai transferències a desconeguts. Davall, un avís en vermell: si és massa barat per ser veritat, desconfia.">
+<rect width="720" height="380" rx="16" fill="#f8fafc"/>
+<text x="360" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Abans de pagar: cinc comprovacions</text>
+<rect x="40" y="56" width="640" height="42" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="68" cy="77" r="14" fill="#15803d"/>
+<text x="68" y="82" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="96" y="83" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#14532d" text-anchor="start">Preu total</text>
+<text x="264" y="83" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="start">producte + enviament + extres</text>
+<rect x="40" y="108" width="640" height="42" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="68" cy="129" r="14" fill="#15803d"/>
+<text x="68" y="134" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="96" y="135" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#14532d" text-anchor="start">Qui ven?</text>
+<text x="264" y="135" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="start">avís legal: nom, NIF i adreça</text>
+<rect x="40" y="160" width="640" height="42" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="68" cy="181" r="14" fill="#15803d"/>
+<text x="68" y="186" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="96" y="187" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#14532d" text-anchor="start">Opinions</text>
+<text x="264" y="187" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="start">cerca-les en altres webs</text>
+<rect x="40" y="212" width="640" height="42" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="68" cy="233" r="14" fill="#15803d"/>
+<text x="68" y="238" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="96" y="239" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#14532d" text-anchor="start">Devolucions</text>
+<text x="264" y="239" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="start">quants dies i qui paga el retorn</text>
+<rect x="40" y="264" width="640" height="42" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="68" cy="285" r="14" fill="#15803d"/>
+<text x="68" y="290" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="96" y="291" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#14532d" text-anchor="start">Pagament segur</text>
+<text x="264" y="291" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="start">https i mai transferències a desconeguts</text>
+<rect x="40" y="322" width="640" height="40" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="360" y="347" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#991b1b" text-anchor="middle">Massa barat per ser veritat? Desconfia i no paguis.</text>
+</svg>
