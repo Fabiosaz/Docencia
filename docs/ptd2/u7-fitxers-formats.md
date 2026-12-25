@@ -1,6 +1,6 @@
 # Unitat 7. Fitxers i formats de dades
 
-Fins ara, quan un programa acabava, les dades desapareixien: les variables viuen a la memòria i la memòria s'esborra. En aquesta unitat tornam a **Python** per aprendre a **guardar dades en fitxers i llegir-les**, i a fer feina amb els tres formats que trobaràs pertot: **text pla**, **CSV** i **JSON**. És el pont entre la programació i les bases de dades: a la [unitat 8](../materials/bd/sql-avancat.md) els programes llegiran les dades d'una base de dades, i al projecte del 3r trimestre les convertiran en una pàgina web.
+Fins ara, quan un programa acabava, les dades desapareixien: les variables viuen a la memòria i la memòria s'esborra. En aquesta unitat tornam a **Python** per aprendre a **guardar dades en fitxers i llegir-les**, i a fer feina amb els tres formats que trobaràs pertot: **text pla**, **CSV** i **JSON**. És el pont entre la programació i les bases de dades: a la [unitat 8](u8-sql-avancat.md) els programes llegiran les dades d'una base de dades, i al projecte del 3r trimestre les convertiran en una pàgina web.
 
 | Fitxa de la unitat | |
 | --- | --- |
@@ -989,7 +989,7 @@ Les mesures es guarden com a **tuples** perquè són immutables i, per tant, es 
 | **XML** | `.xml` | Etiquetes com l'HTML: `<article codi="MB-01">…</article>`. Més llarg que el JSON; encara molt present en documents oficials i formats d'oficina | Mòdul `xml.etree.ElementTree` |
 | **YAML** | `.yml`, `.yaml` | Estructura amb sagnats, sense claus ni cometes. Molt usat en fitxers de configuració (aquesta web en té un: `mkdocs.yml`) | Llibreria externa `PyYAML` |
 | **Excel** | `.xlsx` | Binari (és un paquet de fitxers XML comprimits) | Llibreries externes `openpyxl` o `pandas` |
-| **SQLite** | `.db`, `.sqlite` | Una base de dades sencera dins un sol fitxer | Mòdul `sqlite3` ([unitat 8](../materials/bd/sql-avancat.md)) |
+| **SQLite** | `.db`, `.sqlite` | Una base de dades sencera dins un sol fitxer | Mòdul `sqlite3` ([unitat 8](u8-sql-avancat.md)) |
 
 Com triar? **CSV** per a taules simples que s'han d'obrir amb un full de càlcul; **JSON** per a dades amb estructura i per intercanviar dades entre aplicacions; **una base de dades** quan hi ha moltes dades relacionades, moltes persones que hi accedeixen o cal consultar-les de maneres diferents.
 

@@ -15,7 +15,7 @@ Les aplicacions que fas servir cada dia (la xarxa social, la plataforma de l'ins
 
 ## El curs en vídeo
 
-Aquesta unitat, la unitat 6 ([SQL: consultar i modificar dades](u6-sql-consultes.md) i [SQL: taules i dades relacionades](u6-sql-taules.md)) i el mòdul [SQL avançat i accés des de Python](../materials/bd/sql-avancat.md), que serà la unitat 8, segueixen el curs «Hello SQL» de Brais Moure (MoureDev), un curs des de zero d'unes set hores. Les primeres lliçons, fins al minut 45 aproximadament, i la lliçó 14 corresponen a aquesta unitat.
+Aquesta unitat, la unitat 6 ([SQL: consultar i modificar dades](u6-sql-consultes.md) i [SQL: taules i dades relacionades](u6-sql-taules.md)) i la unitat 8 ([SQL avançat i accés des de Python](u8-sql-avancat.md)) segueixen el curs «Hello SQL» de Brais Moure (MoureDev), un curs des de zero d'unes set hores. Les primeres lliçons, fins al minut 45 aproximadament, i la lliçó 14 corresponen a aquesta unitat.
 
 <div class="video">
 <iframe src="https://www.youtube-nocookie.com/embed/OuJerKzV5T0" title="Curs «Hello SQL» de MoureDev" loading="lazy" allowfullscreen></iframe>
@@ -26,7 +26,7 @@ Aquesta unitat, la unitat 6 ([SQL: consultar i modificar dades](u6-sql-consultes
 | 5. Model entitat-relació i normalització (aquesta pàgina) | 1 a 3 i 14 |
 | 6. SQL, part I: [consultar i modificar dades](u6-sql-consultes.md) | 4 a 11 |
 | 6. SQL, part II: [taules i dades relacionades](u6-sql-taules.md) | 12, 13 i 15 a 17 |
-| 8. [SQL avançat i accés des de Python](../materials/bd/sql-avancat.md) (en preparació) | 18 a 22 |
+| 8. [SQL avançat i accés des de Python](u8-sql-avancat.md) | 18 a 22 |
 
 ## 5.1. Dades, informació i bases de dades
 

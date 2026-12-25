@@ -288,7 +288,7 @@ Quan s'**insereixen** dades relacionades, primer van les files a les quals s'apu
         - **Llibre i exemplar són entitats diferents**: el llibre és l'obra (títol, autors, ISBN) i l'exemplar és cada còpia física que es pot prestar. Si hi hagués una sola taula, el títol i els autors es repetirien per a cada còpia.
         - Un préstec **pendent** és el que té `data_retorn` a `NULL`.
         - `DEFAULT (CURRENT_DATE)`, amb parèntesis, posa la data del dia. Funciona amb MariaDB i amb MySQL 8.0.13 o posterior.
-        - La regla «màxim tres llibres alhora» **no** es pot imposar només amb `CHECK`, perquè depèn d'altres files de la taula. Es controla des de l'aplicació o amb un *trigger*, que veuràs a la [unitat 8](../materials/bd/sql-avancat.md).
+        - La regla «màxim tres llibres alhora» **no** es pot imposar només amb `CHECK`, perquè depèn d'altres files de la taula. Es controla des de l'aplicació o amb un *trigger*, que veuràs a la [unitat 8](u8-sql-avancat.md).
 
 ## 6.15. Consultar dades relacionades: `JOIN`
 

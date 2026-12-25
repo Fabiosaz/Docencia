@@ -9,7 +9,7 @@ Les unitats segueixen dos cursos en vídeo de Brais Moure (MoureDev). Cada unita
 | Curs | Unitats |
 | --- | --- |
 | [«Curso de Java y POO desde cero»](https://youtu.be/JOAqpdM36wI), d'unes nou hores | 1 a 4 |
-| [«Hello SQL»](https://youtu.be/OuJerKzV5T0) | 5 i 6 |
+| [«Hello SQL»](https://youtu.be/OuJerKzV5T0) | 5, 6 i 8 |
 
 <div class="video">
 <iframe src="https://www.youtube-nocookie.com/embed/JOAqpdM36wI" title="Curs de Java i POO de MoureDev" loading="lazy" allowfullscreen></iframe>
@@ -77,17 +77,17 @@ Les lliçons 74 i 75 («Extras») es fan servir on cal: la lectura de teclat amb
 
     Tornam a Python: llegir i escriure fitxers de text, CSV i JSON, convertir formats i netejar dades. Amb 24 exercicis i un [banc de 39 més](u7-exercicis.md).
 
--   :material-database-arrow-right-outline: Unitat 8 · en preparació
+-   :material-database-arrow-right-outline: Unitat 8
 
-    Accés a bases de dades des de Python
+    [SQL avançat i accés des de Python](u8-sql-avancat.md)
 
-    
+    Vistes, procediments, *triggers*, índexs i transaccions; consultes segures des de Python amb MySQL i SQLite, i exportació a CSV i JSON. Amb un [banc de 50 exercicis més](u8-exercicis.md).
 
--   :material-application-brackets-outline: Unitat 9 · en preparació
+-   :material-language-html5: Unitat 9 · en preparació
 
-    Aplicacions en entorns simulats
+    HTML i CSS
 
-    
+    Les pàgines web per dins, per mostrar les dades dels programes al projecte del 3r trimestre.
 
 </div>
 

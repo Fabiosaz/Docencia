@@ -1,23 +1,30 @@
-# SQL avançat i accés des de Python
+# Unitat 8. SQL avançat i accés des de Python
 
-Amb el que has après fins ara ja pots crear una base de dades i consultar-la. En aquest mòdul veuràs les eines que fan servir les aplicacions reals: **vistes** per simplificar consultes, **procediments** i ***triggers*** perquè la mateixa base de dades faci feina, **índexs** per anar més aviat, **transaccions** perquè les operacions no quedin a mitges i, sobretot, com es connecta un **programa en Python** a la base de dades sense obrir la porta a l'**injecció d'SQL**.
+Amb el que has après a la unitat 6 ja pots crear una base de dades i consultar-la, i a la unitat 7 has après a llegir i escriure fitxers amb Python. En aquesta unitat veuràs les eines que fan servir les aplicacions reals: **vistes** per simplificar consultes, **procediments** i ***triggers*** perquè la mateixa base de dades faci feina, **índexs** per anar més aviat, **transaccions** perquè les operacions no quedin a mitges i, sobretot, com es connecta un **programa en Python** a la base de dades sense obrir la porta a l'**injecció d'SQL**. Acabarem amb **SQLite**, una base de dades dins un sol fitxer que Python ja porta incorporada i que farem servir al projecte del 3r trimestre.
 
-| Fitxa del mòdul | |
+| Fitxa de la unitat | |
 | --- | --- |
 | **Nivell** | PTD II |
-| **Requisits previs** | [SQL: consultar i modificar dades](../../ptd2/u6-sql-consultes.md) i [SQL: taules i dades relacionades](../../ptd2/u6-sql-taules.md). Per a l'apartat 6, Python: funcions, `try`/`except` i `input` |
+| **Requisits previs** | Unitat 6: [SQL: consultar i modificar dades](u6-sql-consultes.md) i [SQL: taules i dades relacionades](u6-sql-taules.md). A partir de l'apartat 8.6, Python: funcions, `try`/`except` i els fitxers CSV i JSON de la [unitat 7](u7-fitxers-formats.md) |
+| **Entorn** | MySQL Workbench o phpMyAdmin (apartats 8.1-8.5) i Visual Studio Code amb l'extensió de Python (apartats 8.6-8.8) |
 | **Vídeo** | [Curs «Hello SQL» de MoureDev](https://youtu.be/OuJerKzV5T0), lliçons 18 a 22 (1 hora i 40 minuts, aproximadament) |
-| **Durada orientativa** | 6-8 sessions |
+| **Durada orientativa** | 8 sessions |
 | **Relació amb el currículum** | PTD II, criteri d'avaluació 3.3 (mètodes d'accés a sistemes gestors de bases de dades relacionals). Sabers: connexions i execució de consultes des del llenguatge de programació. Les vistes, els procediments, els *triggers* i els índexs no apareixen explícitament al currículum i són ampliació |
 
-!!! tip "Abans de començar"
-    Torna a carregar [`institut.sql`](../../ptd2/fitxers/institut.sql) per partir de les dades originals. Per a l'apartat 3 necessitaràs també la base de dades `biblioteca` de l'[exercici 6.10 de la unitat 6 de PTD II](../../ptd2/u6-sql-taules.md#614-relacions-entre-taules).
+!!! info "Els fitxers de la unitat"
+    Totes les dades són **inventades**. Torna a carregar l'script corresponent cada vegada que vulguis partir de les dades originals.
 
-## 1. Vistes
+    | Fitxer | Per a què |
+    | --- | --- |
+    | [`institut.sql`](fitxers/institut.sql) | La base de dades `institut` de la unitat 6 (MySQL o MariaDB) |
+    | [`biblioteca.sql`](fitxers/biblioteca.sql) | La base de dades `biblioteca`: és la solució de l'[exercici 6.10](u6-sql-taules.md#614-relacions-entre-taules), amb una data fixa al darrer préstec perquè els resultats no depenguin del dia. Es fa servir a l'apartat 8.3 i al repte |
+    | [`institut_sqlite.sql`](fitxers/institut_sqlite.sql) | La mateixa base de dades `institut`, adaptada a SQLite (apartat 8.7) |
+
+## 8.1. Vistes
 
 > **Vídeo:** [`VIEW`](https://youtu.be/OuJerKzV5T0?t=19663)
 
-Al mòdul anterior vas escriure moltes vegades el mateix `JOIN` per veure les notes amb el nom de l'alumne i de l'assignatura. Una **vista** és una consulta guardada amb un nom, que després es fa servir com si fos una taula:
+A la unitat 6 vas escriure moltes vegades el mateix `JOIN` per veure les notes amb el nom de l'alumne i de l'assignatura. Una **vista** és una consulta guardada amb un nom, que després es fa servir com si fos una taula:
 
 ```sql
 CREATE VIEW v_notes AS
@@ -53,7 +60,7 @@ Les vistes serveixen per:
 
 Per esborrar-la: `DROP VIEW v_notes;`.
 
-!!! example "Exercici 1"
+!!! example "Exercici 8.1"
     1. Crea la vista `v_notes` de l'exemple.
     2. Crea la vista `v_suspeses`, a partir de `v_notes`, amb l'alumne, el grup, l'assignatura i la nota de totes les notes inferiors a 5.
     3. Fent servir `v_notes`, calcula la mitjana de cada alumne (amb el nom complet), de la més alta a la més baixa.
@@ -75,7 +82,7 @@ Per esborrar-la: `DROP VIEW v_notes;`.
 
         `v_suspeses` mostra tres notes: Biel Mas Riera (PTD I, 4,75), Dani Oliver Serra (Matemàtiques I, 3,50) i Gemma Sastre Pujol (PTD II, 4,25). Fixa't que una vista es pot construir a partir d'una altra vista.
 
-## 2. Procediments emmagatzemats
+## 8.2. Procediments emmagatzemats
 
 > **Vídeo:** [`STORED PROCEDURE`](https://youtu.be/OuJerKzV5T0?t=20033)
 
@@ -102,7 +109,7 @@ CALL p_notes_alumne(2);
 
 Per esborrar-lo: `DROP PROCEDURE p_notes_alumne;`.
 
-!!! example "Exercici 2"
+!!! example "Exercici 8.2"
     Crea el procediment `p_resum_grup`, que rebi el nom d'un grup i mostri, per a cada alumne del grup, el nombre de notes, la mitjana arrodonida a dos decimals i el nombre de suspeses, ordenat per nom. Prova'l amb el grup `'1BA'`.
 
     ??? success "Solució"
@@ -130,9 +137,9 @@ Per esborrar-lo: `DROP PROCEDURE p_notes_alumne;`.
         | Biel Mas Riera | 3 | 5.42 | 1 |
         | Carla Vidal Bauzà | 2 | 8.88 | 0 |
 
-        Aquesta és la consulta del repte del mòdul [SQL: consultar i modificar dades](../../ptd2/u6-sql-consultes.md#69-repte), però ara funciona per a qualsevol grup i sense haver d'escriure a mà els identificadors dels alumnes.
+        Aquesta és la consulta del repte de la unitat 6 ([SQL: consultar i modificar dades](u6-sql-consultes.md#69-repte)), però ara funciona per a qualsevol grup i sense haver d'escriure a mà els identificadors dels alumnes.
 
-## 3. *Triggers*
+## 8.3. *Triggers*
 
 > **Vídeo:** [`TRIGGER`](https://youtu.be/OuJerKzV5T0?t=18961)
 
@@ -176,7 +183,7 @@ SELECT * FROM historial_notes;
 
 Un *trigger* `BEFORE` també pot **impedir** una operació, llançant un error amb `SIGNAL`. Així es poden imposar regles que les restriccions d'una taula no poden expressar.
 
-!!! example "Exercici 3"
+!!! example "Exercici 8.3"
     1. Crea la taula `historial_notes` i el *trigger* `tg_historial_notes` de l'exemple. Puja la nota del Biel a PTD I (alumne 2, assignatura 1) a 5,25 i, després, torna a executar el mateix `UPDATE`. Quantes files hi ha a l'historial? Per què?
     2. A la base de dades `biblioteca`, crea un *trigger* que impedeixi inserir un préstec si l'usuari ja té tres llibres pendents de retornar. Comprova-ho.
 
@@ -212,9 +219,9 @@ Un *trigger* `BEFORE` també pot **impedir** una operació, llançant un error a
 
         Els dos primers préstecs s'accepten (l'Aina passa a tenir-ne tres) i el tercer es rebutja amb el missatge del `SIGNAL`. `DECLARE` crea una variable local i `SELECT … INTO` hi guarda el resultat d'una consulta.
 
-        Aquest *trigger* no comprova si l'exemplar ja està prestat a una altra persona. Com ho faries?
+        Aquest *trigger* no comprova si l'exemplar ja està prestat a una altra persona (l'exemplar 2, de fet, el té la Marta). Com ho faries? La solució és l'exercici B8.23 del [banc d'exercicis](u8-exercicis.md).
 
-## 4. Índexs
+## 8.4. Índexs
 
 > **Vídeo:** [`INDEX`](https://youtu.be/OuJerKzV5T0?t=18219)
 
@@ -235,7 +242,7 @@ DROP INDEX idx_llinatges ON alumnes;
 !!! info "Un detall del repositori del vídeo"
     El fitxer `01_index.sql` del repositori crea dues vegades un índex amb el mateix nom, `idx_name`. Si l'executes sencer, la segona instrucció dona l'error *Duplicate key name*: al vídeo, l'índex s'esborra entre una prova i l'altra.
 
-## 5. Transaccions i concurrència
+## 8.5. Transaccions i concurrència
 
 > **Vídeo:** [transaccions](https://youtu.be/OuJerKzV5T0?t=20501) · [concurrència](https://youtu.be/OuJerKzV5T0?t=20701)
 
@@ -269,7 +276,7 @@ Les transaccions també resolen el problema de la **concurrència**: què passa 
 | **I**solament (*isolation*) | Les transaccions simultànies no s'interfereixen |
 | **D**urabilitat | Un cop confirmada, la transacció no es perd, encara que se'n vagi el corrent |
 
-!!! example "Exercici 4"
+!!! example "Exercici 8.4"
     1. Inicia una transacció, esborra les notes i l'alumne 3 (la Carla) i comprova amb un `SELECT` que ja no hi és. Fes `ROLLBACK` i torna-ho a comprovar.
     2. Per què és important fer servir una transacció en una aplicació que registra la venda d'un producte (resta una unitat de l'estoc i insereix la venda)?
 
@@ -285,7 +292,7 @@ Les transaccions també resolen el problema de la **concurrència**: què passa 
 
         2. Si l'estoc es restàs però la venda no s'arribàs a inserir (o a l'inrevés), les dades quedarien inconsistents: un producte desaparegut sense venda, o una venda sense descomptar de l'estoc. Amb una transacció, o es fan les dues coses o no se'n fa cap.
 
-## 6. Connectar-se des de Python
+## 8.6. Connectar-se des de Python
 
 > **Vídeo:** [lliçó 19, «Conexión desde código»](https://youtu.be/OuJerKzV5T0?t=20847) · [connectors](https://youtu.be/OuJerKzV5T0?t=20876) · [injecció d'SQL](https://youtu.be/OuJerKzV5T0?t=21149)
 
@@ -295,7 +302,7 @@ Les aplicacions no demanen als usuaris que escriguin SQL: és el programa qui co
 pip install mysql-connector-python
 ```
 
-### 6.1. Consultar
+### 8.6.1. Consultar
 
 ```python
 import mysql.connector
@@ -335,7 +342,7 @@ Les passes són sempre les mateixes:
 !!! info "Usuari i contrasenya"
     L'usuari `alumne` amb contrasenya `alumne` és un exemple. Amb XAMPP, l'usuari per defecte és `root` sense contrasenya (`password=""`). Amb MySQL, és l'usuari i la contrasenya que vas triar en instal·lar-lo. En qualsevol cas, **no publiquis mai contrasenyes reals** dins el codi, i encara menys en un repositori públic: guarda-les en un fitxer a part que no es comparteixi o en variables d'entorn.
 
-### 6.2. L'injecció d'SQL
+### 8.6.2. L'injecció d'SQL
 
 Imagina un programa que demana un municipi i mostra els alumnes que hi viuen. La manera més òbvia de fer-ho és construir la consulta enganxant-hi el text de l'usuari:
 
@@ -371,7 +378,7 @@ Ara, `cerca_segura("x' OR '1'='1")` retorna una llista buida: cerca un municipi 
 !!! warning "`(municipi,)` i no `(municipi)`"
     Els paràmetres van dins una tupla. Una tupla d'un sol element necessita la coma final: `(municipi)` és només un text entre parèntesis.
 
-### 6.3. Modificar dades
+### 8.6.3. Modificar dades
 
 Quan el programa fa un `INSERT`, un `UPDATE` o un `DELETE`, el connector obre una transacció: els canvis no són definitius fins que es crida `connexio.commit()`. Si hi ha un error, es pot desfer amb `connexio.rollback()`:
 
@@ -403,10 +410,10 @@ connexio.close()
 
 Les restriccions de la base de dades continuen fent la seva feina: si s'introdueix una nota d'11, un alumne que no existeix o una nota que ja hi era, el gestor la rebutja i el programa mostra el missatge d'error en lloc d'aturar-se.
 
-!!! info "I sense servidor? SQLite"
-    Python porta incorporat el mòdul `sqlite3`, que treballa amb **SQLite**: una base de dades relacional guardada en un sol fitxer, sense cap servidor. Es fa servir de manera molt semblant (`connect`, `cursor`, `execute` amb paràmetres, `commit`), però els paràmetres s'indiquen amb `?` en lloc de `%s` i hi ha petites diferències d'SQL (per exemple, no existeix `AUTO_INCREMENT`). És una bona opció per a projectes petits i per a aplicacions de mòbil.
+!!! info "I sense servidor?"
+    Si no tens MySQL ni MariaDB instal·lats, pots fer tot aquest apartat amb **SQLite**, que Python ja porta incorporat. Ho veuràs a l'[apartat 8.7](#87-sqlite-una-base-de-dades-dins-un-fitxer).
 
-!!! example "Exercici 5"
+!!! example "Exercici 8.5"
     1. Escriu un programa que demani el nom d'un grup i mostri la llista dels seus alumnes (llinatges i nom), ordenada per llinatges. Fes servir una consulta parametritzada. Prova'l amb `1BA` i amb `x' OR '1'='1`.
     2. Escriu una funció `mitjana_alumne(alumne_id)` que retorni la mitjana de les notes d'un alumne com un `float`, o `None` si no en té cap. Prova-la amb els alumnes 1 i 10.
     3. Quin problema de seguretat té aquesta línia? Reescriu-la correctament.
@@ -467,7 +474,300 @@ Les restriccions de la base de dades continuen fent la seva feina: si s'introdue
         connexio.commit()
         ```
 
-## 7. Més enllà: altres clients, PostgreSQL i el núvol
+## 8.7. SQLite: una base de dades dins un fitxer
+
+Fins ara, la base de dades era a un **servidor** (MySQL o MariaDB) i el programa s'hi connectava. **SQLite** és un gestor relacional diferent: no té servidor, i tota la base de dades (taules, dades, vistes, *triggers*) és **un sol fitxer** (`institut.db`). És el gestor que fan servir per dins moltes aplicacions de mòbil i navegadors web, i Python el porta incorporat amb el mòdul `sqlite3`: no cal instal·lar res.
+
+L'SQL que ja saps hi funciona quasi igual. Les diferències que trobaràs en aquesta unitat són aquestes:
+
+| | MySQL / MariaDB | SQLite |
+| --- | --- | --- |
+| On són les dades | En un servidor | En un fitxer |
+| Connector de Python | `mysql-connector-python` (cal instal·lar-lo) | `sqlite3` (inclòs a Python) |
+| Marcador dels paràmetres | `%s` | `?` |
+| Clau autonumèrica | `INT AUTO_INCREMENT PRIMARY KEY` | `INTEGER PRIMARY KEY` |
+| Claus foranes | Sempre actives | S'han d'activar a cada connexió: `PRAGMA foreign_keys = ON` |
+| Ajuntar textos | `CONCAT(a, b)` | `a || b` (les versions recents també accepten `CONCAT`) |
+| Data d'avui | `CURDATE()` | `DATE('now')` |
+| Vistes i *triggers* | Sí | Sí, amb una sintaxi una mica diferent i sense `DELIMITER` |
+| Procediments emmagatzemats | Sí | No |
+
+### 8.7.1. Crear la base de dades
+
+L'script [`institut_sqlite.sql`](fitxers/institut_sqlite.sql) conté les mateixes taules i dades que `institut.sql`, adaptades a SQLite. Desa'l a la carpeta del programa i executa:
+
+```python
+import sqlite3
+
+connexio = sqlite3.connect("institut.db")      # si el fitxer no existeix, el crea
+with open("institut_sqlite.sql", encoding="utf-8") as fitxer:
+    connexio.executescript(fitxer.read())
+connexio.close()
+print("Base de dades creada.")
+```
+
+```text
+Base de dades creada.
+```
+
+`connect` obre el fitxer i, si no existeix, el crea. `executescript` executa un script sencer, amb moltes instruccions separades per `;`. Si tornes a executar el programa, l'script esborra les taules i les torna a crear: és la manera de tornar a les dades originals.
+
+!!! tip "Veure el fitxer per dins"
+    Un fitxer `.db` no es pot obrir amb un editor de text. Per veure'n les taules sense programar, hi ha programes lliures com [DB Browser for SQLite](https://sqlitebrowser.org/).
+
+### 8.7.2. Consultar i modificar
+
+Les passes són les mateixes que amb MySQL (connexió, `execute` amb paràmetres, recollir els resultats), però amb `?`:
+
+```python
+import sqlite3
+
+connexio = sqlite3.connect("institut.db")
+connexio.execute("PRAGMA foreign_keys = ON")
+cursor = connexio.cursor()
+
+municipi = input("Municipi: ")
+cursor.execute(
+    "SELECT nom, llinatges FROM alumnes WHERE municipi = ? ORDER BY llinatges",
+    (municipi,),
+)
+for nom, llinatges in cursor.fetchall():
+    print(f"{llinatges}, {nom}")
+
+connexio.close()
+```
+
+```text
+Municipi: Inca
+Oliver Serra, Dani
+```
+
+El mòdul `sqlite3` té dues dreceres útils:
+
+- `connexio.execute(…)` crea el cursor tot sol; el resultat es pot recórrer directament amb un `for`.
+- Amb `connexio.row_factory = sqlite3.Row`, cada fila es pot llegir **pel nom de la columna**, com un diccionari:
+
+```python
+import sqlite3
+
+connexio = sqlite3.connect("institut.db")
+connexio.row_factory = sqlite3.Row
+
+for fila in connexio.execute("SELECT nom, municipi FROM alumnes WHERE grup_id = ?", (1,)):
+    print(fila["nom"], "-", fila["municipi"])
+
+connexio.close()
+```
+
+```text
+Aina - Palma
+Biel - Marratxí
+Carla - Palma
+```
+
+### 8.7.3. Transaccions amb `with`
+
+Amb `sqlite3`, un bloc `with connexio:` és una **transacció**: si tot va bé, en acabar el bloc fa `commit()` tot sol; si hi ha una excepció, fa `rollback()`. (Compte: no tanca la connexió, només la transacció.)
+
+```python
+import sqlite3
+
+connexio = sqlite3.connect("institut.db")
+connexio.execute("PRAGMA foreign_keys = ON")
+
+try:
+    with connexio:
+        connexio.execute("INSERT INTO notes VALUES (?, ?, ?)", (10, 1, 7.5))
+        connexio.execute("INSERT INTO notes VALUES (?, ?, ?)", (10, 2, 12))
+    print("Notes desades.")
+except sqlite3.IntegrityError as error:
+    print("No s'ha desat res:", error)
+
+(quantes,) = connexio.execute("SELECT COUNT(*) FROM notes WHERE alumne_id = 10").fetchone()
+print("Notes del Joan:", quantes)
+
+try:
+    with connexio:
+        connexio.execute("INSERT INTO notes VALUES (?, ?, ?)", (99, 1, 5))
+except sqlite3.IntegrityError as error:
+    print("Error:", error)
+connexio.close()
+```
+
+```text
+No s'ha desat res: CHECK constraint failed: nota BETWEEN 0 AND 10
+Notes del Joan: 0
+Error: FOREIGN KEY constraint failed
+```
+
+La primera nota era correcta, però la segona (un 12) no compleix el `CHECK`: el `with` ho desfà tot i el Joan continua sense notes. El darrer `INSERT` falla perquè l'alumne 99 no existeix; sense el `PRAGMA foreign_keys = ON` del principi, SQLite l'hauria acceptat (exercici B8.36 del banc).
+
+!!! example "Exercici 8.6. L'institut amb SQLite"
+    Crea `institut.db` amb el programa de l'apartat 8.7.1 i, en un altre programa:
+
+    1. Escriu la funció `alumnes_grup(grup)`, que retorni la llista de llinatges i noms dels alumnes d'un grup (pel nom del grup), ordenada per llinatges. Prova-la amb `1BB` i amb `x' OR '1'='1`.
+    2. Escriu la funció `posa_nota(alumne_id, assignatura_id, nota)`, que insereixi la nota dins un `with connexio:` i retorni `True` si s'ha desat o `False` si no, mostrant el motiu. Prova-la amb aquestes crides, en aquest ordre: `(10, 5, 7.5)`, `(10, 5, 8)`, `(10, 4, 12)` i `(50, 1, 6)`.
+
+    ??? success "Solució"
+        ```python
+        import sqlite3
+
+        connexio = sqlite3.connect("institut.db")
+        connexio.execute("PRAGMA foreign_keys = ON")
+
+
+        def alumnes_grup(grup):
+            return connexio.execute(
+                """SELECT a.llinatges, a.nom
+                   FROM alumnes a JOIN grups g ON a.grup_id = g.grup_id
+                   WHERE g.nom = ?
+                   ORDER BY a.llinatges""",
+                (grup,),
+            ).fetchall()
+
+
+        def posa_nota(alumne_id, assignatura_id, nota):
+            try:
+                with connexio:
+                    connexio.execute(
+                        "INSERT INTO notes (alumne_id, assignatura_id, nota) VALUES (?, ?, ?)",
+                        (alumne_id, assignatura_id, nota),
+                    )
+                return True
+            except sqlite3.IntegrityError as error:
+                print("No s'ha pogut desar:", error)
+                return False
+
+
+        print(alumnes_grup("1BB"))
+        print(alumnes_grup("x' OR '1'='1"))
+        print(posa_nota(10, 5, 7.5))
+        print(posa_nota(10, 5, 8))
+        print(posa_nota(10, 4, 12))
+        print(posa_nota(50, 1, 6))
+        connexio.close()
+        ```
+
+        ```text
+        [('Garcia Ramis', 'Elena'), ('Oliver Serra', 'Dani')]
+        []
+        True
+        No s'ha pogut desar: UNIQUE constraint failed: notes.alumne_id, notes.assignatura_id
+        False
+        No s'ha pogut desar: CHECK constraint failed: nota BETWEEN 0 AND 10
+        False
+        No s'ha pogut desar: FOREIGN KEY constraint failed
+        False
+        ```
+
+        La segona crida falla perquè l'alumne 10 ja té nota de l'assignatura 5 (clau primària), la tercera pel `CHECK` i la quarta per la clau forana. Els missatges d'error són els de SQLite, en anglès.
+
+## 8.8. De la base de dades als fitxers
+
+A la unitat 7 vas aprendre a escriure CSV i JSON a partir de llistes i diccionaris. Ara aquestes llistes surten d'una consulta: és el que fan moltes aplicacions per **exportar** dades a un full de càlcul o per passar-les a una web. Aquest programa crea `grups.json` amb cada grup i la llista dels seus alumnes:
+
+```python
+import json
+import sqlite3
+
+connexio = sqlite3.connect("institut.db")
+connexio.row_factory = sqlite3.Row
+
+grups = []
+for grup in connexio.execute("SELECT grup_id, nom, curs FROM grups ORDER BY nom"):
+    alumnes = connexio.execute(
+        "SELECT nom, llinatges FROM alumnes WHERE grup_id = ? ORDER BY llinatges",
+        (grup["grup_id"],),
+    ).fetchall()
+    grups.append({
+        "grup": grup["nom"],
+        "curs": grup["curs"],
+        "alumnes": [dict(alumne) for alumne in alumnes],
+    })
+
+connexio.close()
+
+with open("grups.json", "w", encoding="utf-8") as fitxer:
+    json.dump(grups, fitxer, ensure_ascii=False, indent=2)
+
+print(len(grups), "grups exportats")
+```
+
+```text
+4 grups exportats
+```
+
+```json
+[
+  {
+    "grup": "1BA",
+    "curs": "1r de Batxillerat",
+    "alumnes": [
+      {
+        "nom": "Aina",
+        "llinatges": "Ferrer Pons"
+      },
+      {
+        "nom": "Biel",
+        "llinatges": "Mas Riera"
+      },
+      {
+        "nom": "Carla",
+        "llinatges": "Vidal Bauzà"
+      }
+  …
+]
+```
+
+Fixa't en `dict(alumne)`: amb `sqlite3.Row`, cada fila es converteix en un diccionari, que `json.dump` ja sap escriure. També es pot fer el camí contrari, **importar** un CSV a una taula amb `executemany` (exercici B8.48 del banc). Al projecte del 3r trimestre faràs un pas més: convertir les dades en una **pàgina web**.
+
+!!! example "Exercici 8.7. Les mitjanes, a un full de càlcul"
+    Escriu un programa que exporti a `mitjanes.csv` el grup, el nom, els llinatges i la mitjana (dos decimals) de cada alumne amb notes, ordenat per grup i llinatges. Fes servir el punt i coma com a separador i la coma decimal, perquè el fitxer s'obri bé amb un full de càlcul configurat en català. En acabar, el programa ha de mostrar el contingut del fitxer.
+
+    ??? success "Solució"
+        ```python
+        import csv
+        import sqlite3
+
+        connexio = sqlite3.connect("institut.db")
+        files = connexio.execute(
+            """SELECT g.nom, a.nom, a.llinatges, ROUND(AVG(n.nota), 2)
+               FROM alumnes a
+               JOIN grups g ON a.grup_id = g.grup_id
+               JOIN notes n ON n.alumne_id = a.alumne_id
+               GROUP BY a.alumne_id
+               ORDER BY g.nom, a.llinatges"""
+        ).fetchall()
+        connexio.close()
+
+        with open("mitjanes.csv", "w", encoding="utf-8", newline="") as fitxer:
+            escriptor = csv.writer(fitxer, delimiter=";")
+            escriptor.writerow(["grup", "nom", "llinatges", "mitjana"])
+            for grup, nom, llinatges, mitjana in files:
+                escriptor.writerow([grup, nom, llinatges, f"{mitjana:.2f}".replace(".", ",")])
+
+        print(len(files), "alumnes exportats")
+        with open("mitjanes.csv", encoding="utf-8") as fitxer:
+            print(fitxer.read(), end="")
+        ```
+
+        ```text
+        9 alumnes exportats
+        grup;nom;llinatges;mitjana
+        1BA;Aina;Ferrer Pons;8,25
+        1BA;Biel;Mas Riera;5,42
+        1BA;Carla;Vidal Bauzà;8,88
+        1BB;Elena;Garcia Ramis;8,13
+        1BB;Dani;Oliver Serra;4,92
+        2BA;Fèlix;Roig Coll;9,00
+        2BA;Gemma;Sastre Pujol;4,25
+        4EA;Hug;Bennàssar Vich;6,50
+        4EA;Irene;Fiol Torres;8,25
+        ```
+
+        La consulta fa el càlcul (`ROUND(AVG(…), 2)`) i Python només escriu. `f"{mitjana:.2f}"` assegura que totes les mitjanes tenguin dos decimals (`9,00` i no `9,0`) abans de canviar el punt per la coma.
+
+## 8.9. Més enllà: altres clients, PostgreSQL i el núvol
 
 > **Vídeo:** [lliçó 20, «Otros clientes SQL»](https://youtu.be/OuJerKzV5T0?t=21641) · [lliçó 21, «PostgreSQL»](https://youtu.be/OuJerKzV5T0?t=22070) · [lliçó 22, «Despliegue en la nube»](https://youtu.be/OuJerKzV5T0?t=23214)
 
@@ -480,9 +780,9 @@ Les darreres lliçons del vídeo mostren que el que has après no depèn de MySQ
 !!! warning "Les credencials, fora del codi"
     Una base de dades al núvol és accessible des de qualsevol lloc d'internet. Si les seves credencials apareixen dins un fitxer de codi publicat, qualsevol persona hi pot entrar. Quan publiquis un projecte, revisa que no hi hagi contrasenyes en cap fitxer, ni tan sols dins un comentari.
 
-## 8. Repte
+## 8.10. Repte
 
-!!! example "Repte. Una aplicació de consola per a la biblioteca"
+!!! example "Repte 8.1. Una aplicació de consola per a la biblioteca"
     Programa en Python una aplicació de consola per a la base de dades `biblioteca` amb aquest menú:
 
     ```text
@@ -497,7 +797,7 @@ Les darreres lliçons del vídeo mostren que el que has après no depèn de MySQ
 
     - Totes les consultes han de ser **parametritzades**.
     - La cerca per títol ha de trobar els llibres que **contenen** el text introduït. Pista: el paràmetre pot ser `f"%{text}%"`, i la consulta, `WHERE titol LIKE %s`. Això no és enganxar text dins la consulta: el text va com a paràmetre.
-    - Per registrar un préstec es demanen l'identificador de l'exemplar i el de l'usuari. Si el *trigger* de l'exercici 3 el rebutja, el programa ha de mostrar-ne el missatge sense aturar-se.
+    - Per registrar un préstec es demanen l'identificador de l'exemplar i el de l'usuari. Si el *trigger* de l'exercici 8.3 el rebutja, el programa ha de mostrar-ne el missatge sense aturar-se.
     - Registrar una devolució és posar la data d'avui (`CURDATE()`) a `data_retorn` del préstec indicat, només si encara estava pendent.
     - Organitza el codi en **funcions**, una per opció del menú.
 
@@ -599,11 +899,11 @@ Les darreres lliçons del vídeo mostren que el que has après no depèn de MySQ
         - Al préstec no s'indica la data: la posa el `DEFAULT (CURRENT_DATE)` de la taula.
         - `cursor.rowcount` diu quantes files ha modificat l'últim `UPDATE`. Si és 0, el préstec no existia o ja s'havia retornat.
 
-## 9. Exercicis de repàs
+## 8.11. Exercicis de repàs
 
-Més exercicis per repassar el mòdul. Parteix sempre de les dades originals de [`institut.sql`](../../ptd2/fitxers/institut.sql): torna-la a carregar abans de començar i quan acabis. Les solucions s'han provat amb MariaDB i Python.
+Més exercicis per repassar la unitat; n'hi ha 50 més al [banc d'exercicis de la unitat 8](u8-exercicis.md). Parteix sempre de les dades originals de [`institut.sql`](fitxers/institut.sql): torna-la a carregar abans de començar i quan acabis. Les solucions s'han provat amb MariaDB i Python.
 
-!!! example "Repàs 1. Per a què serveix?"
+!!! example "Repàs 8.1. Per a què serveix?"
     Relaciona cada necessitat amb l'eina que la resol: vista, procediment, *trigger*, índex o transacció.
 
     1. Les cerques d'alumnes pels llinatges són lentes, perquè n'hi ha milers.
@@ -615,7 +915,7 @@ Més exercicis per repassar el mòdul. Parteix sempre de les dades originals de 
     ??? success "Solució"
         1. Índex. 2. *Trigger* (`AFTER DELETE`). 3. Vista. 4. Transacció. 5. Procediment.
 
-!!! example "Repàs 2. Una vista sense dades personals"
+!!! example "Repàs 8.2. Una vista sense dades personals"
     Crea la vista `v_alumnes_public`, que mostri només l'identificador, el nom i el nom del grup de cada alumne (sense llinatges, data de naixement ni correu), i fes-la servir per veure els alumnes del grup 1BA.
 
     ??? success "Solució"
@@ -628,7 +928,7 @@ Més exercicis per repassar el mòdul. Parteix sempre de les dades originals de 
 
         Resultat: Aina, Biel i Carla. Una vista així permet donar accés a una part de les dades sense mostrar la informació personal de la taula completa.
 
-!!! example "Repàs 3. Una vista amb agregats"
+!!! example "Repàs 8.3. Una vista amb agregats"
     Crea la vista `v_resum_assignatures`, amb el nom de cada assignatura, quantes notes té i la mitjana arrodonida a dos decimals. Després, consulta-la per veure les assignatures amb una mitjana inferior a 7.
 
     ??? success "Solució"
@@ -642,7 +942,7 @@ Més exercicis per repassar el mòdul. Parteix sempre de les dades originals de 
 
         Resultat: Matemàtiques I (4 notes, 6,00) i Programació i Tractament de Dades II (2 notes, 6,63). Fixa't que una vista amb `GROUP BY` es filtra amb `WHERE` des de fora, com si fos una taula.
 
-!!! example "Repàs 4. Un procediment amb paràmetre"
+!!! example "Repàs 8.4. Un procediment amb paràmetre"
     Crea el procediment `p_alumnes_municipi`, que rebi el nom d'un municipi i mostri el nom i els llinatges dels alumnes que hi viuen, ordenats pels llinatges. Prova'l amb Marratxí.
 
     ??? success "Solució"
@@ -658,7 +958,7 @@ Més exercicis per repassar el mòdul. Parteix sempre de les dades originals de 
 
         Resultat: Hug Bennàssar Vich i Biel Mas Riera.
 
-!!! example "Repàs 5. Un procediment que valida"
+!!! example "Repàs 8.5. Un procediment que valida"
     Crea el procediment `p_posa_nota`, que rebi un alumne, una assignatura i una nota, i insereixi la nota. Si la nota no és entre 0 i 10, ha de llançar un error amb un missatge en català. Prova'l posant un 6,5 a l'alumne 10 a l'assignatura 1, i després un 11 a l'assignatura 2.
 
     ??? success "Solució"
@@ -678,7 +978,7 @@ Més exercicis per repassar el mòdul. Parteix sempre de les dades originals de 
 
         `CALL p_posa_nota(10, 1, 6.5);` insereix la nota; `CALL p_posa_nota(10, 2, 11);` dona l'error «La nota ha de ser entre 0 i 10». La taula ja té un `CHECK` que ho impediria, però així el missatge és més clar per a qui fa servir el procediment.
 
-!!! example "Repàs 6. Un *trigger* que neteja les dades"
+!!! example "Repàs 8.6. Un *trigger* que neteja les dades"
     Crea un *trigger* que, abans d'inserir un alumne, elimini els espais del principi i del final del municipi i, si queda buit, el deixi a `NULL`. Comprova'l inserint un alumne amb el municipi `'  Sóller '` i un altre amb `'   '`.
 
     ??? success "Solució"
@@ -700,7 +1000,7 @@ Més exercicis per repassar el mòdul. Parteix sempre de les dades originals de 
 
         En un *trigger* `BEFORE`, es pot **modificar** `NEW` abans que la fila es guardi. El primer alumne queda amb `Sóller`, i el segon, amb `NULL`.
 
-!!! example "Repàs 7. Un *trigger* que impedeix una operació"
+!!! example "Repàs 8.7. Un *trigger* que impedeix una operació"
     En una revisió d'examen, una nota només pot pujar. Crea un *trigger* que impedeixi qualsevol `UPDATE` que baixi una nota. Comprova'l pujant la nota del Biel a PTD I (alumne 2, assignatura 1) de 4,75 a 5 i després intentant baixar-la a 3.
 
     ??? success "Solució"
@@ -721,13 +1021,13 @@ Més exercicis per repassar el mòdul. Parteix sempre de les dades originals de 
 
         El primer `UPDATE` s'accepta. El segon, `UPDATE notes SET nota = 3 WHERE alumne_id = 2 AND assignatura_id = 1;`, dona l'error «Una revisió no pot baixar la nota».
 
-!!! example "Repàs 8. Quins índexs ja hi ha?"
+!!! example "Repàs 8.8. Quins índexs ja hi ha?"
     Executa `SHOW INDEX FROM notes;`. Quins índexs té la taula, si no n'has creat cap? Per què hi són?
 
     ??? success "Solució"
         Hi ha l'índex `PRIMARY`, sobre `alumne_id` i `assignatura_id` (la clau primària composta), i un índex sobre `assignatura_id`, que el gestor ha creat automàticament per a la clau forana. No n'hi cal un altre sobre `alumne_id`, perquè és la primera columna de la clau primària i aquell índex ja serveix per cercar-hi.
 
-!!! example "Repàs 9. Una instrucció és una unitat"
+!!! example "Repàs 8.9. Una instrucció és una unitat"
     Volem pujar un punt totes les notes de l'assignatura 1 amb `UPDATE notes SET nota = nota + 1 WHERE assignatura_id = 1;`.
 
     1. Prova-ho. Què passa? Quantes notes han canviat?
@@ -743,7 +1043,7 @@ Més exercicis per repassar el mòdul. Parteix sempre de les dades originals de 
 
         Ara les notes passen a 5,75, 7,25, 8,50, 9,50 i 10,00.
 
-!!! example "Repàs 10. Detecta la injecció"
+!!! example "Repàs 8.10. Detecta la injecció"
     Quines d'aquestes línies són vulnerables a la injecció d'SQL? Corregeix-les.
 
     ```python
@@ -764,7 +1064,7 @@ Més exercicis per repassar el mòdul. Parteix sempre de les dades originals de 
 
         A més, el `DELETE` necessita `connexio.commit()` perquè el canvi sigui definitiu.
 
-!!! example "Repàs 11. Funcions que consulten"
+!!! example "Repàs 8.11. Funcions que consulten"
     Escriu dues funcions de Python:
 
     - `alumnes_de(municipi)`, que retorni una llista de tuples amb el nom i els llinatges dels alumnes d'un municipi.
@@ -811,8 +1111,8 @@ Més exercicis per repassar el mòdul. Parteix sempre de les dades originals de 
 
         Resultats: `[('Hug', 'Bennàssar Vich'), ('Biel', 'Mas Riera')]`, una llista buida per a Sóller, `[('Matemàtiques I', Decimal('3.50'))]` i una llista buida per a l'alumne 1. Fins i tot el 5 de la condició es passa com a paràmetre.
 
-!!! example "Repàs 12. Exportar a CSV"
-    Escriu un programa que exporti totes les notes, amb el nom i els llinatges de l'alumne i el nom de l'assignatura, a un fitxer `notes.csv` amb una fila de capçalera. Fes servir el mòdul `csv` de Python. Després, obre el fitxer amb un full de càlcul.
+!!! example "Repàs 8.12. Exportar a CSV"
+    Escriu un programa que exporti totes les notes, amb el nom i els llinatges de l'alumne i el nom de l'assignatura, a un fitxer `notes_institut.csv` amb una fila de capçalera. Fes servir el mòdul `csv` de Python. Després, obre el fitxer amb un full de càlcul.
 
     ??? success "Solució"
         ```python
@@ -832,7 +1132,7 @@ Més exercicis per repassar el mòdul. Parteix sempre de les dades originals de 
         )
         files = cursor.fetchall()
 
-        with open("notes.csv", "w", newline="", encoding="utf-8") as fitxer:
+        with open("notes_institut.csv", "w", newline="", encoding="utf-8") as fitxer:
             escriptor = csv.writer(fitxer)
             escriptor.writerow(["nom", "llinatges", "assignatura", "nota"])
             for fila in files:
@@ -849,4 +1149,4 @@ Més exercicis per repassar el mòdul. Parteix sempre de les dades originals de 
 ---
 
 !!! quote "Fonts"
-    Mòdul elaborat a partir del curs en vídeo [«Hello SQL»](https://youtu.be/OuJerKzV5T0) de Brais Moure (MoureDev), al qual s'enllaça per lliçons, i del seu repositori de codi [mouredev/hello-sql](https://github.com/mouredev/hello-sql) ([llicència Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)). Canvis respecte del repositori: no se'n reprodueix el codi literalment; els exemples s'han reescrit per a les bases de dades `institut` i `biblioteca`, amb comentaris en català; la comparació del *trigger* s'ha fet segura davant els `NULL`, i l'exemple d'injecció d'SQL és propi. Són propis: les explicacions, els exercicis, el repte i totes les solucions, provades amb MariaDB i Python.
+    Unitat elaborada a partir del curs en vídeo [«Hello SQL»](https://youtu.be/OuJerKzV5T0) de Brais Moure (MoureDev), al qual s'enllaça per lliçons, i del seu repositori de codi [mouredev/hello-sql](https://github.com/mouredev/hello-sql) ([llicència Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)). Canvis respecte del repositori: no se'n reprodueix el codi literalment; els exemples s'han reescrit per a les bases de dades `institut` i `biblioteca`, amb comentaris en català; la comparació del *trigger* s'ha fet segura davant els `NULL`, i l'exemple d'injecció d'SQL és propi. Els apartats 8.7 i 8.8 (SQLite i exportació a fitxers) són de material propi i segueixen la documentació oficial del mòdul [`sqlite3`](https://docs.python.org/3/library/sqlite3.html) de Python (Python Software Foundation, [llicència PSF](https://docs.python.org/3/license.html)) i la de [SQLite](https://www.sqlite.org/lang.html) (domini públic). Els scripts `biblioteca.sql` i `institut_sqlite.sql` són adaptacions pròpies de les bases de dades de la unitat 6. Són propis: les explicacions, els exercicis, el repte i totes les solucions, provades amb MariaDB 10.11 i Python 3.13; les dades són inventades.
