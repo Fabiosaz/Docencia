@@ -262,13 +262,18 @@ Feina d'una tasca programada diferent de la de continguts (dies senars). No toca
   - *Circuits i llei d'Ohm* (TEC U0, `aplicacions/circuits-ohm.md` + `javascripts/circuits-ohm.js`): sèrie i paral·lel amb 2 o 3 resistències i mixt R₁ + R₂ // R₃; esquema SVG generat amb el corrent animat (botó per aturar-lo, i aturat amb `prefers-reduced-motion`), resultats en mA/µA, kΩ/MΩ i mW, taula de V, I i P per element, avís quan una resistència passa de 0,25 W, passos del càlcul i 4 botons amb els exemples de la unitat. Càlculs comprovats amb Node contra els exercicis 0.3 i 0.4 i l'exemple de circuit mixt; la solució del «Prova-ho» també s'ha calculat amb el mateix codi.
   - *Passaport Europeu* enllaçat a l'índex d'Aplicacions i a la portada (targeta amb icona d'enllaç extern).
   - QA: `mkdocs build --strict` sense avisos; axe (WCAG 2.1 A/AA) sense incidències a la portada, Aplicacions i l'app nova, en clar a 1280 px i en fosc a 375 px; sense desbordament horitzontal; provat canvi de connexió, exemples i error d'entrada.
+- **2026-12-25**:
+  - *Traçador de bucles* (PTD I U5, `aplicacions/tracador-bucles.md` + `javascripts/tracador-bucles.js`): 9 programes de la unitat (comptador amb `while`, `for` amb 6 `range()` de la taula de l'apartat 5.1.1, suma, factorial, Fibonacci, dividir per 2, `break`, `continue` i bucles niats), cadascun amb 2-4 valors d'entrada triables. Pas a pas (inici, enrere, endavant, final) amb la línia marcada, explicació de cada pas, variables (la que canvia, ressaltada), sortida i taula de traça que s'omple.
+  - Les traces **no s'han escrit a mà**: `eines/tracador_bucles.py` executa cada programa amb Python (`sys.settrace`) i genera `javascripts/tracador-bucles-dades.js` (68 KB, 652 passos; només es carrega a la pàgina de l'app). Les solucions del «Prova-ho» s'han comptat sobre aquestes traces.
+  - Targeta a l'índex d'Aplicacions i a la portada; s'ha tret el bloc «En preparació» de l'índex, que ja no tenia cap app pendent.
+  - QA: `mkdocs build --strict` sense avisos; axe (WCAG 2.1 A/AA) sense incidències a la portada, Aplicacions i l'app nova, en clar a 1280 px i en fosc a 375 px; sense desbordament horitzontal; sense errors de JavaScript.
 
 ### Pròximes passes (una per execució)
 
 | # | Feina | Estat |
 | --- | --- | --- |
 | D1 | Enllaçar el **Passaport Europeu** quan existeixi a la web de l'institut | Fet (2026-12-23) |
-| D2 | App **Traçador de bucles** (PTD I U5): pas a pas d'un programa curt amb la taula de variables, sense intèrpret extern | Pendent |
+| D2 | App **Traçador de bucles** (PTD I U5): pas a pas d'un programa curt amb la taula de variables, sense intèrpret extern | Fet (2026-12-25) |
 | D3 | App **Circuits i llei d'Ohm** (TEC U0): sèrie i paral·lel amb valors editables | Fet (2026-12-23) |
 | D4 | Il·lustracions SVG pròpies per a les capçaleres dels índexs de matèria | Pendent |
 | D5 | Enllaçar cada app des de l'índex de la seva matèria (targeta, sense tocar el text de la unitat) | Pendent |
@@ -283,3 +288,5 @@ Feina d'una tasca programada diferent de la de continguts (dies senars). No toca
 - **D-5. Enllaç al Passaport Europeu a l'adreça de prova** (`https://iessoncladera.com/web_new/ca/aplicacions/passaport-europeu/`): és on es publica ara la versió nova de la web de l'institut. Quan el centre la mogui a l'arrel, l'enllaç s'haurà de canviar (tasca D6); són dues línies, a `docs/index.md` i `docs/aplicacions/index.md`.
 - **D-6. Circuit mixt fix** (R₁ en sèrie amb R₂ // R₃), el mateix tipus que l'exemple i l'exercici 0.4 de la unitat. Altres combinacions (dos paral·lels en sèrie, etc.) farien la interfície massa complexa per a una primera versió.
 - **D-7. Límits de l'app de circuits**: pila de 0,1 a 50 V i resistències d'1 Ω a 1 MΩ, en corrent continu, per mantenir-se dins el que es fa al taller i evitar resultats sense sentit.
+- **D-8. Traçador amb traces pregenerades** en lloc d'un intèrpret de Python dins el navegador: els alumnes no poden escriure el seu codi, però cada pas és el que fa Python de veritat i la web continua lleugera i sense dependències. Si es vol que escriguin codi propi, caldria valorar una biblioteca externa (p. ex. un intèrpret de Python en JavaScript), que pesa diversos MB.
+- **D-9. `input()` substituït per desplegables**: els programes de la unitat que demanen dades comencen amb una assignació (`n = 5`) i el valor es tria a la pàgina. Es diu explícitament sota l'app.
