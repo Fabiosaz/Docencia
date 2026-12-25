@@ -308,6 +308,41 @@ body[data-md-color-scheme="slate"] .md-typeset .app-marca { color: #fca5a5; }
 @keyframes cir-flux { to { stroke-dashoffset: -14; } }
 @media (prefers-reduced-motion: reduce) { .md-typeset .app-ohm__dibuix .cir-flux { animation: none; } }
 
+/* Traçador de bucles */
+.md-typeset .app-trac__tria { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 0 .8rem; }
+.md-typeset .app-trac__params { display: grid; grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr)); gap: 0 .6rem; }
+.md-typeset .app-trac select.app-entrada { font-family: var(--md-text-font-family); font-size: .78rem; }
+.md-typeset .app-trac__idea { font-size: .74rem; margin: .7rem 0 .2rem; }
+.md-typeset .app-trac__graella { display: grid; grid-template-columns: minmax(0, 1fr) minmax(9rem, 13rem); gap: 0 1.2rem; }
+.md-typeset .app-trac__sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.md-typeset .app-trac__nota { font-size: .68rem; color: var(--md-default-fg-color--light); margin: 0 0 .3rem; }
+.md-typeset ol.app-trac__codi { list-style: none; margin: .3rem 0 0; padding: .4rem 0; border-radius: 12px; background: var(--md-code-bg-color); overflow-x: auto; }
+.md-typeset ol.app-trac__codi li { display: flex; gap: .7rem; margin: 0; padding: .12rem .7rem .12rem .4rem; border-left: 4px solid transparent; white-space: pre; font-size: .76rem; }
+.md-typeset ol.app-trac__codi li code { background: none; padding: 0; font-size: inherit; color: var(--md-code-fg-color); }
+.md-typeset .app-trac__num { min-width: 1.4em; text-align: right; color: var(--md-default-fg-color--light); font-family: var(--md-code-font-family); }
+.md-typeset ol.app-trac__codi li.app-trac__actual { background: color-mix(in srgb, var(--md-typeset-a-color) 18%, transparent); border-left-color: var(--md-typeset-a-color); }
+.md-typeset ol.app-trac__codi li.app-trac__actual .app-trac__num { color: var(--md-default-fg-color); font-weight: 700; }
+.md-typeset .app-trac__control button { font-family: var(--md-text-font-family); font-size: .74rem; min-height: 2.75rem; }
+.md-typeset .app-trac__control button:disabled { opacity: .45; cursor: default; }
+.md-typeset .app-trac__pas { font-size: .68rem; font-weight: 700; color: var(--md-default-fg-color--light); margin: .6rem 0 .2rem; }
+.md-typeset .app-trac__explicacio { font-size: .76rem; margin: 0; padding: .6rem .8rem; border-radius: 10px; background: var(--md-default-bg-color); border-left: 4px solid var(--md-typeset-a-color); min-height: 3.2em; }
+.md-typeset .app-trac__vars { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr)); gap: .4rem; }
+.md-typeset .app-trac__var { padding: .4rem .6rem; border-radius: 10px; background: var(--md-default-bg-color); border: 1px solid var(--md-default-fg-color--lightest); transition: background-color .25s; }
+.md-typeset .app-trac__var span { display: block; font-family: var(--md-code-font-family); font-size: .66rem; color: var(--md-default-fg-color--light); }
+.md-typeset .app-trac__var strong { font-family: var(--md-code-font-family); font-size: .95rem; overflow-wrap: anywhere; }
+.md-typeset .app-trac__var--canvi { background: color-mix(in srgb, var(--md-typeset-a-color) 16%, var(--md-default-bg-color)); border-color: var(--md-typeset-a-color); }
+.md-typeset .app-trac__var--canvi span { color: var(--md-default-fg-color); }
+.md-typeset ol.app-trac__codi:focus-visible { outline: 3px solid var(--md-typeset-a-color); outline-offset: 2px; }
+.md-typeset .app-trac__var--buida strong { color: var(--md-default-fg-color--light); }
+.md-typeset pre.app-trac__sortida { margin: .3rem 0 0; padding: .6rem .8rem; min-height: 3.5em; border-radius: 10px; background: #0f172a; color: #e2e8f0; font-size: .76rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+.md-typeset pre.app-trac__sortida--buida::before { content: "(encara no ha sortit res)"; color: #94a3b8; font-family: var(--md-text-font-family); }
+.md-typeset .app-trac__taula-scroll { max-height: 18rem; overflow: auto; }
+.md-typeset table.app-trac__taula th { position: sticky; top: 0; }
+@media (max-width: 700px) {
+  .md-typeset .app-trac__tria, .md-typeset .app-trac__graella { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { .md-typeset .app-trac__var { transition: none; } }
+
 .md-typeset .grid.cards.apps-portada > ul > li { --targeta: var(--c-aplicacions); --md-typeset-a-color: var(--c-aplicacions); --mat-suau: #fdeaee; }
 body[data-md-color-scheme="slate"] .md-typeset .grid.cards.apps-portada > ul > li { --targeta: #fb7185; --md-typeset-a-color: #fb7185; --mat-suau: #be123c38; }
 

@@ -29,23 +29,17 @@ Petites aplicacions interactives per practicar el que s'explica a les unitats: s
 
     Sèrie, paral·lel i mixt: canvia tensions i resistències i mira el corrent, les tensions i les potències.
 
+-   :material-shoe-print: PTD I · U5
+
+    [Traçador de bucles](tracador-bucles.md)
+
+    Executa programes amb `for` i `while` línia a línia i mira com s'omple la taula de traça.
+
 -   :material-passport: Unió Europea · 1r Batx.
 
     [Passaport Europeu :octicons-link-external-16:](https://iessoncladera.com/web_new/ca/aplicacions/passaport-europeu/)
 
     Institucions, països, història i drets de la ciutadania europea, amb reptes i segells. A la web de l'IES Son Cladera.
-
-</div>
-
-## En preparació
-
-<div class="grid cards unitats" markdown>
-
--   :material-shoe-print: PTD I · U5
-
-    Traçador de bucles
-
-    Executa un programa línia a línia i mira com canvien les variables.
 
 </div>
 
