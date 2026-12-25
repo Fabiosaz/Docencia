@@ -73,6 +73,12 @@ Projectes tecnològics, electrònica analògica i digital, pneumàtica, control 
 
     Sensors, actuadors i ràdio en grups de 3, amb exemple resolt i rúbrica.
 
+-   :material-clipboard-check-outline: Repàs 2T
+
+    [Fitxa de repàs del 2n trimestre](repas-2t.md)
+
+    Què has de saber fer de les unitats 4-6, fórmules, errors freqüents i 33 exercicis mixtos.
+
 -   :material-recycle: Unitat 7
 
     [Materials i tecnologia sostenible](u7-materials-sostenibles.md)

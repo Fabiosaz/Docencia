@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img" aria-labelledby="t d" font-family="Inter, Arial, sans-serif">
+  <title id="t">Una mateixa lògica en tres tecnologies</title>
+  <desc id="d">Taula de dues files i tres columnes. Fila I: porta AND, vàlvula de simultaneïtat i la paraula and d'un programa; tots donen 1 només si les dues entrades valen 1. Fila O: porta OR, vàlvula selectora i la paraula or; donen 1 si almanco una entrada val 1.</desc>
+  <rect width="760" height="400" fill="#f8fafc"/>
+  <g font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">
+    <text x="245" y="34">Electrònica digital (U4)</text>
+    <text x="440" y="34">Pneumàtica (U5)</text>
+    <text x="640" y="34">Programa (U6)</text>
+  </g>
+  <g font-size="15" font-weight="700" fill="#0f172a">
+    <text x="20" y="128">Funció «i»</text>
+    <text x="20" y="148" font-size="12" font-weight="400" fill="#334155">1 si A i B</text>
+    <text x="20" y="298">Funció «o»</text>
+    <text x="20" y="318" font-size="12" font-weight="400" fill="#334155">1 si A o B</text>
+  </g>
+  <g fill="#ffffff" stroke="#94a3b8" stroke-width="1.5">
+    <rect x="150" y="60" width="190" height="140" rx="10"/>
+    <rect x="350" y="60" width="180" height="140" rx="10"/>
+    <rect x="540" y="60" width="200" height="140" rx="10"/>
+    <rect x="150" y="230" width="190" height="140" rx="10"/>
+    <rect x="350" y="230" width="180" height="140" rx="10"/>
+    <rect x="540" y="230" width="200" height="140" rx="10"/>
+  </g>
+  <!-- AND gate -->
+  <g stroke="#1e3a8a" stroke-width="2.5" fill="none">
+    <path d="M215 95 h25 a30 30 0 0 1 0 60 h-25 z" fill="#dbeafe"/>
+    <line x1="185" y1="110" x2="215" y2="110"/>
+    <line x1="185" y1="140" x2="215" y2="140"/>
+    <line x1="270" y1="125" x2="300" y2="125"/>
+  </g>
+  <g font-size="13" fill="#0f172a">
+    <text x="172" y="114">A</text><text x="172" y="144">B</text><text x="304" y="129">S</text>
+    <text x="245" y="185" text-anchor="middle">porta AND · S = A · B</text>
+  </g>
+  <!-- OR gate -->
+  <g stroke="#1e3a8a" stroke-width="2.5" fill="none">
+    <path d="M210 265 q15 30 0 60 q45 0 65 -30 q-20 -30 -65 -30 z" fill="#dbeafe"/>
+    <line x1="185" y1="280" x2="216" y2="280"/>
+    <line x1="185" y1="310" x2="216" y2="310"/>
+    <line x1="275" y1="295" x2="305" y2="295"/>
+  </g>
+  <g font-size="13" fill="#0f172a">
+    <text x="172" y="284">A</text><text x="172" y="314">B</text><text x="309" y="299">S</text>
+    <text x="245" y="355" text-anchor="middle">porta OR · S = A + B</text>
+  </g>
+  <!-- simultaneïtat -->
+  <g stroke="#065f46" stroke-width="2.5" fill="none">
+    <rect x="395" y="105" width="90" height="40" fill="#d1fae5"/>
+    <line x1="375" y1="125" x2="395" y2="125"/>
+    <line x1="485" y1="125" x2="505" y2="125"/>
+    <line x1="440" y1="105" x2="440" y2="82"/>
+  </g>
+  <g font-size="13" fill="#0f172a" text-anchor="middle">
+    <text x="440" y="130">AND</text>
+    <text x="382" y="99">aire A</text><text x="498" y="99">aire B</text><text x="440" y="76">surt aire</text>
+    <text x="440" y="175">vàlvula de</text><text x="440" y="191">simultaneïtat</text>
+  </g>
+  <!-- selectora -->
+  <g stroke="#065f46" stroke-width="2.5" fill="none">
+    <rect x="395" y="275" width="90" height="40" fill="#d1fae5"/>
+    <line x1="375" y1="295" x2="395" y2="295"/>
+    <line x1="485" y1="295" x2="505" y2="295"/>
+    <line x1="440" y1="275" x2="440" y2="252"/>
+  </g>
+  <g font-size="13" fill="#0f172a" text-anchor="middle">
+    <text x="440" y="300">OR</text>
+    <text x="382" y="269">aire A</text><text x="498" y="269">aire B</text><text x="440" y="246">surt aire</text>
+    <text x="440" y="355">vàlvula selectora</text>
+  </g>
+  <!-- code -->
+  <g font-family="'JetBrains Mono', 'Courier New', monospace" font-size="13" fill="#0f172a">
+    <rect x="556" y="92" width="168" height="66" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+    <text x="566" y="115">if a and b:</text>
+    <text x="598" y="137">actua()</text>
+    <rect x="556" y="262" width="168" height="66" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+    <text x="566" y="285">if a or b:</text>
+    <text x="598" y="307">actua()</text>
+  </g>
+  <g font-size="13" fill="#0f172a" text-anchor="middle">
+    <text x="640" y="185">condició amb and</text>
+    <text x="640" y="355">condició amb or</text>
+  </g>
+</svg>
