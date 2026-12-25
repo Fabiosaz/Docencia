@@ -48,7 +48,7 @@ El Python que fas servir en aquests entorns s'assembla molt al que programes a V
 | **Llenguatge** | Python complet | Una versió reduïda de Python: no hi funciona tot, i una variable no pot canviar de tipus | MicroPython, una versió de Python per a dispositius petits |
 
 !!! info "Funcions i `global`"
-    A MakeCode veuràs `def` (la manera de crear una **funció**) i, de vegades, `global`. Les funcions les estudiaràs a la [unitat 10](../u10-funcions-moduls.md); mentrestant, pensa que `def` agrupa unes quantes instruccions amb un nom perquè s'executin quan passa l'esdeveniment. `global` indica que, dins aquesta funció, es vol modificar una variable creada fora.
+    A MakeCode veuràs `def` (la manera de crear una **funció**) i, de vegades, `global`. Les funcions les estudiaràs a la [unitat 10](../u10-funcions-moduls.md); a les pràctiques [8](microbit-8-nivell.md) i [9](mbot2-9-explorador.md) en crearàs de pròpies. Mentrestant, pensa que `def` agrupa unes quantes instruccions amb un nom perquè s'executin quan passa l'esdeveniment. `global` indica que, dins aquesta funció, es vol modificar una variable creada fora.
 
 ## Pràctiques
 
@@ -95,6 +95,18 @@ El Python que fas servir en aquests entorns s'assembla molt al que programes a V
     [El robot gravadora](mbot2-7-gravadora.md)
 
     Relacionada amb les unitats 5 i 7.
+
+-   :material-spirit-level: Pràctica 8 · micro:bit
+
+    [El nivell de bombolla](microbit-8-nivell.md)
+
+    Relacionada amb les unitats 4 i 10 (funcions).
+
+-   :material-radar: Pràctica 9 · mBot2
+
+    [El robot explorador](mbot2-9-explorador.md)
+
+    Relacionada amb les unitats 5, 7 i 10 (funcions).
 
 </div>
 

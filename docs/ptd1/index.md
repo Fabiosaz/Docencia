@@ -97,7 +97,7 @@ L'ordre de les lliçons del vídeo no coincideix del tot amb el de les unitats: 
 
     [Funcions i mòduls](u10-funcions-moduls.md)
 
-    Definir funcions, paràmetres, `return`, àmbit de les variables i mòduls.
+    Definir funcions, paràmetres, `return`, àmbit de les variables i mòduls. Amb un [banc de 46 exercicis més](u10-exercicis.md).
 
 -   :material-cube-outline: Unitat 11
 

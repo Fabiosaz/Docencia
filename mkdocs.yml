@@ -122,6 +122,7 @@ nav:
       - "Unitat 8. Cicle de vida d'un projecte": ptd1/u8-cicle-de-vida.md
       - "Unitat 9. Usabilitat, llegibilitat del codi i documentació": ptd1/u9-usabilitat-documentacio.md
       - "Unitat 10. Funcions i mòduls": ptd1/u10-funcions-moduls.md
+      - "Unitat 10. Banc d'exercicis de funcions i mòduls": ptd1/u10-exercicis.md
       - "Unitat 11. Introducció a les classes": ptd1/u11-classes.md
       - "Projecte final": ptd1/projecte-final.md
       - "Pràctiques amb micro:bit i mBot2":
@@ -133,6 +134,8 @@ nav:
           - "Pràctica 5. Missatges xifrats per ràdio": ptd1/practiques/microbit-5-missatges-xifrats.md
           - "Pràctica 6. Registre de temperatures": ptd1/practiques/microbit-6-temperatures.md
           - "Pràctica 7. El robot gravadora": ptd1/practiques/mbot2-7-gravadora.md
+          - "Pràctica 8. El nivell de bombolla": ptd1/practiques/microbit-8-nivell.md
+          - "Pràctica 9. El robot explorador": ptd1/practiques/mbot2-9-explorador.md
   - PTD II:
       - ptd2/index.md
       - "Unitat 1. De Python a Java (I): primers passos": ptd2/u1-java-primers-passos.md

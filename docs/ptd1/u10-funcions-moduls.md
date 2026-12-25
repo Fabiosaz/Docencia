@@ -538,7 +538,7 @@ A més de la biblioteca estàndard, hi ha milers de mòduls creats per altres pr
 
 ## 10.9. Exercicis de repàs
 
-Més exercicis per practicar tota la unitat, ordenats de menys a més dificultat. A tots, les funcions han de **retornar** el resultat; els `print` van al programa principal, excepte quan l'enunciat demana mostrar alguna cosa.
+Més exercicis per practicar tota la unitat, ordenats de menys a més dificultat. Si en vols més, el [banc d'exercicis de funcions i mòduls](u10-exercicis.md) en té 46 de graduats (★, ★★, ★★★), amb traces sense ordinador, proves amb `assert`, disseny descendent, mòduls i funcions a la micro:bit i l'mBot2; i les pràctiques [8 (nivell de bombolla)](practiques/microbit-8-nivell.md) i [9 (robot explorador)](practiques/mbot2-9-explorador.md) apliquen les funcions als dispositius. A tots, les funcions han de **retornar** el resultat; els `print` van al programa principal, excepte quan l'enunciat demana mostrar alguna cosa.
 
 !!! example "Repàs 10.1. Definició o crida?"
     En aquest programa, quines línies defineixen una funció, quines la criden i quins són els paràmetres i els arguments? Què mostra?

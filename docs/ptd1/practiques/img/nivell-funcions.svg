@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-label="El programa del nivell de bombolla dividit en funcions: l'acceleròmetre dona x i y en mil·lèsimes de g; la funció a_posicio converteix cada valor, canviat de signe, en una columna o fila de 0 a 4 amb l'ajuda de limita; dibuixa encén aquest LED; anivellat diu si x i y són prop de zero i, si ho són, es mostra una icona. A la dreta, una pantalla de 5 per 5 amb la bombolla a la columna 1 quan la placa s'inclina cap a la dreta.">
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 Z" fill="#334155"/></marker></defs>
+<rect width="720" height="320" rx="16" fill="#f8fafc"/>
+<g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+<text x="360" y="30" font-size="15" font-weight="700" fill="#1e293b">El nivell de bombolla, dividit en funcions</text>
+<rect x="8" y="60" width="154" height="60" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="85.0" y="86.0" font-size="13" font-weight="700" fill="#1e3a8a">Acceleròmetre</text>
+<text x="85.0" y="104.0" font-size="12" fill="#1e3a8a">x, y (mil·lèsimes de g)</text>
+<rect x="190" y="60" width="150" height="60" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="265.0" y="86.0" font-size="13" font-weight="700" fill="#4c1d95">a_posicio(-x)</text>
+<text x="265.0" y="104.0" font-size="12" fill="#4c1d95">torna la columna 0-4</text>
+<rect x="190" y="140" width="150" height="60" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="265.0" y="166.0" font-size="13" font-weight="700" fill="#4c1d95">a_posicio(-y)</text>
+<text x="265.0" y="184.0" font-size="12" fill="#4c1d95">torna la fila 0-4</text>
+<rect x="190" y="220" width="150" height="60" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="265.0" y="246.0" font-size="13" font-weight="700" fill="#4c1d95">anivellat(x, y)</text>
+<text x="265.0" y="264.0" font-size="12" fill="#4c1d95">torna True o False</text>
+<rect x="380" y="100" width="120" height="60" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="440.0" y="126.0" font-size="13" font-weight="700" fill="#14532d">dibuixa(c, f)</text>
+<text x="440.0" y="144.0" font-size="12" fill="#14532d">encén un LED</text>
+<rect x="380" y="220" width="120" height="60" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="440.0" y="246.0" font-size="13" font-weight="700" fill="#14532d">display.show</text>
+<text x="440.0" y="264.0" font-size="12" fill="#14532d">icona si True</text>
+<text x="265" y="300" font-size="11" fill="#475569">a_posicio fa servir limita(valor, 0, 4)</text>
+<line x1="162" y1="90" x2="190" y2="90" stroke="#334155" stroke-width="2" marker-end="url(#fl)"/>
+<line x1="162" y1="100" x2="190" y2="170" stroke="#334155" stroke-width="2" marker-end="url(#fl)"/>
+<line x1="162" y1="110" x2="190" y2="250" stroke="#334155" stroke-width="2" marker-end="url(#fl)"/>
+<line x1="340" y1="90" x2="380" y2="125" stroke="#334155" stroke-width="2" marker-end="url(#fl)"/>
+<line x1="340" y1="170" x2="380" y2="135" stroke="#334155" stroke-width="2" marker-end="url(#fl)"/>
+<line x1="340" y1="250" x2="380" y2="250" stroke="#334155" stroke-width="2" marker-end="url(#fl)"/>
+<text x="613" y="70" font-size="12" font-weight="700" fill="#1e293b">Placa inclinada a la dreta</text>
+<rect x="548" y="92" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="574" y="92" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="600" y="92" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="626" y="92" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="652" y="92" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="548" y="118" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="574" y="118" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="600" y="118" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="626" y="118" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="652" y="118" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="548" y="144" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="574" y="144" width="22" height="22" rx="4" fill="#dc2626" stroke="#94a3b8"/>
+<rect x="600" y="144" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="626" y="144" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="652" y="144" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="548" y="170" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="574" y="170" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="600" y="170" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="626" y="170" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="652" y="170" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="548" y="196" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="574" y="196" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="600" y="196" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="626" y="196" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<rect x="652" y="196" width="22" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+<text x="559" y="86" font-size="10" fill="#475569">0</text>
+<text x="585" y="86" font-size="10" fill="#475569">1</text>
+<text x="611" y="86" font-size="10" fill="#475569">2</text>
+<text x="637" y="86" font-size="10" fill="#475569">3</text>
+<text x="663" y="86" font-size="10" fill="#475569">4</text>
+<text x="538" y="107" font-size="10" fill="#475569">0</text>
+<text x="538" y="133" font-size="10" fill="#475569">1</text>
+<text x="538" y="159" font-size="10" fill="#475569">2</text>
+<text x="538" y="185" font-size="10" fill="#475569">3</text>
+<text x="538" y="211" font-size="10" fill="#475569">4</text>
+<text x="613" y="242" font-size="12" fill="#1e293b">la bombolla puja cap a</text>
+<text x="613" y="258" font-size="12" fill="#1e293b">l'esquerra: columna 1</text>
+</g></svg>
