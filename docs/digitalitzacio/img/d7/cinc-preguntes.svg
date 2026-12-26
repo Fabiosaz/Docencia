@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" role="img" aria-label="Cinc preguntes abans de compartir. Una, atura't: quina emoció em provoca el missatge? Dues, qui ho diu: l'autor, el web i la data. Tres, què en diuen altres mitjans seriosos. Quatre, d'on ve la imatge: fes-ne una cerca inversa. Cinc, els verificadors: ja ho han desmentit? Al final, decideixes: si és cert i és útil, el pots compartir; si és fals o no ho saps, no el comparteixis.">
+<rect width="720" height="290" rx="16" fill="#f8fafc"/>
+<text x="360" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Abans de compartir: cinc preguntes</text>
+<rect x="14" y="58" width="124" height="128" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="76" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1d4ed8" text-anchor="middle">1. Atura't</text>
+<text x="76" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">Quina emoció</text>
+<text x="76" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="middle">em provoca?</text>
+<path d="M140 122 L150 122" stroke="#475569" stroke-width="2.5"/><path d="M150 116 L156 122 L150 128 Z" fill="#475569"/>
+<rect x="156" y="58" width="124" height="128" rx="12" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="218" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#6d28d9" text-anchor="middle">2. Qui ho diu?</text>
+<text x="218" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">Autor, web</text>
+<text x="218" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="middle">i data</text>
+<path d="M282 122 L292 122" stroke="#475569" stroke-width="2.5"/><path d="M292 116 L298 122 L292 128 Z" fill="#475569"/>
+<rect x="298" y="58" width="124" height="128" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="360" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#b45309" text-anchor="middle">3. I els altres?</text>
+<text x="360" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">Ho diuen altres</text>
+<text x="360" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="middle">mitjans seriosos?</text>
+<path d="M424 122 L434 122" stroke="#475569" stroke-width="2.5"/><path d="M434 116 L440 122 L434 128 Z" fill="#475569"/>
+<rect x="440" y="58" width="124" height="128" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="502" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#15803d" text-anchor="middle">4. La imatge</text>
+<text x="502" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">D'on ve?</text>
+<text x="502" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="middle">Cerca inversa</text>
+<path d="M566 122 L576 122" stroke="#475569" stroke-width="2.5"/><path d="M576 116 L582 122 L576 128 Z" fill="#475569"/>
+<rect x="582" y="58" width="124" height="128" rx="12" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="644" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#be185d" text-anchor="middle">5. Verificadors</text>
+<text x="644" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">Ja ho han</text>
+<text x="644" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="middle">desmentit?</text>
+<rect x="40" y="206" width="310" height="62" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="195" y="232" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#14532d" text-anchor="middle">Cert i útil</text>
+<text x="195" y="254" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="middle">El pots compartir (citant la font)</text>
+<rect x="370" y="206" width="310" height="62" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="525" y="232" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#7f1d1d" text-anchor="middle">Fals o no ho saps</text>
+<text x="525" y="254" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="middle">No el comparteixis</text>
+</svg>

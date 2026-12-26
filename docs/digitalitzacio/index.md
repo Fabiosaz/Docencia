@@ -57,6 +57,6 @@ Aquests blocs es desenvolupen en set unitats i un projecte per trimestre:
 
     [Ciutadania digital crítica](u7-ciutadania-digital-critica.md)
 
-    Educació mediàtica, gestions administratives, ètica de les dades i activisme en línia.
+    Educació mediàtica, gestions administratives, ètica de les dades i activisme en línia. 30 exercicis de repàs i pràctica: detectius de notícies.
 
 </div>

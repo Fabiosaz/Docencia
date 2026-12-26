@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 356" role="img" aria-label="Llicències d'ús ordenades de la més restrictiva a la més oberta. Copyright: tots els drets reservats, cal demanar permís. CC BY-NC-ND: citar l'autor, sense ús comercial i sense canvis. CC BY-NC-SA: citar, sense ús comercial i les obres derivades amb la mateixa llicència. CC BY-SA: citar i les obres derivades amb la mateixa llicència, que és la idea del copyleft. CC BY: només cal citar l'autor. Domini públic: ús lliure, sense condicions. A la dreta, la llegenda de les sigles: BY, citar l'autor; NC, no comercial; SA, compartir igual; ND, sense obres derivades.">
+<rect width="720" height="356" rx="16" fill="#f8fafc"/>
+<text x="360" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">De més restrictiva a més oberta</text>
+<rect x="30" y="54" width="480" height="38" rx="9" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="44" y="79" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#b91c1c" text-anchor="start">Copyright</text>
+<text x="170" y="79" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">Tots els drets reservats: cal demanar permís</text>
+<rect x="30" y="100" width="480" height="38" rx="9" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+<text x="44" y="125" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#c2410c" text-anchor="start">CC BY-NC-ND</text>
+<text x="170" y="125" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">Citar · no comercial · sense canvis</text>
+<rect x="30" y="146" width="480" height="38" rx="9" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="44" y="171" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#b45309" text-anchor="start">CC BY-NC-SA</text>
+<text x="170" y="171" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">Citar · no comercial · canvis amb igual llicència</text>
+<rect x="30" y="192" width="480" height="38" rx="9" fill="#ecfccb" stroke="#4d7c0f" stroke-width="1.5"/>
+<text x="44" y="217" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#4d7c0f" text-anchor="start">CC BY-SA</text>
+<text x="170" y="217" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">Citar · canvis amb igual llicència (copyleft)</text>
+<rect x="30" y="238" width="480" height="38" rx="9" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="44" y="263" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#15803d" text-anchor="start">CC BY</text>
+<text x="170" y="263" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">Només cal citar l'autor</text>
+<rect x="30" y="284" width="480" height="38" rx="9" fill="#d1fae5" stroke="#047857" stroke-width="1.5"/>
+<text x="44" y="309" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#047857" text-anchor="start">Domini públic</text>
+<text x="170" y="309" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">Ús lliure, sense condicions</text>
+<path d="M14 58 L14 312" stroke="#475569" stroke-width="2.5"/><path d="M8 310 L14 322 L20 310 Z" fill="#475569"/>
+<rect x="530" y="54" width="170" height="174" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="615" y="80" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">Les sigles</text>
+<text x="548" y="112" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="start">BY</text>
+<text x="586" y="112" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">citar l'autor</text>
+<text x="548" y="142" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="start">NC</text>
+<text x="586" y="142" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">no comercial</text>
+<text x="548" y="172" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="start">SA</text>
+<text x="586" y="172" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">compartir igual</text>
+<text x="548" y="202" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="start">ND</text>
+<text x="586" y="202" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">sense canvis</text>
+</svg>
