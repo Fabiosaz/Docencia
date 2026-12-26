@@ -272,6 +272,9 @@ En parelles, preparareu una presentació sobre un material o una tècnica sosten
 | Estètica adequada | 1 |
 | **Total** | **10** |
 
+!!! tip "Més exercicis"
+    Al [banc d'exercicis de materials i tecnologia sostenible](u7-exercicis.md) hi ha 32 exercicis més, graduats per dificultat i amb solució (classificació i propietats, plàstics i regla de les R, ecodisseny i obsolescència, disseny universal, matrius de selecció i materials nous).
+
 ## 7.9. Reptes
 
 !!! example "Repte 7.1. Redisseny sostenible"

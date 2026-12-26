@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img">
+<title>Llum d'escriptori amb cinc peces marcades de la A a la E</title>
+<rect width="640" height="380" fill="#f8fafc"/>
+<rect x="120" y="320" width="160" height="22" rx="6" fill="#9ca3af" stroke="#111827" stroke-width="2"/>
+<line x1="200" y1="320" x2="250" y2="190" stroke="#cbd5e1" stroke-width="12" stroke-linecap="round"/>
+<line x1="200" y1="320" x2="250" y2="190" stroke="#111827" stroke-width="2"/>
+<line x1="250" y1="190" x2="340" y2="110" stroke="#cbd5e1" stroke-width="12" stroke-linecap="round"/>
+<line x1="250" y1="190" x2="340" y2="110" stroke="#111827" stroke-width="2"/>
+<circle cx="250" cy="190" r="8" fill="#f8fafc" stroke="#111827" stroke-width="2"/>
+<polygon points="330,100 360,90 420,180 330,205" fill="#fde68a" stroke="#111827" stroke-width="2"/>
+<rect x="236" y="326" width="26" height="10" rx="3" fill="#374151"/>
+<path d="M 120 331 C 80 331 70 360 30 360" fill="none" stroke="#111827" stroke-width="3"/>
+<line x1="385" y1="160" x2="422" y2="105" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="434" cy="105" r="12" fill="#1d4ed8"/>
+<text x="434" y="110" font-size="14" text-anchor="middle" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#ffffff">C</text>
+<text x="452" y="110" font-size="14" text-anchor="start" font-family="Helvetica, Arial, sans-serif" fill="#111827">Pantalla: polipropilè (PP)</text>
+<line x1="232" y1="240" x2="422" y2="165" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="434" cy="165" r="12" fill="#1d4ed8"/>
+<text x="434" y="170" font-size="14" text-anchor="middle" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#ffffff">B</text>
+<text x="452" y="170" font-size="14" text-anchor="start" font-family="Helvetica, Arial, sans-serif" fill="#111827">Braç: tub d'alumini</text>
+<line x1="249" y1="328" x2="422" y2="225" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="434" cy="225" r="12" fill="#1d4ed8"/>
+<text x="434" y="230" font-size="14" text-anchor="middle" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#ffffff">E</text>
+<text x="452" y="230" font-size="14" text-anchor="start" font-family="Helvetica, Arial, sans-serif" fill="#111827">Interruptor: baquelita</text>
+<line x1="270" y1="338" x2="422" y2="285" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="434" cy="285" r="12" fill="#1d4ed8"/>
+<text x="434" y="290" font-size="14" text-anchor="middle" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#ffffff">A</text>
+<text x="452" y="290" font-size="14" text-anchor="start" font-family="Helvetica, Arial, sans-serif" fill="#111827">Peu: acer</text>
+<line x1="60" y1="355" x2="422" y2="345" stroke="#64748b" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="434" cy="345" r="12" fill="#1d4ed8"/>
+<text x="434" y="350" font-size="14" text-anchor="middle" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#ffffff">D</text>
+<text x="452" y="350" font-size="14" text-anchor="start" font-family="Helvetica, Arial, sans-serif" fill="#111827">Cable: coure i funda de PVC</text>
+<text x="320" y="30" font-size="17" text-anchor="middle" font-weight="bold" font-family="Helvetica, Arial, sans-serif" fill="#111827">Llum d'escriptori: de què és cada peça?</text>
+</svg>

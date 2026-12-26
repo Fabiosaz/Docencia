@@ -168,6 +168,9 @@ El vehicle més sostenible és el que no cal fer servir. La **mobilitat sostenib
 - **Reduir els desplaçaments**: teletreball, compres a prop de casa, ciutats on els serveis queden a poca distància.
 - **Zones de baixes emissions**: àrees de les ciutats on es restringeix l'accés dels vehicles més contaminants.
 
+!!! tip "Més exercicis"
+    Al [banc d'exercicis d'arquitectura bioclimàtica i transport sostenible](u8-exercicis.md) hi ha 32 exercicis més, graduats per dificultat i amb solució (transmissió de calor, càlculs de pèrdues i de costos, estratègies bioclimàtiques i càlcul d'un voladís, energies renovables a l'edifici i emissions del transport).
+
 ## 8.6. Reptes
 
 !!! example "Repte 8.1. Maqueta bioclimàtica"

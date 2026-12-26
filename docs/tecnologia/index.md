@@ -85,11 +85,23 @@ Projectes tecnològics, electrònica analògica i digital, pneumàtica, control 
 
     Propietats i impacte dels materials, ecodisseny i disseny universal.
 
+-   :material-format-list-checks: Unitat 7 · Exercicis
+
+    [Banc d'exercicis de materials i tecnologia sostenible](u7-exercicis.md)
+
+    32 exercicis graduats amb solució: propietats, regla de les R, ecodisseny, disseny universal i matrius.
+
 -   :material-home-thermometer-outline: Unitat 8
 
     [Arquitectura bioclimàtica i transport sostenible](u8-bioclimatica-transport.md)
 
     Edificis que aprofiten el sol i el vent, i transport de baix impacte.
+
+-   :material-format-list-checks: Unitat 8 · Exercicis
+
+    [Banc d'exercicis d'arquitectura bioclimàtica i transport](u8-exercicis.md)
+
+    32 exercicis graduats amb solució: pèrdues de calor, voladissos, renovables i emissions.
 
 -   :material-hand-heart-outline: Projecte
 
