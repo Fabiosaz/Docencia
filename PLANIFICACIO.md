@@ -288,6 +288,10 @@ Feina d'una tasca programada diferent de la de continguts (dies senars). No toca
   - Les traces **no s'han escrit a mà**: `eines/tracador_bucles.py` executa cada programa amb Python (`sys.settrace`) i genera `javascripts/tracador-bucles-dades.js` (68 KB, 652 passos; només es carrega a la pàgina de l'app). Les solucions del «Prova-ho» s'han comptat sobre aquestes traces.
   - Targeta a l'índex d'Aplicacions i a la portada; s'ha tret el bloc «En preparació» de l'índex, que ja no tenia cap app pendent.
   - QA: `mkdocs build --strict` sense avisos; axe (WCAG 2.1 A/AA) sense incidències a la portada, Aplicacions i l'app nova, en clar a 1280 px i en fosc a 375 px; sense desbordament horitzontal; sense errors de JavaScript.
+- **2026-12-27**:
+  - **Il·lustracions de capçalera** (D4): 4 SVG propis (`docs/img/materies/`, 16 KB en total, fons `#f8fafc`, amb text alternatiu i peu de figura) al principi dels índexs de Digitalització, Tecnologia, PTD I i PTD II, cadascun amb el color de la seva matèria. Estil `figure.capcalera-materia` a `extra.css`.
+  - **Apps enllaçades des de les matèries** (D5): secció «Aplicacions per practicar» al final dels índexs de Tecnologia (Circuits i llei d'Ohm, Portes lògiques, Conversor de bases) i PTD I (Traçador de bucles, Conversor de bases, lligat a l'exercici B5.23). No s'ha tocat cap text d'unitat.
+  - QA: `mkdocs build --strict` sense avisos; axe (WCAG 2.1 A/AA) sense incidències als quatre índexs (clar i fosc, 1280 i 375 px); sense desbordament horitzontal ni errors de JavaScript.
 
 ### Pròximes passes (una per execució)
 
@@ -296,8 +300,10 @@ Feina d'una tasca programada diferent de la de continguts (dies senars). No toca
 | D1 | Enllaçar el **Passaport Europeu** quan existeixi a la web de l'institut | Fet (2026-12-23) |
 | D2 | App **Traçador de bucles** (PTD I U5): pas a pas d'un programa curt amb la taula de variables, sense intèrpret extern | Fet (2026-12-25) |
 | D3 | App **Circuits i llei d'Ohm** (TEC U0): sèrie i paral·lel amb valors editables | Fet (2026-12-23) |
-| D4 | Il·lustracions SVG pròpies per a les capçaleres dels índexs de matèria | Pendent |
-| D5 | Enllaçar cada app des de l'índex de la seva matèria (targeta, sense tocar el text de la unitat) | Pendent |
+| D4 | Il·lustracions SVG pròpies per a les capçaleres dels índexs de matèria | Fet (2026-12-27) |
+| D5 | Enllaçar cada app des de l'índex de la seva matèria (targeta, sense tocar el text de la unitat) | Fet (2026-12-27) |
+| D7 | App per a **PTD II** (p. ex. visualitzador de consultes SQL o de JOIN sobre una taula petita) | Pendent |
+| D8 | App per a **Digitalització** (p. ex. comprovador de la força d'una contrasenya, sense enviar res) | Pendent |
 | D6 | Canviar l'enllaç del Passaport Europeu quan la web de l'institut passi de `/web_new/` a l'arrel del domini | Pendent (depèn del centre) |
 
 ### Decisions per revisar
@@ -311,3 +317,5 @@ Feina d'una tasca programada diferent de la de continguts (dies senars). No toca
 - **D-7. Límits de l'app de circuits**: pila de 0,1 a 50 V i resistències d'1 Ω a 1 MΩ, en corrent continu, per mantenir-se dins el que es fa al taller i evitar resultats sense sentit.
 - **D-8. Traçador amb traces pregenerades** en lloc d'un intèrpret de Python dins el navegador: els alumnes no poden escriure el seu codi, però cada pas és el que fa Python de veritat i la web continua lleugera i sense dependències. Si es vol que escriguin codi propi, caldria valorar una biblioteca externa (p. ex. un intèrpret de Python en JavaScript), que pesa diversos MB.
 - **D-9. `input()` substituït per desplegables**: els programes de la unitat que demanen dades comencen amb una assignació (`n = 5`) i el valor es tria a la pàgina. Es diu explícitament sota l'app.
+- **D-10. Capçaleres il·lustrades als índexs de matèria**: dibuixos simbòlics (no són esquemes tècnics exactes) amb el color de cada matèria. A Digitalització la figura va just després del títol perquè el primer paràgraf introdueix una llista; a la resta, després del paràgraf d'introducció.
+- **D-11. Secció «Aplicacions per practicar» al final de l'índex**, i no dins la graella d'unitats, per no interferir amb les targetes que hi afegeix la tasca de continguts. PTD II i Digitalització encara no en tenen perquè no hi ha cap app de la seva matèria (tasques D7 i D8).
