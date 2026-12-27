@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" role="img" aria-labelledby="t d">
+  <title id="t">Tecnologia</title>
+  <desc id="d">Un engranatge, un circuit amb una pila, una resistència i un LED encès, un cilindre pneumàtic i una casa amb una placa solar.</desc>
+  <defs><clipPath id="marc"><rect width="720" height="180" rx="18"/></clipPath></defs>
+  <rect width="720" height="180" rx="18" fill="#f8fafc"/>
+  <g fill="#b45309" opacity=".08" clip-path="url(#marc)"><circle cx="640" cy="36" r="64"/><circle cx="60" cy="160" r="70"/></g>
+  <!-- engranatge -->
+  <g transform="translate(110 90)" fill="#b45309">
+    <g id="dent"><rect x="-8" y="-50" width="16" height="18" rx="3"/></g>
+    <use href="#dent" transform="rotate(45)"/><use href="#dent" transform="rotate(90)"/><use href="#dent" transform="rotate(135)"/>
+    <use href="#dent" transform="rotate(180)"/><use href="#dent" transform="rotate(225)"/><use href="#dent" transform="rotate(270)"/><use href="#dent" transform="rotate(315)"/>
+    <circle r="36"/><circle r="14" fill="#f8fafc"/>
+  </g>
+  <!-- circuit -->
+  <g stroke="#b45309" stroke-width="4" fill="none" stroke-linejoin="round"><path d="M212 92V52h70m36 0h52v68H212v-10"/></g>
+  <rect x="282" y="42" width="36" height="20" rx="3" fill="#fff" stroke="#b45309" stroke-width="4"/>
+  <g stroke="#b45309" stroke-width="4"><path d="M198 92h28M205 110h14" stroke-linecap="round"/></g>
+  <circle cx="370" cy="86" r="14" fill="#fbbf24" stroke="#b45309" stroke-width="4"/>
+  <g stroke="#fbbf24" stroke-width="3" stroke-linecap="round"><path d="M392 74l10-6M394 92l11 4M384 64l5-10"/></g>
+  <!-- cilindre pneumàtic -->
+  <rect x="430" y="70" width="90" height="36" rx="4" fill="#fff" stroke="#b45309" stroke-width="4"/>
+  <rect x="470" y="74" width="8" height="28" fill="#b45309"/>
+  <rect x="478" y="84" width="72" height="8" rx="2" fill="#b45309"/>
+  <path d="M446 106v20m0 0h-16" stroke="#b45309" stroke-width="3" fill="none"/>
+  <!-- casa solar -->
+  <path d="M580 104l46-38 46 38v44h-92z" fill="#fff" stroke="#b45309" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M598 92l28-23 22 18-28 23z" fill="#b45309"/>
+  <g stroke="#fbbf24" stroke-width="2"><path d="M608 96l22-18M616 102l22-18"/></g>
+  <rect x="616" y="120" width="20" height="28" rx="2" fill="#fcf1df" stroke="#b45309" stroke-width="3"/>
+  <circle cx="680" cy="44" r="12" fill="#fbbf24"/>
+</svg>

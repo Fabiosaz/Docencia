@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" role="img" aria-labelledby="t d">
+  <title id="t">Digitalització</title>
+  <desc id="d">Un portàtil connectat a un núvol, a un mòbil i a un globus terraqüi, amb un escut amb un cadenat que protegeix la xarxa.</desc>
+  <defs><clipPath id="marc"><rect width="720" height="180" rx="18"/></clipPath></defs>
+  <rect width="720" height="180" rx="18" fill="#f8fafc"/>
+  <g fill="#0f766e" opacity=".08" clip-path="url(#marc)"><circle cx="90" cy="40" r="60"/><circle cx="650" cy="150" r="80"/></g>
+  <g stroke="#0f766e" stroke-width="3" stroke-dasharray="6 6" fill="none" stroke-linecap="round">
+    <path d="M250 96 C300 60 330 52 372 56"/><path d="M250 112 C320 140 380 140 470 120"/><path d="M430 60 C470 50 520 56 560 80"/>
+  </g>
+  <!-- portàtil -->
+  <rect x="96" y="56" width="150" height="92" rx="8" fill="#fff" stroke="#0f766e" stroke-width="4"/>
+  <rect x="108" y="68" width="126" height="68" rx="3" fill="#e3f4f1"/>
+  <g fill="#0f766e"><rect x="118" y="80" width="60" height="8" rx="4"/><rect x="118" y="96" width="96" height="8" rx="4" opacity=".55"/><rect x="118" y="112" width="74" height="8" rx="4" opacity=".55"/></g>
+  <path d="M80 150h182l-12 10H92z" fill="#0f766e"/>
+  <!-- núvol -->
+  <path d="M378 76a22 22 0 0 1 8-42 30 30 0 0 1 56 6 20 20 0 0 1 4 36z" fill="#fff" stroke="#0f766e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M408 66v-20m-9 9 9-9 9 9" stroke="#0f766e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- escut amb cadenat -->
+  <path d="M470 92l34-12 34 12v22c0 24-16 38-34 46-18-8-34-22-34-46z" fill="#0f766e"/>
+  <rect x="490" y="112" width="28" height="22" rx="4" fill="#fff"/>
+  <path d="M496 112v-7a8 8 0 0 1 16 0v7" stroke="#fff" stroke-width="4" fill="none"/>
+  <circle cx="504" cy="122" r="3.5" fill="#0f766e"/>
+  <!-- mòbil -->
+  <rect x="566" y="64" width="44" height="80" rx="9" fill="#fff" stroke="#0f766e" stroke-width="4"/>
+  <circle cx="588" cy="133" r="4" fill="#0f766e"/>
+  <g fill="#2dd4bf"><rect x="575" y="76" width="11" height="11" rx="3"/><rect x="591" y="76" width="11" height="11" rx="3"/><rect x="575" y="92" width="11" height="11" rx="3"/><rect x="591" y="92" width="11" height="11" rx="3"/></g>
+  <!-- globus -->
+  <g transform="translate(650 58)" stroke="#0f766e" stroke-width="3" fill="none"><circle r="26" fill="#fff"/><ellipse rx="11" ry="26"/><path d="M-26 0h52M-22-13h44M-22 13h44"/></g>
+</svg>

@@ -2,6 +2,11 @@
 
 Projectes tecnològics, electrònica analògica i digital, pneumàtica, control i robòtica, i tecnologia sostenible.
 
+<figure markdown="span" class="capcalera-materia">
+  ![Un engranatge, un circuit amb una pila, una resistència i un LED encès, un cilindre pneumàtic i una casa amb una placa solar](../img/materies/tecnologia.svg){ width="720" }
+  <figcaption>Mecanismes, circuits, pneumàtica i energia: dissenyar i construir solucions.</figcaption>
+</figure>
+
 !!! tip "Com funcionen els exercicis"
     Al final de cada apartat trobaràs exercicis per practicar el que acabes de llegir. La solució està amagada: fes clic a **Solució** per desplegar-la. Al final de cada unitat hi ha uns quants **reptes** més oberts, que sovint es poden fer al taller o amb un simulador. Intenta resoldre cada exercici tot sol i obre la solució només per comprovar-la.
 

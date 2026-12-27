@@ -355,3 +355,9 @@ body[data-md-color-scheme="slate"] .md-typeset .grid.cards.apps-portada > ul > l
 .md-typeset .grid.cards.unitats > ul > li > p:nth-child(2) a, .md-typeset .grid.cards.materies a, .md-typeset ul.hero__xips > li > a { text-decoration: none; }
 .md-copyright, .md-copyright__highlight { color: var(--md-footer-fg-color--light); }
 .md-typeset table.app-porta__taula caption { white-space: nowrap; }
+
+/* Il·lustració de capçalera dels índexs de matèria */
+.md-typeset figure.capcalera-materia { margin: 1em auto 1.6em; }
+.md-typeset figure.capcalera-materia img { border-radius: 18px; }
+.md-typeset figure.capcalera-materia figcaption { margin-top: .2em; color: var(--md-default-fg-color--light); font-style: normal; }
+body[data-md-color-scheme="slate"] .md-typeset figure.capcalera-materia img { padding: 0; }

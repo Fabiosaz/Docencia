@@ -1,5 +1,10 @@
 # Digitalització · 4t ESO
 
+<figure markdown="span" class="capcalera-materia">
+  ![Un portàtil connectat a un núvol, a un mòbil i a un globus terraqüi, amb un escut amb un cadenat que protegeix la xarxa](../img/materies/digitalitzacio.svg){ width="720" }
+  <figcaption>Dispositius, xarxes, núvol i seguretat: el món digital que fem servir cada dia.</figcaption>
+</figure>
+
 La matèria s'organitza en quatre blocs de sabers bàsics:
 
 1. Dispositius digitals, sistemes operatius i de comunicació.

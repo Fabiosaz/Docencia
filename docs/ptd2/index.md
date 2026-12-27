@@ -2,6 +2,11 @@
 
 Al primer trimestre fem el salt de Python a **Java**, un llenguatge compilat i amb tipus estàtics, i hi aprenem la programació orientada a objectes. A partir del segon trimestre ens endinsam en el tractament de dades: dissenyam bases de dades, les consultam amb SQL i hi accedim des dels programes.
 
+<figure markdown="span" class="capcalera-materia">
+  ![Una classe amb atributs i mètodes, una base de dades en forma de cilindre i una taula amb files i columnes](../img/materies/ptd2.svg){ width="720" }
+  <figcaption>Objectes, bases de dades i taules: programar i tractar dades.</figcaption>
+</figure>
+
 ## Els cursos en vídeo
 
 Les unitats segueixen dos cursos en vídeo de Brais Moure (MoureDev). Cada unitat indica, al principi, quines lliçons li corresponen i hi enllaça al minut exacte.

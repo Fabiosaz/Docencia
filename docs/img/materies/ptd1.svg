@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" role="img" aria-labelledby="t d">
+  <title id="t">Programació i Tractament de Dades I</title>
+  <desc id="d">Un diagrama de flux amb un inici, una decisió i un bucle, al costat d'un editor amb un programa en Python i d'una placa micro:bit.</desc>
+  <defs><clipPath id="marc"><rect width="720" height="180" rx="18"/></clipPath></defs>
+  <rect width="720" height="180" rx="18" fill="#f8fafc"/>
+  <g fill="#1d4ed8" opacity=".08" clip-path="url(#marc)"><circle cx="70" cy="30" r="60"/><circle cx="660" cy="160" r="72"/></g>
+  <!-- diagrama de flux -->
+  <g stroke="#1d4ed8" stroke-width="3.5" fill="#fff">
+    <rect x="70" y="20" width="84" height="28" rx="14"/>
+    <path d="M112 64l36 26-36 26-36-26z"/>
+    <rect x="70" y="132" width="84" height="28" rx="4"/>
+  </g>
+  <g stroke="#1d4ed8" stroke-width="3" fill="none" stroke-linecap="round"><path d="M112 48v16M112 116v16M154 146h28V90h-34"/></g>
+  <g font-family="Atkinson Hyperlegible, Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle"><text x="112" y="39">inici</text><text x="112" y="95">n &gt; 0?</text><text x="112" y="151">n -= 1</text></g>
+  <!-- editor -->
+  <rect x="236" y="22" width="270" height="136" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <path d="M236 34a12 12 0 0 1 12-12h246a12 12 0 0 1 12 12v12H236z" fill="#e6eefd"/>
+  <g fill="#1d4ed8"><circle cx="252" cy="34" r="4"/><circle cx="266" cy="34" r="4" opacity=".6"/><circle cx="280" cy="34" r="4" opacity=".35"/></g>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="15">
+    <text x="254" y="74"><tspan fill="#1d4ed8" font-weight="700">for</tspan><tspan fill="#1e293b"> i </tspan><tspan fill="#1d4ed8" font-weight="700">in</tspan><tspan fill="#1e293b"> range(3):</tspan></text>
+    <text x="282" y="98" fill="#1e293b">print(i * 2)</text>
+    <text x="254" y="128" fill="#64748b"># 0  2  4</text>
+  </g>
+  <!-- micro:bit -->
+  <g transform="translate(560 40)">
+    <rect width="112" height="96" rx="12" fill="#1d4ed8"/>
+    <circle cx="18" cy="48" r="10" fill="#e6eefd"/><circle cx="94" cy="48" r="10" fill="#e6eefd"/>
+    <g fill="#fde047"><rect x="38" y="18" width="7" height="7" rx="1"/><rect x="67" y="18" width="7" height="7" rx="1"/><rect x="38" y="44" width="7" height="7" rx="1"/><rect x="52" y="44" width="7" height="7" rx="1"/><rect x="67" y="44" width="7" height="7" rx="1"/><rect x="45" y="62" width="7" height="7" rx="1"/><rect x="60" y="62" width="7" height="7" rx="1"/></g>
+    <path d="M10 96v12h92V96" fill="#7fb0fb"/>
+  </g>
+</svg>

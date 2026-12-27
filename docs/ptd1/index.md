@@ -2,6 +2,11 @@
 
 Primer contacte amb la programació. Treballarem amb **Python**.
 
+<figure markdown="span" class="capcalera-materia">
+  ![Un diagrama de flux amb un inici, una decisió i un bucle, un editor amb un programa en Python i una placa micro:bit](../img/materies/ptd1.svg){ width="720" }
+  <figcaption>De l'algorisme al programa: diagrames, Python i dispositius.</figcaption>
+</figure>
+
 !!! tip "Com funcionen els exercicis"
     Al final de cada apartat trobaràs exercicis curts per practicar el que acabes de llegir. La solució està amagada: fes clic a **Solució** per desplegar-la. Al final de cada unitat hi ha uns quants **reptes** que combinen tot el que has après. Després dels reptes, les unitats tenen un apartat d'**exercicis de repàs**, amb una vintena d'exercicis més per practicar abans d'un examen.
 
