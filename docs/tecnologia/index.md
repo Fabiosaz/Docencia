@@ -110,3 +110,29 @@ Projectes tecnològics, electrònica analògica i digital, pneumàtica, control 
     Un projecte tecnològic útil per al centre o el barri.
 
 </div>
+
+## Aplicacions per practicar
+
+Aplicacions interactives relacionades amb aquestes unitats. S'obren al navegador, també al mòbil, i no guarden cap dada. [Totes les aplicacions :octicons-arrow-right-24:](../aplicacions/index.md)
+
+<div class="grid cards unitats" markdown>
+
+-   :material-flash-outline: Unitat 0 · App
+
+    [Circuits i llei d'Ohm](../aplicacions/circuits-ohm.md)
+
+    Sèrie, paral·lel i mixt: canvia tensions i resistències i mira corrents, tensions i potències.
+
+-   :material-gate-and: Unitat 4 · App
+
+    [Laboratori de portes lògiques](../aplicacions/portes-logiques.md)
+
+    Interruptors, LED, taules de veritat i comprovació de simplificacions.
+
+-   :material-swap-horizontal: Unitat 4 · App
+
+    [Conversor de bases pas a pas](../aplicacions/conversor-bases.md)
+
+    Decimal, binari i hexadecimal amb les divisions, els pesos i els grups de 4 bits.
+
+</div>

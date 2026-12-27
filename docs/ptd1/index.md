@@ -116,3 +116,23 @@ L'ordre de les lliçons del vídeo no coincideix del tot amb el de les unitats: 
 ## Pràctiques amb dispositius
 
 A més de les unitats, hi ha [pràctiques amb micro:bit i mBot2](practiques/index.md) per aplicar el que aprens programant dispositius reals, amb blocs o en Python, segons el teu nivell.
+
+## Aplicacions per practicar
+
+Aplicacions interactives relacionades amb aquestes unitats. S'obren al navegador, també al mòbil, i no guarden cap dada. [Totes les aplicacions :octicons-arrow-right-24:](../aplicacions/index.md)
+
+<div class="grid cards unitats" markdown>
+
+-   :material-shoe-print: Unitat 5 · App
+
+    [Traçador de bucles](../aplicacions/tracador-bucles.md)
+
+    Executa programes amb `for` i `while` línia a línia i mira com s'omple la taula de traça.
+
+-   :material-swap-horizontal: Unitat 5 · App
+
+    [Conversor de bases pas a pas](../aplicacions/conversor-bases.md)
+
+    Comprova els resultats de l'exercici B5.23, que passa de decimal a binari amb divisions successives.
+
+</div>
