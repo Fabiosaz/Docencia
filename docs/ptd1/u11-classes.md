@@ -420,6 +420,9 @@ L'herència, juntament amb l'encapsulament, el polimorfisme i l'abstracció, la 
 
 ## 11.8. Exercicis de repàs
 
+!!! tip "Més exercicis"
+    Si en vols més, al [banc d'exercicis de la unitat](u11-exercicis.md) n'hi ha 26, graduats per dificultat i amb solució.
+
 !!! example "Repàs 11.1. Vocabulari"
     En aquest codi, identifica la classe, els objectes, els atributs i els mètodes.
 

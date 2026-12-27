@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="La classe Bateria és el motlle: defineix l'atribut percentatge i els mètodes carrega, consumeix i esta_buida. Amb el motlle es creen dos objectes independents: mobil, amb un percentatge de 80, i rellotge, amb un percentatge de 15.">
+<rect width="720" height="300" rx="16" fill="#f8fafc"/>
+<text x="360" y="32" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">Una classe és el motlle; cada objecte guarda les seves dades</text>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9 Z" fill="#1d4ed8"/></marker></defs>
+<rect x="30" y="60" width="270" height="200" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="30" y="60" width="270" height="40" rx="10" fill="#1d4ed8"/><rect x="30" y="86" width="270" height="14" fill="#1d4ed8"/>
+<text x="165" y="86" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">class Bateria</text>
+<text x="45" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="start">Atributs</text>
+<text x="45" y="146" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">self.percentatge</text>
+<line x1="40" y1="162" x2="290" y2="162" stroke="#cbd5e1"/>
+<text x="45" y="184" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="start">Mètodes</text>
+<text x="45" y="206" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">carrega(minuts)</text>
+<text x="45" y="226" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">consumeix(punts)</text>
+<text x="45" y="246" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">esta_buida()</text>
+<path d="M300 160 C 360 160, 360 120, 420 120" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#fl)"/>
+<rect x="425" y="85" width="265" height="70" rx="10" fill="#e6eefd" stroke="#93b4f8" stroke-width="1.5"/>
+<text x="440" y="111" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#1d4ed8" text-anchor="start">mobil = Bateria(80)</text>
+<text x="440" y="137" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">percentatge = 80</text>
+<path d="M300 160 C 360 160, 360 220, 420 220" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#fl)"/>
+<rect x="425" y="185" width="265" height="70" rx="10" fill="#e6eefd" stroke="#93b4f8" stroke-width="1.5"/>
+<text x="440" y="211" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#1d4ed8" text-anchor="start">rellotge = Bateria(15)</text>
+<text x="440" y="237" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">percentatge = 15</text>
+<text x="360" y="288" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">Els dos objectes tenen els mateixos mètodes, però canviar un no canvia l'altre.</text>
+</svg>

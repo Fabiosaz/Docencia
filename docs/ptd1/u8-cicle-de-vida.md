@@ -124,7 +124,7 @@ flowchart TD
     D --> D2[Sumar un punt si encerta]
 ```
 
-Així, un projecte que semblava enorme es converteix en una col·lecció de petits objectius assolibles. És el que ja feies, sense saber-ho, quan descomponies un algorisme en passes a la unitat 1. A PTD II veurem com cada una d'aquestes peces es pot convertir en una **funció**.
+Així, un projecte que semblava enorme es converteix en una col·lecció de petits objectius assolibles. És el que ja feies, sense saber-ho, quan descomponies un algorisme en passes a la unitat 1. A la [unitat 10](u10-funcions-moduls.md) veurem com cada una d'aquestes peces es pot convertir en una **funció**.
 
 ## 8.5. Les proves
 
@@ -279,6 +279,9 @@ El control de versions també permet que **diverses persones treballin sobre el 
         Per controlar la dada incorrecta (`abc`) caldria llegir-la com a text i comprovar-la amb `isdigit()`, com veuràs a l'exercici de repàs 9.8 de la unitat 9. L'enunciat de 4.9 diu «majors de 65»: amb 65 anys es paga el preu sencer. Si el que es volia era «a partir de 65», la condició hauria de ser `edat >= 65`; les proves de frontera serveixen precisament per descobrir aquests dubtes.
 
 ## 8.8. Exercicis de repàs
+
+!!! tip "Més exercicis"
+    Si en vols més, al [banc d'exercicis de la unitat](u8-exercicis.md) n'hi ha 26, graduats per dificultat i amb solució.
 
 Més exercicis per repassar els conceptes de la unitat. A molts d'ells no hi ha una única resposta correcta: el que compta és que la sàpigues justificar.
 

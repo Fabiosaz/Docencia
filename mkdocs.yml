@@ -124,10 +124,13 @@ nav:
       - "Unitat 7. Banc d'exercicis de llistes i col·leccions": ptd1/u7-exercicis.md
       - "Projecte del 2n trimestre: un dispositiu que recull dades": ptd1/projecte-2t-dispositius.md
       - "Unitat 8. Cicle de vida d'un projecte": ptd1/u8-cicle-de-vida.md
+      - "Unitat 8. Banc d'exercicis del cicle de vida": ptd1/u8-exercicis.md
       - "Unitat 9. Usabilitat, llegibilitat del codi i documentació": ptd1/u9-usabilitat-documentacio.md
+      - "Unitat 9. Banc d'exercicis de llegibilitat, depuració i usabilitat": ptd1/u9-exercicis.md
       - "Unitat 10. Funcions i mòduls": ptd1/u10-funcions-moduls.md
       - "Unitat 10. Banc d'exercicis de funcions i mòduls": ptd1/u10-exercicis.md
       - "Unitat 11. Introducció a les classes": ptd1/u11-classes.md
+      - "Unitat 11. Banc d'exercicis de classes i objectes": ptd1/u11-exercicis.md
       - "Projecte final": ptd1/projecte-final.md
       - "Pràctiques amb micro:bit i mBot2":
           - ptd1/practiques/index.md

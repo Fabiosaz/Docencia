@@ -473,6 +473,9 @@ El **manual d'usuari** (o guia d'ús) explica a la persona usuària com fer serv
 
 ## 9.6. Exercicis de repàs
 
+!!! tip "Més exercicis"
+    Si en vols més, al [banc d'exercicis de la unitat](u9-exercicis.md) n'hi ha 27, graduats per dificultat i amb solució.
+
 Més exercicis per practicar tota la unitat: llegir i millorar codi, interpretar errors i pensar en qui farà servir el programa.
 
 !!! example "Repàs 9.1. Bon nom o mal nom?"

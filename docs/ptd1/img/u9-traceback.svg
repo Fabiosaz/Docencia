@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Un missatge d'error de Python es llegeix de baix a dalt. La darrera línia diu el tipus d'error, ZeroDivisionError, i què ha passat, division by zero. A sobre hi ha la línia de codi que ha fallat, mitjana = suma / quantes, i més amunt el fitxer, notes.py, i el número de línia, 6.">
+<rect width="720" height="300" rx="16" fill="#f8fafc"/>
+<text x="360" y="32" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">Un missatge d'error es llegeix de baix a dalt</text>
+<rect x="24" y="52" width="420" height="200" rx="10" fill="#1e293b"/>
+<text x="36" y="84" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#cbd5e1" text-anchor="start">Traceback (most recent call last):</text>
+<text x="36" y="122" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#fde68a" text-anchor="start">  File "notes.py", line 6, in &lt;module&gt;</text>
+<text x="36" y="160" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#93c5fd" text-anchor="start">    mitjana = suma / quantes</text>
+<text x="36" y="214" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#fca5a5" text-anchor="start">ZeroDivisionError: division by zero</text>
+<line x1="446" y1="117" x2="470" y2="117" stroke="#b45309" stroke-width="2"/><circle cx="470" cy="117" r="4" fill="#b45309"/>
+<text x="480" y="122" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#b45309" text-anchor="start">3. On: fitxer i número de línia</text>
+<line x1="446" y1="155" x2="470" y2="155" stroke="#1d4ed8" stroke-width="2"/><circle cx="470" cy="155" r="4" fill="#1d4ed8"/>
+<text x="480" y="160" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8" text-anchor="start">2. La línia de codi que ha fallat</text>
+<line x1="446" y1="209" x2="470" y2="209" stroke="#b91c1c" stroke-width="2"/><circle cx="470" cy="209" r="4" fill="#b91c1c"/>
+<text x="480" y="214" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#b91c1c" text-anchor="start">1. Què ha passat: tipus i missatge</text>
+<text x="360" y="282" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">Comença per la darrera línia: el tipus d'error ja et diu quina mena de problema cercar.</text>
+</svg>

@@ -90,13 +90,13 @@ L'ordre de les lliçons del vídeo no coincideix del tot amb el de les unitats: 
 
     [Cicle de vida d'un projecte](u8-cicle-de-vida.md)
 
-    Fases, requisits, metodologies, proves i control de versions.
+    Fases, requisits, metodologies, proves i control de versions. Amb un [banc de 26 exercicis més](u8-exercicis.md).
 
 -   :material-text-box-check-outline: Unitat 9
 
     [Usabilitat, llegibilitat del codi i documentació](u9-usabilitat-documentacio.md)
 
-    Codi llegible, comentaris, depuració, excepcions i documentació.
+    Codi llegible, comentaris, depuració, excepcions i documentació. Amb un [banc de 27 exercicis més](u9-exercicis.md).
 
 -   :material-function-variant: Unitat 10
 
@@ -108,7 +108,7 @@ L'ordre de les lliçons del vídeo no coincideix del tot amb el de les unitats: 
 
     [Introducció a les classes](u11-classes.md)
 
-    Classes, objectes, atributs, mètodes i una primera idea d'herència.
+    Classes, objectes, atributs, mètodes i una primera idea d'herència. Amb un [banc de 26 exercicis més](u11-exercicis.md).
 
 -   :material-rocket-launch-outline: Projecte final
 
