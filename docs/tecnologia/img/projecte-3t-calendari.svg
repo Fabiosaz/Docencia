@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 225" width="760" height="225" role="img">
+<title>Calendari del projecte del 3r trimestre: 15 sessions repartides en sis fases i la presentació</title>
+<rect width="760" height="225" fill="#f8fafc"/>
+<g font-family="Helvetica, Arial, sans-serif" fill="#111827" font-size="13">
+<text x="380.0" y="30" text-anchor="middle" font-weight="bold" font-size="16">15 sessions, sis fases</text>
+<text x="53.0" y="58" text-anchor="middle" fill="#475569">1</text>
+<text x="99.0" y="58" text-anchor="middle" fill="#475569">2</text>
+<text x="145.0" y="58" text-anchor="middle" fill="#475569">3</text>
+<text x="191.0" y="58" text-anchor="middle" fill="#475569">4</text>
+<text x="237.0" y="58" text-anchor="middle" fill="#475569">5</text>
+<text x="283.0" y="58" text-anchor="middle" fill="#475569">6</text>
+<text x="329.0" y="58" text-anchor="middle" fill="#475569">7</text>
+<text x="375.0" y="58" text-anchor="middle" fill="#475569">8</text>
+<text x="421.0" y="58" text-anchor="middle" fill="#475569">9</text>
+<text x="467.0" y="58" text-anchor="middle" fill="#475569">10</text>
+<text x="513.0" y="58" text-anchor="middle" fill="#475569">11</text>
+<text x="559.0" y="58" text-anchor="middle" fill="#475569">12</text>
+<text x="605.0" y="58" text-anchor="middle" fill="#475569">13</text>
+<text x="651.0" y="58" text-anchor="middle" fill="#475569">14</text>
+<text x="697.0" y="58" text-anchor="middle" fill="#475569">15</text>
+<rect x="32" y="70" width="134" height="60" rx="8" fill="#dbeafe" stroke="#111827" stroke-width="1.5"/>
+<text x="99.0" y="104" text-anchor="middle" font-weight="bold" font-size="12">1. Necessitat</text>
+<rect x="170" y="70" width="88" height="60" rx="8" fill="#fef3c7" stroke="#111827" stroke-width="1.5"/>
+<text x="214.0" y="97" text-anchor="middle" font-weight="bold" font-size="12">2.</text>
+<text x="214.0" y="114" text-anchor="middle" font-weight="bold" font-size="12">Idees</text>
+<rect x="262" y="70" width="88" height="60" rx="8" fill="#ede9fe" stroke="#111827" stroke-width="1.5"/>
+<text x="306.0" y="97" text-anchor="middle" font-weight="bold" font-size="12">3.</text>
+<text x="306.0" y="114" text-anchor="middle" font-weight="bold" font-size="12">Disseny</text>
+<rect x="354" y="70" width="134" height="60" rx="8" fill="#dcfce7" stroke="#111827" stroke-width="1.5"/>
+<text x="421.0" y="104" text-anchor="middle" font-weight="bold" font-size="12">4. Construir</text>
+<rect x="492" y="70" width="88" height="60" rx="8" fill="#fee2e2" stroke="#111827" stroke-width="1.5"/>
+<text x="536.0" y="97" text-anchor="middle" font-weight="bold" font-size="12">5.</text>
+<text x="536.0" y="114" text-anchor="middle" font-weight="bold" font-size="12">Provar</text>
+<rect x="584" y="70" width="88" height="60" rx="8" fill="#e0f2fe" stroke="#111827" stroke-width="1.5"/>
+<text x="628.0" y="97" text-anchor="middle" font-weight="bold" font-size="12">6.</text>
+<text x="628.0" y="114" text-anchor="middle" font-weight="bold" font-size="12">Documentar</text>
+<rect x="676" y="70" width="42" height="60" rx="8" fill="#f1f5f9" stroke="#111827" stroke-width="1.5"/>
+<text x="697.0" y="97" text-anchor="middle" font-weight="bold" font-size="11">Pre-</text><text x="697.0" y="112" text-anchor="middle" font-weight="bold" font-size="11">sentar</text>
+<path d="M99.0,134 l-8,14 h16 z" fill="#f59e0b" stroke="#111827"/>
+<text x="99.0" y="166" text-anchor="middle" font-size="11">enquesta</text>
+<path d="M237.0,134 l-8,14 h16 z" fill="#f59e0b" stroke="#111827"/>
+<text x="237.0" y="166" text-anchor="middle" font-size="11">idea triada</text>
+<path d="M329.0,134 l-8,14 h16 z" fill="#f59e0b" stroke="#111827"/>
+<text x="329.0" y="166" text-anchor="middle" font-size="11">disseny i pressupost</text>
+<path d="M30,200 l-0,0" />
+<path d="M40,195 l-8,14 h16 z" fill="#f59e0b" stroke="#111827"/><text x="54" y="207" font-size="12">Vistiplau del professor abans de continuar</text>
+<rect x="370" y="195" width="16" height="14" fill="#fee2e2" stroke="#111827"/><text x="392" y="207" font-size="12">Sessió 12: prova amb les persones destinatàries</text>
+</g></svg>

@@ -108,11 +108,11 @@ Projectes tecnològics, electrònica analògica i digital, pneumàtica, control 
 
     32 exercicis graduats amb solució: pèrdues de calor, voladissos, renovables i emissions.
 
--   :material-hand-heart-outline: Projecte
+-   :material-hand-heart-outline: Projecte 3T
 
-    [Projecte de servei a la comunitat](projecte-servei-comunitat.md)
+    [Tecnologia al servei de la comunitat](projecte-servei-comunitat.md)
 
-    Un projecte tecnològic útil per al centre o el barri.
+    Un problema real del centre o del barri en 15 sessions, amb exemple resolt, 21 exercicis, ús de la IA i rúbrica.
 
 </div>
 

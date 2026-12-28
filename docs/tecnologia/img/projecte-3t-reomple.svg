@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" role="img">
+<title>Exemple resolt: una caixa amb una micro:bit al costat de la font compta les ampolles reomplertes</title>
+<rect width="760" height="320" fill="#f8fafc"/>
+<g font-family="Helvetica, Arial, sans-serif" fill="#111827" font-size="14">
+<rect x="40" y="40" width="170" height="250" rx="10" fill="#e2e8f0" stroke="#111827" stroke-width="2"/>
+<text x="125" y="68" text-anchor="middle" font-weight="bold">Font d'aigua</text>
+<rect x="95" y="90" width="60" height="22" rx="4" fill="#94a3b8" stroke="#111827"/>
+<rect x="118" y="112" width="14" height="26" fill="#94a3b8" stroke="#111827"/>
+<path d="M125,145 q-6,12 0,18 q6,-6 0,-18 z" fill="#60a5fa"/>
+<rect x="100" y="180" width="50" height="90" rx="8" fill="#bfdbfe" stroke="#111827" stroke-width="1.5"/>
+<rect x="110" y="168" width="30" height="14" rx="3" fill="#1e3a8a"/>
+<text x="125" y="232" text-anchor="middle" font-size="11">ampolla</text>
+<text x="125" y="246" text-anchor="middle" font-size="11">reutilitzable</text>
+<rect x="270" y="60" width="250" height="190" rx="14" fill="#fef3c7" stroke="#111827" stroke-width="2"/>
+<text x="395" y="86" text-anchor="middle" font-weight="bold">Caixa (impresa en 3D)</text>
+<rect x="320" y="100" width="150" height="100" rx="10" fill="#1f2937"/>
+<g fill="#ef4444">
+<circle cx="375" cy="130" r="4"/><circle cx="415" cy="130" r="4"/>
+<circle cx="365" cy="155" r="4"/><circle cx="425" cy="155" r="4"/>
+<circle cx="375" cy="170" r="4"/><circle cx="385" cy="175" r="4"/><circle cx="395" cy="177" r="4"/><circle cx="405" cy="175" r="4"/><circle cx="415" cy="170" r="4"/>
+</g>
+<circle cx="338" cy="150" r="11" fill="#f8fafc" stroke="#111827" stroke-width="2"/>
+<text x="338" y="155" text-anchor="middle" font-weight="bold" font-size="13">A</text>
+<circle cx="452" cy="150" r="11" fill="#f8fafc" stroke="#111827" stroke-width="2"/>
+<text x="452" y="155" text-anchor="middle" font-weight="bold" font-size="13">B</text>
+<text x="395" y="222" text-anchor="middle" font-size="12">micro:bit + portapiles</text>
+<text x="395" y="238" text-anchor="middle" font-size="12">el comptador es desa a la placa</text>
+<path d="M327,150 L290,150 L290,276 L250,276" stroke="#111827" stroke-width="1.5" fill="none"/>
+<text x="245" y="300" font-size="12">A: «He reomplert una ampolla» → +1 i cara contenta</text>
+<path d="M463,150 L540,150 L540,44 L560,44" stroke="#111827" stroke-width="1.5" fill="none"/>
+<rect x="560" y="22" width="180" height="44" rx="8" fill="#dcfce7" stroke="#111827"/>
+<text x="650" y="40" text-anchor="middle" font-size="12">B: consulta</text>
+<text x="650" y="58" text-anchor="middle" font-size="12">«306 = 3060 g»</text>
+<rect x="560" y="110" width="180" height="110" rx="8" fill="#ffffff" stroke="#111827"/>
+<text x="650" y="135" text-anchor="middle" font-weight="bold" font-size="13">Cartell</text>
+<text x="650" y="158" text-anchor="middle" font-size="12">Reomple i compta!</text>
+<text x="650" y="178" text-anchor="middle" font-size="12">Prem A cada vegada</text>
+<text x="650" y="196" text-anchor="middle" font-size="12">que reomplis</text>
+<text x="650" y="212" text-anchor="middle" font-size="12">la teva ampolla</text>
+</g>
+</svg>
