@@ -64,4 +64,10 @@ Aquests blocs es desenvolupen en set unitats i un projecte per trimestre:
 
     Educació mediàtica, gestions administratives, ètica de les dades i activisme en línia. 30 exercicis de repàs i pràctica: detectius de notícies.
 
+-   :material-chip: Projecte · 3r trimestre
+
+    [Un invent amb micro:bit per millorar l'aula](projecte-3t-invent-microbit.md)
+
+    Programar amb blocs a MakeCode un invent útil i sense dades personals: tres minipràctiques, exemple resolt, 26 exercicis i rúbrica.
+
 </div>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-label="Dibuix simplificat de la cara de davant d'una placa micro:bit. Al centre, la pantalla de 25 LED en 5 files i 5 columnes. A l'esquerra, el botó A, i a la dreta, el botó B. A dalt, el logotip, que a la versió 2 és tàctil. A baix, el connector de vores amb els pins grossos 0, 1, 2, 3V i GND. Al costat, una llista: a la part de darrere hi ha el connector USB, el connector de les piles i el botó de reinici; la placa també té sensors de temperatura, llum i moviment (acceleròmetre), ràdio i, a la versió 2, altaveu i micròfon.">
+<rect width="720" height="360" rx="16" fill="#f8fafc"/>
+<text x="360" y="32" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Les parts de la micro:bit (cara de davant)</text>
+<rect x="60" y="56" width="330" height="270" rx="22" fill="#1e293b"/>
+<ellipse cx="225" cy="86" rx="20" ry="11" fill="none" stroke="#e2e8f0" stroke-width="3"/><circle cx="215" cy="86" r="3" fill="#e2e8f0"/><circle cx="235" cy="86" r="3" fill="#e2e8f0"/>
+<rect x="165" y="112" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="191" y="112" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="217" y="112" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="243" y="112" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="269" y="112" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="165" y="138" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="191" y="138" width="10" height="14" rx="2" fill="#ef4444"/>
+<rect x="217" y="138" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="243" y="138" width="10" height="14" rx="2" fill="#ef4444"/>
+<rect x="269" y="138" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="165" y="164" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="191" y="164" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="217" y="164" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="243" y="164" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="269" y="164" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="165" y="190" width="10" height="14" rx="2" fill="#ef4444"/>
+<rect x="191" y="190" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="217" y="190" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="243" y="190" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="269" y="190" width="10" height="14" rx="2" fill="#ef4444"/>
+<rect x="165" y="216" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="191" y="216" width="10" height="14" rx="2" fill="#ef4444"/>
+<rect x="217" y="216" width="10" height="14" rx="2" fill="#ef4444"/>
+<rect x="243" y="216" width="10" height="14" rx="2" fill="#ef4444"/>
+<rect x="269" y="216" width="10" height="14" rx="2" fill="#475569"/>
+<rect x="78" y="150" width="44" height="44" rx="6" fill="#94a3b8"/><circle cx="100" cy="172" r="14" fill="#0f172a"/>
+<text x="100" y="222" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f8fafc" text-anchor="middle">A</text>
+<rect x="328" y="150" width="44" height="44" rx="6" fill="#94a3b8"/><circle cx="350" cy="172" r="14" fill="#0f172a"/>
+<text x="350" y="222" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f8fafc" text-anchor="middle">B</text>
+<rect x="78" y="270" width="46" height="44" rx="6" fill="#d4a017"/>
+<text x="101.0" y="298" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">0</text>
+<rect x="150" y="270" width="46" height="44" rx="6" fill="#d4a017"/>
+<text x="173.0" y="298" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">1</text>
+<rect x="222" y="270" width="46" height="44" rx="6" fill="#d4a017"/>
+<text x="245.0" y="298" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">2</text>
+<rect x="294" y="270" width="46" height="44" rx="6" fill="#d4a017"/>
+<text x="317.0" y="298" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">3V</text>
+<rect x="342" y="270" width="40" height="44" rx="6" fill="#d4a017"/>
+<text x="362.0" y="298" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">GND</text>
+<line x1="246" y1="86" x2="420" y2="74" stroke="#475569" stroke-width="1.5"/>
+<text x="426" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b" text-anchor="start">Logotip (tàctil a la versió 2)</text>
+<line x1="295" y1="150" x2="420" y2="122" stroke="#475569" stroke-width="1.5"/>
+<text x="426" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b" text-anchor="start">Pantalla de 25 LED (5 × 5)</text>
+<line x1="372" y1="172" x2="420" y2="170" stroke="#475569" stroke-width="1.5"/>
+<text x="426" y="174" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b" text-anchor="start">Botons A i B</text>
+<line x1="388" y1="292" x2="420" y2="218" stroke="#475569" stroke-width="1.5"/>
+<text x="426" y="222" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b" text-anchor="start">Pins per connectar-hi coses</text>
+<rect x="420" y="244" width="282" height="96" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="432" y="266" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#0c4a6e" text-anchor="start">Darrere: USB, piles i botó de reinici</text>
+<text x="432" y="287" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#0c4a6e" text-anchor="start">Sensors: temperatura, llum, moviment</text>
+<text x="432" y="308" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#0c4a6e" text-anchor="start">Ràdio per parlar amb altres plaques</text>
+<text x="432" y="329" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#0c4a6e" text-anchor="start">Versió 2: altaveu i micròfon</text>
+</svg>

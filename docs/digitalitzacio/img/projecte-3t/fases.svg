@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" role="img" aria-label="Les cinc fases del projecte. 1, conèixer: la placa, MakeCode i tres minipràctiques guiades, sessions 1 i 2. 2, pensar: triar l'invent, omplir la fitxa i obtenir el vistiplau del professorat, sessió 3. 3, programar: primera versió al simulador i a la placa, sessions 4 i 5. 4, provar: taula de proves, prova amb tres usuaris i millores, sessions 6 i 7. 5, presentar: instruccions, declaració d'ús de la IA i demostració, sessions 8 i 9. Durant tot el projecte s'omple el quadern del projecte.">
+<rect width="720" height="290" rx="16" fill="#f8fafc"/>
+<text x="360" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">El projecte en cinc fases</text>
+<rect x="22" y="58" width="124" height="160" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="84" y="86" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">1. Conèixer</text>
+<text x="84" y="118" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">La placa i MakeCode</text>
+<text x="84" y="140" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">Tres minipràctiques</text>
+<text x="84" y="162" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">guiades</text>
+<text x="84" y="203" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">Sessions 1-2</text>
+<path d="M147 138 l12 0 m-5 -5 l5 5 l-5 5" fill="none" stroke="#475569" stroke-width="2"/>
+<rect x="161" y="58" width="124" height="160" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="223" y="86" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#7c3aed" text-anchor="middle">2. Pensar</text>
+<text x="223" y="118" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">Triau l'invent</text>
+<text x="223" y="140" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">Ompliu la fitxa</text>
+<text x="223" y="162" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">Demanau el vistiplau</text>
+<text x="223" y="203" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">Sessió 3</text>
+<path d="M286 138 l12 0 m-5 -5 l5 5 l-5 5" fill="none" stroke="#475569" stroke-width="2"/>
+<rect x="300" y="58" width="124" height="160" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="362" y="86" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#15803d" text-anchor="middle">3. Programar</text>
+<text x="362" y="118" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">Primera versió</text>
+<text x="362" y="140" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">al simulador</text>
+<text x="362" y="162" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">i a la placa</text>
+<text x="362" y="203" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">Sessions 4-5</text>
+<path d="M425 138 l12 0 m-5 -5 l5 5 l-5 5" fill="none" stroke="#475569" stroke-width="2"/>
+<rect x="439" y="58" width="124" height="160" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="501" y="86" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#b45309" text-anchor="middle">4. Provar</text>
+<text x="501" y="118" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">Taula de proves</text>
+<text x="501" y="140" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">Tres usuaris</text>
+<text x="501" y="162" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">i millores</text>
+<text x="501" y="203" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">Sessions 6-7</text>
+<path d="M564 138 l12 0 m-5 -5 l5 5 l-5 5" fill="none" stroke="#475569" stroke-width="2"/>
+<rect x="578" y="58" width="124" height="160" rx="12" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="640" y="86" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#be185d" text-anchor="middle">5. Presentar</text>
+<text x="640" y="118" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">Instruccions</text>
+<text x="640" y="140" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">i declaració d'IA</text>
+<text x="640" y="162" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#1e293b" text-anchor="middle">Demostració</text>
+<text x="640" y="203" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">Sessions 8-9</text>
+<rect x="22" y="236" width="676" height="36" rx="10" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+<text x="360" y="259" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b" text-anchor="middle">Quadern del projecte: una entrada cada sessió (què hem fet, què falla, què farem)</text>
+</svg>
