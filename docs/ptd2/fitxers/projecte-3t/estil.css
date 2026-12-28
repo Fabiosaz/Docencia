@@ -1,0 +1,94 @@
+/* Estil comú de totes les pàgines de la protectora */
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #1f2937;
+  background: #f8fafc;
+  margin: 0;
+}
+
+header, main, footer {
+  max-width: 50rem;          /* línies de text no massa llargues */
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;           /* en una pantalla estreta, el menú baixa */
+  justify-content: space-between;
+  align-items: center;
+}
+
+.marca {
+  font-weight: bold;
+  color: #166534;
+}
+
+nav ul {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+nav a {
+  color: #166534;
+}
+
+nav a[aria-current="page"] {
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.xifres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.xifres li {
+  flex: 1 1 10rem;           /* caixes que creixen i es reparteixen la fila */
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+.xifres strong {
+  display: block;
+  font-size: 2rem;
+  color: #166534;
+}
+
+.taula {
+  overflow-x: auto;          /* una taula ampla es desplaça, la pàgina no */
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: #ffffff;
+}
+
+th, td {
+  border-bottom: 1px solid #d1d5db;
+  padding: 0.5rem;
+  text-align: left;
+}
+
+th {
+  background: #dcfce7;
+}
+
+tbody tr:hover {
+  background: #f0fdf4;
+}
+
+footer {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #4b5563;
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif">
+  <title id="t">De la base de dades a la web</title>
+  <desc id="d">Quatre passes d'esquerra a dreta: la base de dades SQLite, el programa Python que fa consultes amb paràmetres, els fitxers HTML generats amb un full d'estil CSS comú i el navegador que els mostra.</desc>
+  <defs>
+    <marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <rect width="760" height="250" fill="#f8fafc"/>
+  <!-- base de dades -->
+  <ellipse cx="95" cy="70" rx="60" ry="16" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2"/>
+  <path d="M35 70 v70 a60 16 0 0 0 120 0 v-70" fill="#dbeafe" stroke="#1e3a8a" stroke-width="2"/>
+  <ellipse cx="95" cy="70" rx="60" ry="16" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="2"/>
+  <text x="95" y="118" font-size="15" text-anchor="middle" fill="#1e3a8a" font-weight="700">.db</text>
+  <text x="95" y="190" font-size="15" text-anchor="middle" fill="#111827" font-weight="700">1. SQLite</text>
+  <text x="95" y="210" font-size="12" text-anchor="middle" fill="#374151">les dades del 2T</text>
+  <line x1="165" y1="105" x2="215" y2="105" stroke="#374151" stroke-width="2" marker-end="url(#f)"/>
+  <!-- python -->
+  <rect x="225" y="55" width="140" height="100" rx="10" fill="#fef9c3" stroke="#854d0e" stroke-width="2"/>
+  <text x="295" y="95" font-size="15" text-anchor="middle" fill="#713f12" font-family="ui-monospace, monospace">SELECT … ?</text>
+  <text x="295" y="120" font-size="15" text-anchor="middle" fill="#713f12" font-family="ui-monospace, monospace">escape()</text>
+  <text x="295" y="190" font-size="15" text-anchor="middle" fill="#111827" font-weight="700">2. Python</text>
+  <text x="295" y="210" font-size="12" text-anchor="middle" fill="#374151">consulta i escriu</text>
+  <line x1="375" y1="105" x2="425" y2="105" stroke="#374151" stroke-width="2" marker-end="url(#f)"/>
+  <!-- fitxers -->
+  <rect x="445" y="40" width="80" height="60" fill="#ffffff" stroke="#166534" stroke-width="2"/>
+  <rect x="455" y="75" width="80" height="60" fill="#ffffff" stroke="#166534" stroke-width="2"/>
+  <rect x="465" y="110" width="80" height="45" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+  <text x="485" y="62" font-size="12" text-anchor="middle" fill="#14532d">index.html</text>
+  <text x="495" y="97" font-size="12" text-anchor="middle" fill="#14532d">altres .html</text>
+  <text x="505" y="137" font-size="12" text-anchor="middle" fill="#14532d">estil.css</text>
+  <text x="495" y="190" font-size="15" text-anchor="middle" fill="#111827" font-weight="700">3. Fitxers</text>
+  <text x="495" y="210" font-size="12" text-anchor="middle" fill="#374151">HTML generat + CSS fet a mà</text>
+  <line x1="560" y1="105" x2="610" y2="105" stroke="#374151" stroke-width="2" marker-end="url(#f)"/>
+  <!-- navegador -->
+  <rect x="620" y="55" width="120" height="100" rx="6" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+  <rect x="620" y="55" width="120" height="20" rx="6" fill="#e5e7eb" stroke="#374151" stroke-width="2"/>
+  <circle cx="632" cy="65" r="3" fill="#374151"/><circle cx="642" cy="65" r="3" fill="#374151"/>
+  <rect x="632" y="85" width="60" height="8" fill="#166534"/>
+  <rect x="632" y="100" width="96" height="6" fill="#9ca3af"/>
+  <rect x="632" y="112" width="96" height="6" fill="#9ca3af"/>
+  <rect x="632" y="124" width="70" height="6" fill="#9ca3af"/>
+  <text x="680" y="190" font-size="15" text-anchor="middle" fill="#111827" font-weight="700">4. Navegador</text>
+  <text x="680" y="210" font-size="12" text-anchor="middle" fill="#374151">obre index.html</text>
+</svg>

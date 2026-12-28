@@ -160,6 +160,8 @@ nav:
       - "Unitat 7. Banc d'exercicis de fitxers i formats": ptd2/u7-exercicis.md
       - "Unitat 8. SQL avançat i accés des de Python": ptd2/u8-sql-avancat.md
       - "Unitat 8. Banc d'exercicis d'SQL avançat i Python": ptd2/u8-exercicis.md
+      - "Unitat 9. HTML i CSS per publicar dades": ptd2/u9-html-css.md
+      - "Projecte del 3r trimestre: de la base de dades a la web": ptd2/projecte-3t-informe-web.md
   - Aplicacions:
       - aplicacions/index.md
       - "Laboratori de portes lògiques": aplicacions/portes-logiques.md

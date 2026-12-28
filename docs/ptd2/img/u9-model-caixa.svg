@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif">
+  <title id="t">El model de caixa de CSS</title>
+  <desc id="d">Quatre rectangles concèntrics: al centre el contingut, envoltat pel farciment (padding), la vora (border) i, a fora, el marge (margin).</desc>
+  <rect width="640" height="360" fill="#f8fafc"/>
+  <rect x="40" y="30" width="560" height="300" fill="#fef3c7" stroke="#b45309" stroke-dasharray="6 4"/>
+  <text x="56" y="56" font-size="16" fill="#78350f" font-weight="700">margin (marge)</text>
+  <text x="56" y="76" font-size="13" fill="#78350f">espai de fora, transparent</text>
+  <rect x="110" y="90" width="420" height="200" fill="#1e3a8a"/>
+  <text x="126" y="112" font-size="16" fill="#ffffff" font-weight="700">border (vora)</text>
+  <rect x="124" y="122" width="392" height="156" fill="#dcfce7"/>
+  <text x="140" y="146" font-size="16" fill="#14532d" font-weight="700">padding (farciment)</text>
+  <text x="140" y="166" font-size="13" fill="#14532d">espai de dins, amb el fons de l'element</text>
+  <rect x="210" y="180" width="220" height="80" fill="#ffffff" stroke="#374151"/>
+  <text x="320" y="216" font-size="16" fill="#111827" text-anchor="middle" font-weight="700">contingut</text>
+  <text x="320" y="238" font-size="13" fill="#374151" text-anchor="middle">width × height</text>
+  <text x="320" y="350" font-size="13" fill="#374151" text-anchor="middle">Amb box-sizing: border-box, width inclou contingut + padding + border</text>
+</svg>

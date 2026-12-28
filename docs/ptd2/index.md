@@ -88,11 +88,17 @@ Les lliçons 74 i 75 («Extras») es fan servir on cal: la lectura de teclat amb
 
     Vistes, procediments, *triggers*, índexs i transaccions; consultes segures des de Python amb MySQL i SQLite, i exportació a CSV i JSON. Amb un [banc de 50 exercicis més](u8-exercicis.md).
 
--   :material-language-html5: Unitat 9 · en preparació
+-   :material-language-html5: Unitat 9
 
-    HTML i CSS
+    [HTML i CSS per publicar dades](u9-html-css.md)
 
-    Les pàgines web per dins, per mostrar les dades dels programes al projecte del 3r trimestre.
+    Versió condensada d'HTML i CSS i, sobretot, com generar pàgines web amb Python a partir d'una base de dades. Amb 30 exercicis.
+
+-   :material-web: Projecte · 3r trimestre
+
+    [De la base de dades a la web](projecte-3t-informe-web.md)
+
+    Un programa en Python que llegeix la base de dades del 2n trimestre i en genera un petit lloc web, amb un exemple resolt i 9 exercicis de preparació.
 
 </div>
 
