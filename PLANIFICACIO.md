@@ -316,6 +316,11 @@ Feina d'una tasca programada diferent de la de continguts (dies senars). No toca
   - **Il·lustracions de capçalera** (D4): 4 SVG propis (`docs/img/materies/`, 16 KB en total, fons `#f8fafc`, amb text alternatiu i peu de figura) al principi dels índexs de Digitalització, Tecnologia, PTD I i PTD II, cadascun amb el color de la seva matèria. Estil `figure.capcalera-materia` a `extra.css`.
   - **Apps enllaçades des de les matèries** (D5): secció «Aplicacions per practicar» al final dels índexs de Tecnologia (Circuits i llei d'Ohm, Portes lògiques, Conversor de bases) i PTD I (Traçador de bucles, Conversor de bases, lligat a l'exercici B5.23). No s'ha tocat cap text d'unitat.
   - QA: `mkdocs build --strict` sense avisos; axe (WCAG 2.1 A/AA) sense incidències als quatre índexs (clar i fosc, 1280 i 375 px); sense desbordament horitzontal ni errors de JavaScript.
+- **2026-12-29**:
+  - *Visualitzador de JOIN* (PTD II U6, apartat 6.15; `aplicacions/visualitzador-join.md` + `javascripts/visualitzador-join.js`): tres parelles de taules de la base de dades `institut` (alumnes-grups, professors-assignatures, alumnes-notes) i cinc combinacions (`JOIN`, `LEFT JOIN`, `RIGHT JOIN`, `LEFT JOIN … WHERE … IS NULL` i `CROSS JOIN`). Mostra la consulta, un diagrama de Venn petit, les dues taules d'origen i el resultat; pas a pas marca la fila que es mira (▶), les parelles que compleixen `ON` (=) i les files que s'afegeixen, amb explicació (inclòs el cas `NULL`). Tocant una fila del resultat es marquen les files d'on surt (●).
+  - Els resultats **no s'han escrit a mà**: `eines/visualitzador_join.py` carrega `docs/ptd2/fitxers/institut_sqlite.sql` a SQLite, executa cada consulta i en registra l'origen amb els `rowid` (comprovant que coincideix amb la consulta visible); genera `javascripts/visualitzador-join-dades.js` (15 KB, només es carrega a la pàgina de l'app). Les solucions del «Prova-ho» s'han comprovat amb SQLite.
+  - Targetes a l'índex d'Aplicacions, a la portada i nova secció «Aplicacions per practicar» a l'índex de PTD II (sense tocar cap unitat).
+  - QA: `mkdocs build --strict` sense avisos; axe (WCAG 2.1 A/AA) sense incidències a la portada, Aplicacions, índex de PTD II i l'app nova, en clar a 1280 px i en fosc a 375 px; sense desbordament horitzontal; recorregudes les 15 combinacions pas a pas sense errors de JavaScript i amb el recompte final igual al de SQLite.
 
 ### Pròximes passes (una per execució)
 
@@ -326,7 +331,7 @@ Feina d'una tasca programada diferent de la de continguts (dies senars). No toca
 | D3 | App **Circuits i llei d'Ohm** (TEC U0): sèrie i paral·lel amb valors editables | Fet (2026-12-23) |
 | D4 | Il·lustracions SVG pròpies per a les capçaleres dels índexs de matèria | Fet (2026-12-27) |
 | D5 | Enllaçar cada app des de l'índex de la seva matèria (targeta, sense tocar el text de la unitat) | Fet (2026-12-27) |
-| D7 | App per a **PTD II** (p. ex. visualitzador de consultes SQL o de JOIN sobre una taula petita) | Pendent |
+| D7 | App per a **PTD II** (p. ex. visualitzador de consultes SQL o de JOIN sobre una taula petita) | Fet (2026-12-29) |
 | D8 | App per a **Digitalització** (p. ex. comprovador de la força d'una contrasenya, sense enviar res) | Pendent |
 | D6 | Canviar l'enllaç del Passaport Europeu quan la web de l'institut passi de `/web_new/` a l'arrel del domini | Pendent (depèn del centre) |
 
@@ -343,3 +348,6 @@ Feina d'una tasca programada diferent de la de continguts (dies senars). No toca
 - **D-9. `input()` substituït per desplegables**: els programes de la unitat que demanen dades comencen amb una assignació (`n = 5`) i el valor es tria a la pàgina. Es diu explícitament sota l'app.
 - **D-10. Capçaleres il·lustrades als índexs de matèria**: dibuixos simbòlics (no són esquemes tècnics exactes) amb el color de cada matèria. A Digitalització la figura va just després del títol perquè el primer paràgraf introdueix una llista; a la resta, després del paràgraf d'introducció.
 - **D-11. Secció «Aplicacions per practicar» al final de l'índex**, i no dins la graella d'unitats, per no interferir amb les targetes que hi afegeix la tasca de continguts. PTD II i Digitalització encara no en tenen perquè no hi ha cap app de la seva matèria (tasques D7 i D8).
+- **D-12. Visualitzador de JOIN amb resultats pregenerats** (com el traçador, D-8): l'alumnat no pot escriure consultes pròpies; per fer-ho caldria un SQLite en WebAssembly (~1 MB). Es mostren només algunes columnes de cada taula perquè càpiguen al mòbil.
+- **D-13. Parella professors-assignatures amb `professors` a l'esquerra**, a l'inrevés de l'exercici de la unitat, perquè amb les dades de la unitat és l'única parella on el `RIGHT JOIN` dona un resultat diferent del `JOIN` (Tecnologia no té professor). El «Prova-ho» demana escriure la versió equivalent amb `LEFT JOIN`.
+- **D-14. Sense `ORDER BY`**: les consultes són les de la unitat; l'ordre del resultat és el de SQLite i es diu a la pàgina que a MySQL pot canviar.
