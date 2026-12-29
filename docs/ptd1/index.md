@@ -110,11 +110,11 @@ L'ordre de les lliçons del vídeo no coincideix del tot amb el de les unitats: 
 
     Classes, objectes, atributs, mètodes i una primera idea d'herència. Amb un [banc de 26 exercicis més](u11-exercicis.md).
 
--   :material-rocket-launch-outline: Projecte final
+-   :material-rocket-launch-outline: Projecte del 3r trimestre
 
     [Una aplicació de terminal documentada](projecte-final.md)
 
-    Un programa complet, des dels requisits fins a la documentació.
+    Tres iteracions amb funcions, proves i revisió del codi amb IA, amb exemple resolt, 21 exercicis i rúbrica.
 
 </div>
 

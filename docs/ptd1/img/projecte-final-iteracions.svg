@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="Calendari del projecte en tres iteracions d'una setmana i una presentació. Iteració 1, sessions 1 a 4: anàlisi, disseny, menú i primera opció; acaba amb la versió 1, que ja funciona. Iteració 2, sessions 5 a 8: la resta d'opcions amb funcions, validació, proves automàtiques i revisió del codi amb IA; acaba amb la versió 2. Iteració 3, sessions 9 a 12: ampliació pròpia, prova amb un usuari, documentació i lliurament de la versió 3. Després, presentació de 5 minuts amb una pregunta individual.">
+<rect width="760" height="330" rx="16" fill="#f8fafc"/>
+<text x="380.0" y="32" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">Tres iteracions: cada setmana acaba amb una versió que funciona</text>
+<rect x="24" y="52" width="200" height="214" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="124.0" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">Iteració 1 · S20</text>
+<text x="124.0" y="94" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="middle">Sessions 1-4</text>
+<rect x="36" y="106" width="176" height="26" rx="6" fill="#ffffff"/>
+<text x="46" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">1 Tria i anàlisi ✔</text>
+<rect x="36" y="140" width="176" height="26" rx="6" fill="#ffffff"/>
+<text x="46" y="158" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">2 Disseny ✔</text>
+<rect x="36" y="174" width="176" height="26" rx="6" fill="#ffffff"/>
+<text x="46" y="192" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">3 Menú i dades</text>
+<rect x="36" y="208" width="176" height="26" rx="6" fill="#ffffff"/>
+<text x="46" y="226" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">4 Primera opció</text>
+<circle cx="124.0" cy="292" r="20" fill="#1d4ed8"/>
+<text x="124.0" y="297" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">v1</text>
+<line x1="124.0" y1="266" x2="124.0" y2="272" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="238" y="52" width="200" height="214" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="338.0" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#15803d" text-anchor="middle">Iteració 2 · S21</text>
+<text x="338.0" y="94" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="middle">Sessions 5-8</text>
+<rect x="250" y="106" width="176" height="26" rx="6" fill="#ffffff"/>
+<text x="260" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">5 Opcions amb funcions</text>
+<rect x="250" y="140" width="176" height="26" rx="6" fill="#ffffff"/>
+<text x="260" y="158" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">6 Validació (try)</text>
+<rect x="250" y="174" width="176" height="26" rx="6" fill="#ffffff"/>
+<text x="260" y="192" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">7 Proves amb assert</text>
+<rect x="250" y="208" width="176" height="26" rx="6" fill="#ffffff"/>
+<text x="260" y="226" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">8 Revisió amb IA</text>
+<circle cx="338.0" cy="292" r="20" fill="#15803d"/>
+<text x="338.0" y="297" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">v2</text>
+<line x1="338.0" y1="266" x2="338.0" y2="272" stroke="#15803d" stroke-width="2"/>
+<rect x="452" y="52" width="200" height="214" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="552.0" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">Iteració 3 · S22</text>
+<text x="552.0" y="94" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="middle">Sessions 9-12</text>
+<rect x="464" y="106" width="176" height="26" rx="6" fill="#ffffff"/>
+<text x="474" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">9 Ampliació pròpia</text>
+<rect x="464" y="140" width="176" height="26" rx="6" fill="#ffffff"/>
+<text x="474" y="158" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">10 Prova amb un usuari</text>
+<rect x="464" y="174" width="176" height="26" rx="6" fill="#ffffff"/>
+<text x="474" y="192" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">11 README i manual</text>
+<rect x="464" y="208" width="176" height="26" rx="6" fill="#ffffff"/>
+<text x="474" y="226" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="start">12 Lliurament</text>
+<circle cx="552.0" cy="292" r="20" fill="#b45309"/>
+<text x="552.0" y="297" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">v3</text>
+<line x1="552.0" y1="266" x2="552.0" y2="272" stroke="#b45309" stroke-width="2"/>
+<rect x="666" y="52" width="70" height="214" rx="12" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+<text x="701.0" y="90" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#5b21b6" text-anchor="middle">S23</text>
+<text x="701.0" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#5b21b6" text-anchor="middle">Presentació</text>
+<text x="701.0" y="138" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">5 minuts</text>
+<text x="701.0" y="162" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">+ pregunta</text>
+<text x="701.0" y="186" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">individual</text>
+<text x="701.0" y="297" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#5b21b6" text-anchor="middle">defensa</text>
+<text x="24" y="322" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#475569" text-anchor="start">✔ = vistiplau del professor abans de continuar</text>
+</svg>

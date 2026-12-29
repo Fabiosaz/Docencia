@@ -132,7 +132,7 @@ nav:
       - "Unitat 10. Banc d'exercicis de funcions i mòduls": ptd1/u10-exercicis.md
       - "Unitat 11. Introducció a les classes": ptd1/u11-classes.md
       - "Unitat 11. Banc d'exercicis de classes i objectes": ptd1/u11-exercicis.md
-      - "Projecte final": ptd1/projecte-final.md
+      - "Projecte del 3r trimestre: una aplicació de terminal": ptd1/projecte-final.md
       - "Pràctiques amb micro:bit i mBot2":
           - ptd1/practiques/index.md
           - "Pràctica 1. El dau electrònic": ptd1/practiques/microbit-1-dau.md
