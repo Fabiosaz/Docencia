@@ -816,6 +816,8 @@ Un punt d'aturada també pot ser **condicional**: fes-hi clic amb el botó dret,
 
 ## 4.13. Exercicis de repàs
 
+Al [banc d'exercicis de la unitat](u4-exercicis.md) en trobaràs 30 més, ordenats per tipus (llegeix i preveu, troba l'error, programes) i per dificultat (★ a ★★★).
+
 !!! example "Repàs 4.11. Quin tipus d'error?"
     Classifica cada error com a error de compilació, d'execució o de lògica:
 
