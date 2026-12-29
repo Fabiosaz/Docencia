@@ -1068,6 +1068,8 @@ La lambda `(a, b) -> Double.compare(b.getNota(), a.getNota())` ordena de més gr
 
 ## 3.8. Exercicis de repàs
 
+Al [banc d'exercicis de la unitat](u3-exercicis.md) en trobaràs 32 més, ordenats per tipus (llegeix i preveu, troba l'error, programes) i per dificultat (★ a ★★★).
+
 !!! example "Repàs 3.1. Vocabulari"
     Relaciona cada terme amb la seva definició: classe, objecte, atribut, mètode, constructor, `this`.
 
