@@ -95,6 +95,12 @@ Per experimentar amb el que s'explica a classe, des de l'ordinador o el mòbil i
 
     Executa un bucle línia a línia i mira com canvien les variables.
 
+-   :material-database-search-outline: PTD II · U6
+
+    [Visualitzador de JOIN](aplicacions/visualitzador-join.md)
+
+    Dues taules, una condició `ON` i el resultat, fila a fila.
+
 -   :material-passport: Unió Europea · 1r Batx.
 
     [Passaport Europeu :octicons-link-external-16:](https://iessoncladera.com/web_new/ca/aplicacions/passaport-europeu/)

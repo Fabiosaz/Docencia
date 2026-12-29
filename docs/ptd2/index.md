@@ -102,6 +102,20 @@ Les lliçons 74 i 75 («Extras») es fan servir on cal: la lectura de teclat amb
 
 </div>
 
+## Aplicacions per practicar
+
+Aplicacions interactives relacionades amb aquestes unitats. S'obren al navegador, també al mòbil, i no guarden cap dada. [Totes les aplicacions :octicons-arrow-right-24:](../aplicacions/index.md)
+
+<div class="grid cards unitats" markdown>
+
+-   :material-database-search-outline: Unitat 6 · App
+
+    [Visualitzador de JOIN](../aplicacions/visualitzador-join.md)
+
+    Segueix fila a fila un `JOIN`, un `LEFT JOIN` o un `RIGHT JOIN` amb les taules de la base de dades `institut`.
+
+</div>
+
 ---
 
 !!! quote "Fonts"
