@@ -50,13 +50,13 @@ Les lliçons 74 i 75 («Extras») es fan servir on cal: la lectura de teclat amb
 
     [Programació orientada a objectes I](u3-poo-classes.md)
 
-    Classes, objectes, encapsulació, membres `static` i diagrames de classes UML.
+    Classes, objectes, encapsulació, membres `static` i diagrames de classes UML. Amb un [banc de 32 exercicis més](u3-exercicis.md).
 
 -   :material-cube-scan: Unitat 4
 
     [Programació orientada a objectes II](u4-poo-herencia.md)
 
-    Herència, polimorfisme, abstracció i composició; a la [part II](u4-poo-excepcions.md), excepcions i depuració.
+    Herència, polimorfisme, abstracció i composició; a la [part II](u4-poo-excepcions.md), excepcions i depuració, amb un [banc de 30 exercicis més](u4-exercicis.md).
 
 -   :material-relation-many-to-many: Unitat 5
 
