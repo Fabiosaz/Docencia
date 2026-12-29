@@ -53,6 +53,7 @@ extra_javascript:
   - javascripts/conversor-bases.js
   - javascripts/circuits-ohm.js
   - javascripts/tracador-bucles.js
+  - javascripts/visualitzador-join.js
   - javascripts/accessibilitat.js
 
 plugins:
@@ -169,4 +170,5 @@ nav:
       - "Conversor de bases pas a pas": aplicacions/conversor-bases.md
       - "Circuits i llei d'Ohm": aplicacions/circuits-ohm.md
       - "Traçador de bucles": aplicacions/tracador-bucles.md
+      - "Visualitzador de JOIN": aplicacions/visualitzador-join.md
   - Sobre aquesta web: sobre.md

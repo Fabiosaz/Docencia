@@ -35,6 +35,12 @@ Petites aplicacions interactives per practicar el que s'explica a les unitats: s
 
     Executa programes amb `for` i `while` línia a línia i mira com s'omple la taula de traça.
 
+-   :material-database-search-outline: PTD II · U6
+
+    [Visualitzador de JOIN](visualitzador-join.md)
+
+    Combina dues taules amb `JOIN`, `LEFT JOIN` o `RIGHT JOIN` i segueix fila a fila d'on surt cada resultat.
+
 -   :material-passport: Unió Europea · 1r Batx.
 
     [Passaport Europeu :octicons-link-external-16:](https://iessoncladera.com/web_new/ca/aplicacions/passaport-europeu/)
