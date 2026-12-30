@@ -20,19 +20,19 @@ Aquests blocs es desenvolupen en set unitats i un projecte per trimestre:
 
     [Dispositius digitals, sistemes operatius i de comunicació](u1-dispositius-digitals.md)
 
-    Arquitectura d'ordinadors, sistemes operatius, xarxes i internet, i dispositius connectats.
+    Arquitectura d'ordinadors, sistemes operatius, xarxes i internet, i dispositius connectats. Resum fàcil i 25 exercicis de repàs.
 
 -   :material-folder-search-outline: Unitat 2 · Bloc 2
 
     [Gestió de la informació](u2-gestio-informacio.md)
 
-    Cercar, seleccionar, organitzar i arxivar la informació.
+    Cercar, seleccionar, organitzar i arxivar la informació. Resum fàcil i 25 exercicis de repàs.
 
 -   :material-palette-outline: Unitat 3 · Bloc 2
 
     [Edició i creació de continguts](u3-edicio-creacio-continguts.md)
 
-    Eines de productivitat, aplicacions mòbils i web, i realitat virtual i augmentada.
+    Eines de productivitat, aplicacions mòbils i web, i realitat virtual i augmentada. Resum fàcil i 25 exercicis de repàs.
 
 -   :material-share-variant-outline: Unitat 4 · Bloc 2
 

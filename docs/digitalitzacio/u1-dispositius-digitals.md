@@ -4,6 +4,39 @@ Vivim en una era digital. Des que ens aixecam fins que ens colgam, estam envolta
 
 En aquesta unitat ens endinsarem en el món dels dispositius digitals, els sistemes operatius i la comunicació en línia. Descobriràs com estan dissenyats els ordinadors, com es connecten a internet i com diferents dispositius, des del teu mòbil fins a la gelera de ca teva, poden «parlar» entre ells en el que anomenam *internet de les coses* (IoT, de l'anglès *Internet of Things*).
 
+!!! abstract "En poques paraules"
+    - Un **ordinador** té quatre peces clau: la **CPU** (el cervell, en GHz), la **RAM** (memòria de curt termini, s'esborra en apagar), el **disc dur** (HDD o SSD, guarda les coses per sempre) i la **targeta gràfica** (fa les imatges).
+    - Després de muntar-lo, es **configura**: BIOS o UEFI, sistema operatiu, controladors, actualitzacions, programes i un punt de restauració.
+    - El **sistema operatiu** (Windows, macOS, Linux, Android, iOS...) és el programa que fa funcionar tot el dispositiu. Cada persona hauria de tenir el seu **compte d'usuari**.
+    - A casa, l'**encaminador** (*router*) reparteix internet als dispositius per **cable**, per **wifi** o per **Bluetooth** (aquest, només a curta distància).
+    - La **IoT** connecta objectes a internet (sensors, connexió i processament) i els ***wearables*** són aparells que duim posats. Són còmodes, però s'han de vigilar la **seguretat** i la **privacitat**.
+
+<figure markdown="span">
+  ![Esquema d'una xarxa domèstica: el proveïdor arriba amb fibra òptica a l'encaminador; d'allà surten cables RJ45 cap a un ordinador i cap a un commutador, que connecta una consola i un televisor; l'encaminador també fa la xarxa wifi del mòbil i la tauleta, i el mòbil es connecta per Bluetooth als auriculars](img/d1/resum-xarxa-domestica.svg){ width="720" }
+  <figcaption>Com arriba internet als dispositius de casa. L'encaminador és el «repartidor» de tota la xarxa.</figcaption>
+</figure>
+
+### Vocabulari clau
+
+| Paraula | Què vol dir (fàcil) |
+| --- | --- |
+| **CPU** | El processador: el «cervell» que fa tots els càlculs. La seva velocitat es mesura en GHz. |
+| **RAM** | Memòria on hi ha el que fas servir ara. Si apagues, s'esborra (és **volàtil**). |
+| **HDD / SSD** | Discs durs on es guarda tot per sempre. L'SSD és més ràpid i no té peces que es moguin. |
+| **GB / TB** | Unitats de capacitat: quanta informació hi cap. 1 TB és molt més que 1 GB. |
+| **Targeta gràfica (GPU)** | Peça que converteix les dades en les imatges de la pantalla. |
+| **Placa base** | La placa on es connecten totes les altres peces. |
+| **BIOS / UEFI** | Programa que s'engega primer i comprova que les peces funcionen. La UEFI és la versió moderna. |
+| **Controlador (*driver*)** | Petit programa que una peça necessita per funcionar bé. |
+| **Sistema operatiu** | Programa principal que fa funcionar l'aparell: Windows, macOS, Linux, Android, iOS... |
+| **Codi obert** | Programa que tothom pot veure i modificar, com Linux. |
+| **Encaminador (*router*)** | Aparell que rep internet i l'envia a cada dispositiu de casa. |
+| **Commutador (*switch*)** | Aparell que dona més connexions de cable a la xarxa, com una regleta. |
+| **SSID** | El nom de la xarxa wifi. |
+| **Adreça MAC** | Identificador únic que el fabricant posa a cada dispositiu. |
+| **IoT** | Internet de les coses: objectes del dia a dia connectats a internet. |
+| ***Wearable*** | Aparell electrònic que duim posat: rellotge, polsera, ulleres, auriculars. |
+
 ## 1.1. Arquitectura d'ordinadors
 
 L'**arquitectura d'un ordinador** és la manera com tots els seus components es connecten i treballen junts.
@@ -558,7 +591,316 @@ A l'altre plat de la balança hi ha inconvenients importants, com la privacitat 
 
 Com en tots els àmbits de la vida, hem de ser crítics i equilibrats en l'ús que feim de la tecnologia: aprofitar-ne el millor, però tenint molt presents les seves febleses per protegir-nos dels seus efectes indesitjables.
 
+
+## 1.5. Exercicis de repàs
+
+Exercicis per repassar tota la unitat, del més fàcil (★) al més difícil (★★★). Respon primer tot sol i després obre la solució per comprovar-ho. Si has de recuperar la unitat, fes-los tots: són del mateix tipus que les preguntes de l'examen.
+
+### A. Les peces de l'ordinador
+
+!!! example "Repàs 1.1 ★ Relaciona cada peça amb la seva feina"
+    Peces: **CPU**, **RAM**, **disc dur**, **targeta gràfica**, **placa base**, **caixa o torre**.
+
+    1. Hi guardes les fotos i els documents per sempre.
+    2. És el «cervell»: pren les decisions i fa els càlculs.
+    3. Hi connectes totes les altres peces.
+    4. Converteix les dades en imatges per a la pantalla.
+    5. Hi guarda el que fas servir ara mateix, i s'esborra en apagar.
+    6. És l'«esquelet» on es col·loca tot.
+
+    ??? success "Solució"
+        1. Disc dur. 2. CPU. 3. Placa base. 4. Targeta gràfica. 5. RAM. 6. Caixa o torre.
+
+!!! example "Repàs 1.2 ★ Tria l'opció correcta"
+    Fas un vídeo al mòbil i, sense desar-lo, el dispositiu s'apaga. Per què el perds?
+
+    - **a)** Perquè el disc dur s'ha espatllat.
+    - **b)** Perquè era a la RAM, que s'esborra quan s'apaga.
+    - **c)** Perquè la CPU l'ha eliminat per fer lloc.
+    - **d)** Perquè la targeta gràfica no l'ha mostrat.
+
+    ??? success "Solució"
+        **b)** La RAM és **volàtil**: només guarda les coses mentre hi ha corrent. Per això s'ha de desar el projecte a la memòria del dispositiu (el disc).
+
+!!! example "Repàs 1.3 ★ Quina unitat fa servir?"
+    Escriu la unitat que correspon a cada mesura: **GHz**, **GB**, **TB** o **MHz**. N'hi pot haver més d'una de bona.
+
+    1. La velocitat de la CPU.
+    2. La capacitat de la RAM.
+    3. La capacitat d'un disc dur gran.
+    4. La velocitat de la RAM.
+
+    ??? success "Solució"
+        1. GHz. 2. GB. 3. TB (o GB, si és petit). 4. MHz.
+
+        Truc: **Hz** (hertzs) mesuren **velocitat**; **B** (bytes) mesuren **quanta informació hi cap**.
+
+!!! example "Repàs 1.4 ★ SSD o HDD?"
+    Digues si cada frase parla de l'**SSD** o de l'**HDD**.
+
+    1. Té peces que es mouen (és mecànic).
+    2. És més ràpid.
+    3. És més econòmic.
+    4. Aguanta millor els cops.
+    5. És el que convé per al sistema operatiu i els jocs.
+    6. És útil per guardar moltes pel·lícules i fotos sense gastar massa.
+
+    ??? success "Solució"
+        1. HDD. 2. SSD. 3. HDD. 4. SSD. 5. SSD. 6. HDD.
+
+!!! example "Repàs 1.5 ★★ Ordena el muntatge"
+    Posa en ordre aquestes passes per muntar un ordinador:
+
+    - **A.** Connectar els cables de la font d'alimentació.
+    - **B.** Col·locar la placa base dins la caixa.
+    - **C.** Preparar una taula neta i, si en tens, una polsera antiestàtica.
+    - **D.** Posar la CPU i la RAM a la placa base.
+    - **E.** Instal·lar la targeta gràfica i el disc dur.
+
+    ??? success "Solució"
+        **C → B → D → E → A**. Primer es prepara el lloc, després la placa base dins la caixa, hi van la CPU i la RAM, després la targeta i el disc, i al final es connecten els cables.
+
+!!! example "Repàs 1.6 ★★ Ordena la configuració"
+    L'ordinador ja està muntat. Ordena el que s'ha de fer:
+
+    - **A.** Instal·lar els controladors.
+    - **B.** Entrar a la BIOS o UEFI i posar l'USB primer a l'ordre d'arrencada.
+    - **C.** Crear un punt de restauració.
+    - **D.** Instal·lar el sistema operatiu.
+    - **E.** Instal·lar el navegador, l'ofimàtica i l'antivirus.
+    - **F.** Fer les actualitzacions.
+
+    ??? success "Solució"
+        **B → D → A → F → E → C**. El punt de restauració es fa al final, quan tot funciona bé, per poder «tornar enrere» fins a aquest moment.
+
+### B. Resoldre problemes
+
+!!! example "Repàs 1.7 ★ Quina solució provaries primer?"
+    Relaciona cada problema amb la primera cosa que comprovaries.
+
+    | Problema | Solució |
+    | --- | --- |
+    | 1. No s'engega. | a) Tancar programes que no fas servir. |
+    | 2. S'engega, però la pantalla és negra. | b) Mirar que el cable d'alimentació estigui ben endollat. |
+    | 3. S'escalfa massa. | c) Mirar que els altaveus o auriculars estiguin ben connectats. |
+    | 4. Va molt lent. | d) Mirar el cable del monitor. |
+    | 5. No se sent res. | e) Netejar la pols dels ventiladors. |
+
+    ??? success "Solució"
+        1-b, 2-d, 3-e, 4-a, 5-c.
+
+!!! example "Repàs 1.8 ★★ El «clic, clic» de l'ordinador"
+    L'ordinador d'en Pau fa un «clic» que es repeteix. Què ha de fer **primer**?
+
+    - **a)** Comprar més RAM.
+    - **b)** Fer una còpia de seguretat de les seves dades com més aviat millor.
+    - **c)** Reinstal·lar el sistema operatiu.
+    - **d)** Canviar la pasta tèrmica.
+
+    ??? success "Solució"
+        **b)** Un clic repetitiu pot indicar un problema al **disc dur**. Si el disc falla, pot perdre-ho tot: primer, la còpia de seguretat. Si no ho sap arreglar, després pot demanar ajuda a un servei tècnic.
+
+### C. Sistemes operatius i usuaris
+
+!!! example "Repàs 1.9 ★ Quin sistema operatiu és?"
+    1. El fa Microsoft i és conegut pel menú d'inici.
+    2. És el dels ordinadors d'Apple (MacBook, iMac).
+    3. És de codi obert i en surten distribucions com Ubuntu.
+    4. Els dos més habituals als mòbils.
+    5. Dos sistemes per a rellotges intel·ligents.
+
+    ??? success "Solució"
+        1. Windows. 2. macOS. 3. Linux. 4. Android i iOS. 5. watchOS i Wear OS.
+
+!!! example "Repàs 1.10 ★ Tria l'opció correcta"
+    Què vol dir que Linux és de **codi obert**?
+
+    - **a)** Que només funciona connectat a internet.
+    - **b)** Que qualsevol persona en pot veure i modificar el codi.
+    - **c)** Que no té contrasenyes.
+    - **d)** Que només el pot instal·lar el fabricant.
+
+    ??? success "Solució"
+        **b)**.
+
+!!! example "Repàs 1.11 ★ Administrador o usuari estàndard?"
+    A casa de la Lia hi ha un ordinador per a tota la família. Quin tipus de compte posaries a cadascú?
+
+    1. La mare, que instal·la els programes i fa les actualitzacions.
+    2. La Lia, que el fa servir per fer deures.
+    3. El germà petit, que només hi juga.
+
+    ??? success "Solució"
+        1. **Administrador**. 2. **Estàndard**. 3. **Estàndard** (i, si de cas, amb control parental).
+
+        Es recomana tenir només un o dos comptes d'administrador i fer servir el compte estàndard per a l'ús diari.
+
+!!! example "Repàs 1.12 ★★ Abans d'instal·lar Windows"
+    Completa la llista del que necessites, amb les paraules: **còpia de seguretat**, **8 GB**, **instal·lador**, **arrencar**.
+
+    1. Fer una ____ de les dades importants.
+    2. Un llapis USB d'almenys ____.
+    3. Una còpia de l'____ descarregada del web oficial de Microsoft.
+    4. Entrar al menú d'arrencada per ____ des de l'USB.
+
+    ??? success "Solució"
+        1. còpia de seguretat. 2. 8 GB. 3. instal·lador. 4. arrencar.
+
+!!! example "Repàs 1.13 ★★ Vertader o fals"
+    1. Si no tens clau de producte, no pots continuar la instal·lació de Windows.
+    2. Si esborres una partició, s'eliminen totes les dades que hi havia.
+    3. És normal que l'ordinador es reiniciï diverses vegades mentre s'instal·la Windows.
+    4. Els programes instal·lats des d'un compte d'administrador poden estar disponibles per a tots els usuaris.
+
+    ??? success "Solució"
+        1. **Fals**: pots triar «No tinc cap clau de producte» i activar-lo més endavant.
+        2. **Vertader**: per això s'ha d'anar amb compte.
+        3. **Vertader**.
+        4. **Vertader**.
+
+### D. La xarxa de casa
+
+!!! example "Repàs 1.14 ★ Relaciona cada aparell amb la seva feina"
+    Aparells: **encaminador**, **commutador**, **repetidor**, **PLC**, **dispositiu final**.
+
+    1. Fa servir els cables de la llum de la casa per dur internet a una altra habitació.
+    2. Rep internet i envia cada paquet al dispositiu correcte.
+    3. És el mòbil, l'ordinador, la consola o la televisió.
+    4. Capta el senyal wifi i el torna a enviar amplificat.
+    5. Dona més «endolls» de cable de xarxa.
+
+    ??? success "Solució"
+        1. PLC. 2. Encaminador. 3. Dispositiu final. 4. Repetidor. 5. Commutador.
+
+!!! example "Repàs 1.15 ★ Fibra òptica o parell trenat?"
+    1. Té quatre parells de fils entrellaçats i un connector RJ45.
+    2. Hi viatja un feix de llum.
+    3. Normalment, va del proveïdor fins a casa.
+    4. Normalment, va de l'encaminador a l'ordinador o la consola.
+
+    ??? success "Solució"
+        1. Parell trenat. 2. Fibra òptica. 3. Fibra òptica. 4. Parell trenat.
+
+!!! example "Repàs 1.16 ★ On poses l'encaminador?"
+    Quina és la **millor** ubicació?
+
+    - **a)** Dins un armari tancat de l'habitació del fons.
+    - **b)** Al terra, darrere la gelera.
+    - **c)** En un lloc central de la casa, elevat i lluny de parets gruixades i electrodomèstics.
+    - **d)** Just al costat de la porta d'entrada, perquè és on arriba el cable.
+
+    ??? success "Solució"
+        **c)**. L'encaminador és com un llum: si és al centre i elevat, el senyal arriba a més racons.
+
+!!! example "Repàs 1.17 ★ Cable, wifi o Bluetooth?"
+    Quina connexió triaries per a cada aparell?
+
+    1. Una consola per jugar en línia, que és al costat de l'encaminador.
+    2. Un mòbil.
+    3. Uns auriculars sense fil.
+    4. Un ratolí sense fil.
+    5. Una tauleta.
+
+    ??? success "Solució"
+        1. **Cable** (Ethernet): és la més estable. 2. **Wifi**. 3. **Bluetooth**. 4. **Bluetooth**. 5. **Wifi**.
+
+!!! example "Repàs 1.18 ★★ Problema → solució"
+    Relaciona cada situació amb la configuració que la resol.
+
+    | Situació | Configuració |
+    | --- | --- |
+    | 1. Vénen cosins a ca teva i volen internet, però no vols dir-los la contrasenya. | a) Canviar el canal wifi. |
+    | 2. Vols que només es connectin els teus dispositius, encara que algú sàpiga la contrasenya. | b) Control parental. |
+    | 3. Hi ha moltes xarxes wifi dels veïnats i el senyal falla. | c) Xarxa per a convidats. |
+    | 4. Fas una videotrucada important i es talla. | d) Filtre MAC. |
+    | 5. Vols que el germà petit no entri a certs webs. | e) Donar prioritat al teu ordinador. |
+
+    ??? success "Solució"
+        1-c, 2-d, 3-a, 4-e, 5-b.
+
+!!! example "Repàs 1.19 ★★ El wifi no arriba a la meva habitació"
+    Escriu **dues** solucions que explica la unitat per tenir senyal en una habitació llunyana. Per a una de les dues, explica on posaries l'aparell.
+
+    ??? success "Solució"
+        - Un **repetidor**: es col·loca **a mig camí** entre l'encaminador i l'habitació. Capta el senyal i el torna a enviar amplificat.
+        - Un parell d'adaptadors **PLC**: un a un endoll prop de l'encaminador i l'altre a un endoll de l'habitació. Fan servir el cablejat elèctric.
+
+        També ajuda moure l'encaminador a un lloc més central i orientar bé les antenes.
+
+!!! example "Repàs 1.20 ★★ Les antenes"
+    L'encaminador de ca teva té dues antenes i totes dues estan dretes i paral·leles. Les canviaries? Per què?
+
+    ??? success "Solució"
+        Sí. El senyal de cada antena s'escampa en un pla **perpendicular** a l'antena (en forma de rosquilla). Si n'hi ha més d'una, convé posar-les **en angles diferents** (per exemple, una dreta i l'altra inclinada) perquè el senyal arribi a una zona més àmplia.
+
+### E. Dispositius connectats
+
+!!! example "Repàs 1.21 ★ Els tres pilars de la IoT"
+    Digues si cada element és un **sensor**, una **connexió** o un **processament**.
+
+    1. Un termòmetre que mesura la temperatura d'un hivernacle.
+    2. El wifi que fa servir la gelera.
+    3. Una plataforma que rep les dades i envia un correu si fa massa calor.
+    4. Un detector de moviment al passadís.
+    5. La xarxa 5G.
+
+    ??? success "Solució"
+        1. Sensor. 2. Connexió. 3. Processament. 4. Sensor. 5. Connexió.
+
+!!! example "Repàs 1.22 ★ En quin àmbit s'aplica?"
+    Classifica cada exemple: **llar**, **salut**, **agricultura** o **ciutat**.
+
+    1. Una paperera que avisa quan és plena.
+    2. Un sensor que mesura la humitat del sòl i engega el reg.
+    3. Persianes que baixen soles quan fa sol.
+    4. Un aparell que avisa la família si detecta un problema de salut.
+    5. Un semàfor que canvia segons el trànsit.
+
+    ??? success "Solució"
+        1. Ciutat. 2. Agricultura. 3. Llar. 4. Salut. 5. Ciutat.
+
+!!! example "Repàs 1.23 ★ Avantatge o inconvenient?"
+    1. Els aparells recullen moltes dades dels nostres hàbits.
+    2. Els llums només s'encenen quan hi ha algú i s'estalvia energia.
+    3. Com més aparells connectats, més portes d'entrada per als atacs.
+    4. Moltes tasques es fan soles.
+    5. Alguns aparells no funcionen amb els d'una altra marca.
+
+    ??? success "Solució"
+        1. Inconvenient (privacitat). 2. Avantatge (eficiència energètica). 3. Inconvenient (seguretat). 4. Avantatge (automatització). 5. Inconvenient (interoperabilitat).
+
+!!! example "Repàs 1.24 ★★ Quin *wearable* és?"
+    1. Compta les passes i mesura la son i el ritme cardíac.
+    2. Mostra informació a les lents i pot gravar vídeo.
+    3. Auriculars amb assistent de veu i traducció.
+    4. Mostra missatges, fa trucades i pot pagar a les botigues.
+
+    Després, escriu **un avantatge** i **un risc** de dur-ne un tot el dia.
+
+    ??? success "Solució"
+        1. Polsera d'activitat. 2. Ulleres intel·ligents. 3. *Hearables*. 4. Rellotge intel·ligent.
+
+        Avantatge (un d'aquests): comoditat, ajuda a tenir hàbits saludables, pot avisar en cas de perill. Risc (un d'aquests): privacitat de les dades de salut, més dependència de la tecnologia, gastar en aparells que no calen.
+
+!!! example "Repàs 1.25 ★★★ Un invent IoT per a l'institut"
+    Pensa un aparell IoT per millorar l'institut. Escriu:
+
+    1. Quin problema resol.
+    2. Quin **sensor** fa servir.
+    3. Com es **connecta**.
+    4. Quina **acció** fa amb les dades.
+    5. Un **avantatge** i un **risc**.
+
+    ??? success "Solució (exemple)"
+        1. Els llums de les aules queden encesos quan no hi ha ningú.
+        2. Un sensor de moviment i un de llum.
+        3. Per wifi.
+        4. Si en 10 minuts no detecta moviment, apaga els llums i envia un missatge a consergeria.
+        5. Avantatge: estalvi d'energia i de doblers. Risc: si algú hi entra sense permís, podria controlar els llums; s'ha de protegir amb una bona contrasenya i no ha de guardar dades de qui passa.
+
+        Qualsevol altra idea és bona si té els tres pilars (sensor, connexió, processament) i un avantatge i un risc ben explicats.
+
 ---
 
 !!! quote "Font"
-    Unitat traduïda i adaptada de [«Tema 1. Dispositivos digitales, sistemas operativos y de comunicación»](https://lopegonzalez.es/eso-y-bachillerato/digitalizacion-4o-eso/tema-1-dispositivos-digitales-sistemas-operativos-y-de-comunicacion/), de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis: traducció al català, adaptació al currículum de les Illes Balears, reorganització del format, taula SSD/HDD refeta en català, supressió de les recomanacions de compra, de la referència al sistema operatiu educatiu andalús i de dues captures de videojocs comercials. Alguns esquemes conserven textos en castellà i els vídeos són en castellà.
+    Unitat traduïda i adaptada de [«Tema 1. Dispositivos digitales, sistemas operativos y de comunicación»](https://lopegonzalez.es/eso-y-bachillerato/digitalizacion-4o-eso/tema-1-dispositivos-digitales-sistemas-operativos-y-de-comunicacion/), de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis: traducció al català, adaptació al currículum de les Illes Balears, reorganització del format, taula SSD/HDD refeta en català, supressió de les recomanacions de compra, de la referència al sistema operatiu educatiu andalús i de dues captures de videojocs comercials. El resum «En poques paraules», el vocabulari, l'esquema de la xarxa domèstica (SVG propi, CC BY-NC-SA 4.0) i els exercicis de repàs (1.5) són d'elaboració pròpia. Alguns esquemes conserven textos en castellà i els vídeos són en castellà.

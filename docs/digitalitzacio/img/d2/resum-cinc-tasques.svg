@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Les cinc tasques de la gestió de la informació en cadena, amb l&#x27;exemple de preparar una festa: 1 cercar, trobar idees a internet; 2 administrar, ordenar-les en carpetes o llistes; 3 gestionar, entendre-les i fer-les servir; 4 seleccionar, quedar-se amb les millors i fiables; 5 arxivar, guardar fotos i notes per a la pròxima vegada.">
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#64748b"/></marker></defs>
+<rect width="720" height="300" rx="16" fill="#f8fafc"/>
+<text x="360.0" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Cinc tasques per dominar la informació (exemple: preparar una festa)</text>
+<rect x="16" y="70" width="124" height="120" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="78.0" y="100" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1d4ed8" text-anchor="middle">1. Cercar</text>
+<text x="78.0" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">Trobar idees</text>
+<text x="78.0" y="145" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">a internet</text>
+<line x1="142" y1="130" x2="154" y2="130" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="156" y="70" width="124" height="120" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="218.0" y="100" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#15803d" text-anchor="middle">2. Administrar</text>
+<text x="218.0" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">Ordenar-les en</text>
+<text x="218.0" y="145" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">carpetes i llistes</text>
+<line x1="282" y1="130" x2="294" y2="130" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="296" y="70" width="124" height="120" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="358.0" y="100" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#b45309" text-anchor="middle">3. Gestionar</text>
+<text x="358.0" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">Entendre-les i</text>
+<text x="358.0" y="145" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">fer-les servir</text>
+<line x1="422" y1="130" x2="434" y2="130" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="436" y="70" width="124" height="120" rx="12" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="498.0" y="100" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#be185d" text-anchor="middle">4. Seleccionar</text>
+<text x="498.0" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">Quedar-se amb</text>
+<text x="498.0" y="145" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">les fiables</text>
+<line x1="562" y1="130" x2="574" y2="130" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="576" y="70" width="124" height="120" rx="12" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="638.0" y="100" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#6d28d9" text-anchor="middle">5. Arxivar</text>
+<text x="638.0" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">Guardar fotos</text>
+<text x="638.0" y="145" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">i notes</text>
+<rect x="16" y="214" width="688" height="62" rx="12" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="360" y="240" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">Eines que t&#x27;ajuden: cercadors i operadors · carpetes i etiquetes · núvol i còpies de seguretat</text>
+<text x="360" y="262" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">I sempre: comprovar si és cert, respectar els drets d&#x27;autor i la privacitat</text>
+</svg>

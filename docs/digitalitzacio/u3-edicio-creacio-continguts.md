@@ -10,6 +10,39 @@ El **desenvolupament d'aplicacions mòbils** i el **desenvolupament web bàsic**
 
 La **realitat virtual (RV)**, la **realitat augmentada (RA)** i la **realitat mixta (RM)** són tecnologies emergents que estan canviant la manera com interactuam amb el món digital. N'estudiarem els conceptes bàsics, les diferències i les aplicacions pràctiques, cosa que ens permetrà entendre com estan transformant sectors com l'educació, la salut o l'entreteniment.
 
+!!! abstract "En poques paraules"
+    - Un **contingut digital** és qualsevol informació en format digital: **text**, **imatge**, **vídeo**, **àudio** o **contingut interactiu** (apps, jocs, webs).
+    - Les **eines d'ofimàtica** (Docs, Sheets, Slides...) serveixen per escriure, calcular i presentar. Per a les imatges hi ha eines de **disseny gràfic**; sempre que es pugui, de **codi obert** (GIMP, Inkscape, Scribus).
+    - Una **aplicació mòbil** es pot programar amb **codi** (Android Studio, Xcode) o amb **blocs** (App Inventor). Respon a **esdeveniments** (tocar, lliscar, parlar...) i pot demanar dades a una **API**.
+    - Quan obres un **web**, el navegador fa una **petició**, el **DNS** troba l'**adreça IP** del servidor i el **servidor** respon. La pàgina té tres capes: **HTML** (estructura), **CSS** (aspecte) i **JavaScript** (interactivitat).
+    - La **realitat virtual** et posa dins un món artificial, l'**augmentada** afegeix informació al món real i la **mixta** fa que objectes reals i virtuals interactuïn.
+
+<figure markdown="span">
+  ![Les tres capes d'una pàgina web comparades amb un cos: HTML és l'esquelet, l'estructura amb títols, paràgrafs, imatges i enllaços; CSS és la roba, l'aspecte amb colors, lletres i marges; JavaScript són els nervis, la interactivitat que respon als clics i a les tecles](img/d3/resum-html-css-js.svg){ width="720" }
+  <figcaption>HTML, CSS i JavaScript: esquelet, roba i nervis d'una pàgina web.</figcaption>
+</figure>
+
+### Vocabulari clau
+
+| Paraula | Què vol dir (fàcil) |
+| --- | --- |
+| **Contingut digital** | Qualsevol informació en format digital: text, imatge, vídeo, àudio o interactiu. |
+| **Ofimàtica** | Programes per a tasques d'oficina: escriure, fer càlculs, presentar. |
+| **Codi obert** | Programa que tothom pot veure i modificar, i que sol ser gratuït (GIMP, Inkscape...). |
+| **Mapa de bits** | Imatge feta de punts (píxels), com una foto. Si l'amplies massa, es veuen els punts. |
+| **Imatge vectorial** | Imatge feta de formes (línies, corbes). Es pot ampliar sense perdre qualitat, com un logotip. |
+| **Esdeveniment** | Una acció sobre el dispositiu: tocar, lliscar, parlar, girar-lo... |
+| **API** | Servei en línia al qual una aplicació demana dades (per exemple, el temps). |
+| **UI** | Interfície d'usuari: el que veus (botons, colors, icones). |
+| **UX** | Experiència d'usuari: com et sents fent-la servir (fàcil, ràpida, clara). |
+| **Accessibilitat** | Que tothom ho pugui fer servir, també les persones amb discapacitat. |
+| **URL** | L'adreça d'una pàgina web, com `cienciaespacial.com`. |
+| **Adreça IP** | Número que identifica un servidor: quatre nombres del 0 al 255 separats per punts. |
+| **DNS** | Sistema que tradueix el nom d'un web a l'adreça IP, com una guia telefònica. |
+| **Servidor** | Ordinador que guarda les pàgines web i les envia quan les demanes. |
+| **Frontend / backend** | *Frontend*: la part que veus al navegador (costat del client). *Backend*: la part que treballa al servidor. |
+| **RV / RA / RM** | Realitat virtual, augmentada i mixta. |
+
 ## 3.1. Introducció a la creació de continguts digitals
 
 Quan parlam de **continguts digitals**, ens referim a qualsevol tipus d'informació que es crea, s'emmagatzema i es comparteix en format digital. Aquesta definició inclou des de textos i gràfics fins a vídeos i aplicacions interactives.
@@ -382,6 +415,11 @@ Aquest procés, que en teoria pot semblar complicat, passa en qüestió de segon
 
 Molt bé. Ja saps com funciona el web: d'on surt la petició, com troba el servidor que l'atén i com torna un arxiu al navegador perquè el mostri. Però com aconsegueix el navegador mostrar a la pantalla tota la informació d'un web? Aquest és el pas següent.
 
+<figure markdown="span">
+  ![Les cinc passes de la visita a un web: 1 petició HTTP en escriure l'adreça; 2 el DNS tradueix el nom a una adreça IP; 3 el servidor troba la pàgina i envia la resposta HTTP, el backend; 4 el navegador llegeix HTML, CSS i JavaScript i mostra la pàgina, el frontend; 5 cada clic fa una petició nova i es torna a la passa 1](img/d3/web-pas-a-pas.svg){ width="720" }
+  <figcaption>Resum de l'apartat: el viatge d'una pàgina web, de la petició a la pantalla.</figcaption>
+</figure>
+
 ### 3.4.3. Introducció a HTML, CSS i JavaScript
 
 Són els tres pilars fonamentals del **desenvolupament web al costat del client**, les tecnologies que fan possible crear i dissenyar llocs web:
@@ -602,7 +640,335 @@ Per desenvolupar aplicacions de realitat virtual, augmentada i mixta, és vital 
 
 Aquestes eines són fonamentals per desenvolupar aplicacions que no només entretenen, sinó que també resolen problemes reals en sectors com l'educació, la medicina, l'arquitectura i molts d'altres. Cadascuna té els seus punts forts i s'adapta millor a un tipus de projecte, de manera que la tria s'ha de fer segons les necessitats del desenvolupament i els objectius de l'usuari final.
 
+
+## 3.6. Exercicis de repàs
+
+Exercicis per repassar tota la unitat, del més fàcil (★) al més difícil (★★★). Respon primer tot sol i després obre la solució per comprovar-ho. Les pràctiques guiades (Google Workspace, GIMP, Inkscape, aplicacions i webs) continuen essent als enllaços de cada apartat; aquests exercicis serveixen per repassar la teoria.
+
+### A. Continguts i eines
+
+!!! example "Repàs 3.1 ★ Quin tipus de contingut és?"
+    Tipus: **text**, **imatge**, **vídeo**, **àudio**, **interactiu**.
+
+    1. Un pòdcast sobre història.
+    2. Una infografia.
+    3. Un tutorial de YouTube.
+    4. Una aplicació per aprendre idiomes jugant.
+    5. Un informe en PDF.
+    6. Un joc de realitat virtual.
+
+    ??? success "Solució"
+        1. Àudio. 2. Imatge. 3. Vídeo. 4. Interactiu. 5. Text. 6. Interactiu.
+
+!!! example "Repàs 3.2 ★ Tria l'opció correcta"
+    Quin d'aquests grups són **tots** formats d'arxiu de text?
+
+    - **a)** .txt, .docx, .pdf, .odt
+    - **b)** .txt, .jpg, .pdf, .mp4
+    - **c)** .docx, .png, .odt, .mp3
+    - **d)** .pdf, .gif, .txt, .wav
+
+    ??? success "Solució"
+        **a)**. Són els formats de text que cita la unitat. Els altres grups barregen imatges (.jpg, .png, .gif), vídeo (.mp4) o àudio (.mp3, .wav).
+
+!!! example "Repàs 3.3 ★ Quina eina d'ofimàtica?"
+    Eines: **Google Docs**, **Google Sheets**, **Google Slides**, **Google Forms**.
+
+    1. Escriure una redacció o el currículum.
+    2. Fer el pressupost d'un viatge amb els amics.
+    3. Preparar una presentació per a classe.
+    4. Fer una enquesta al grup per triar la data de la sortida.
+    5. Recollir les puntuacions d'un torneig i calcular el total.
+
+    ??? success "Solució"
+        1. Docs. 2. Sheets. 3. Slides. 4. Forms. 5. Sheets.
+
+!!! example "Repàs 3.4 ★ Mapa de bits o vectorial?"
+    Recorda: una imatge de **mapa de bits** és feta de punts (píxels); si l'amplies massa, es veuen els punts. Una imatge **vectorial** és feta de formes i es pot ampliar sense perdre qualitat.
+
+    1. Una foto feta amb el mòbil.
+    2. Un logotip que ha de quedar bé en una tassa i en una lona gegant.
+    3. Una captura de pantalla.
+    4. Una icona feta amb Inkscape.
+
+    ??? success "Solució"
+        1. Mapa de bits. 2. Vectorial. 3. Mapa de bits. 4. Vectorial.
+
+!!! example "Repàs 3.5 ★ L'alternativa de codi obert"
+    Escriu l'alternativa de codi obert que proposa la unitat per a cada programa.
+
+    1. Adobe Photoshop (editar fotos).
+    2. Adobe Illustrator (dibuix vectorial).
+    3. Adobe InDesign (maquetar revistes).
+
+    ??? success "Solució"
+        1. GIMP. 2. Inkscape. 3. Scribus.
+
+        (Per a algunes tasques de CorelDRAW, la unitat proposa Krita.)
+
+!!! example "Repàs 3.6 ★★ Quina eina triaries?"
+    Per a cada encàrrec, tria una eina de la unitat i explica per què en una frase.
+
+    1. Retocar la llum d'una foto de la sortida.
+    2. Dissenyar el logotip del club de l'institut.
+    3. Fer un cartell ràpid a partir d'una plantilla.
+    4. Maquetar la revista de final de curs.
+
+    ??? success "Solució"
+        1. **GIMP** (o Photoshop): edita imatges de mapa de bits com les fotos.
+        2. **Inkscape** (o Illustrator): un logotip ha de ser vectorial.
+        3. **Canva**: té moltes plantilles i es fa servir des del navegador.
+        4. **Scribus** (o InDesign): és un programa de maquetació.
+
+### B. Aplicacions mòbils
+
+!!! example "Repàs 3.7 ★ Android o iOS?"
+    Digues si cada element és de l'ecosistema **Android** o **iOS**.
+
+    1. Android Studio
+    2. Xcode
+    3. Kotlin
+    4. Swift
+    5. Java
+    6. Objective-C
+
+    ??? success "Solució"
+        1. Android. 2. iOS. 3. Android. 4. iOS. 5. Android. 6. iOS.
+
+!!! example "Repàs 3.8 ★ Codi o blocs?"
+    1. MIT App Inventor
+    2. Android Studio
+    3. Thunkable
+    4. Xcode
+
+    Quines eines són més fàcils per començar? Per què?
+
+    ??? success "Solució"
+        1. Blocs. 2. Codi (mode text). 3. Blocs. 4. Codi (mode text).
+
+        Les de **blocs** són més fàcils: arrossegues components i blocs en lloc d'escriure instruccions. A més, són multiplataforma: l'eina exporta l'aplicació per a Android o iOS.
+
+!!! example "Repàs 3.9 ★ Esdeveniment → resposta"
+    En una aplicació de fotos, relaciona cada esdeveniment amb una resposta lògica.
+
+    | Esdeveniment | Resposta |
+    | --- | --- |
+    | 1. Lliscar el dit cap a l'esquerra. | a) Posa la foto en horitzontal. |
+    | 2. Pessigar amb dos dits. | b) Mostra el menú «Compartir / Esborrar». |
+    | 3. Mantenir premuda una foto. | c) Passa a la foto següent. |
+    | 4. Girar el mòbil. | d) Acosta o allunya la foto. |
+
+    ??? success "Solució"
+        1-c, 2-d, 3-b, 4-a. Els gestos que «s'esperen» són els més fàcils d'usar: és part d'una bona experiència d'usuari.
+
+!!! example "Repàs 3.10 ★★ Programa la teva llanterna"
+    Una aplicació de llanterna té un botó gran. Escriu **tres** parelles esdeveniment → resposta que hi programaries. Una ha de fer servir un sensor del mòbil (llum, moviment...).
+
+    ??? success "Solució (exemple)"
+        1. **Tocar el botó** → encén o apaga el llum.
+        2. **Mantenir premut el botó** → fa pampallugues.
+        3. **El sensor de llum detecta que és fosc** → mostra un avís: «Vols encendre la llanterna?».
+
+        És correcta qualsevol parella on l'esdeveniment sigui una acció sobre el dispositiu i la resposta, el que fa l'aplicació.
+
+!!! example "Repàs 3.11 ★ D'on surten les dades?"
+    L'aplicació del temps diu que demà farà 22 °C a Palma. D'on treu aquesta informació?
+
+    - **a)** El programador l'escriu a mà cada matí.
+    - **b)** L'aplicació la demana a un servei en línia (una API), per exemple el de l'AEMET.
+    - **c)** El mòbil la calcula amb la càmera.
+    - **d)** La inventa a partir de les dades d'altres anys.
+
+    ??? success "Solució"
+        **b)**. L'aplicació fa una petició a una API, rep les dades (sovint en format JSON) i només les presenta.
+
+!!! example "Repàs 3.12 ★ UI o UX?"
+    1. El color i la forma dels botons.
+    2. Si trobes ràpid el que cerques sense perdre't.
+    3. La tipografia i les icones.
+    4. Fer proves amb usuaris reals per veure on s'equivoquen.
+
+    ??? success "Solució"
+        1. UI. 2. UX. 3. UI. 4. UX.
+
+        **UI** = el que veus. **UX** = com et sents fent-la servir.
+
+!!! example "Repàs 3.13 ★★ Fes-la accessible"
+    Una aplicació té aquests problemes. Proposa una millora per a cadascun.
+
+    1. Text gris clar sobre fons blanc.
+    2. Les lletres són molt petites i no es poden ampliar.
+    3. Només es pot fer servir tocant la pantalla.
+    4. Per dir que hi ha un error, només posa el camp en vermell.
+
+    ??? success "Solució"
+        1. Més **contrast**: text fosc sobre fons clar.
+        2. Permetre **fer el text més gran**.
+        3. Afegir **control per veu** o compatibilitat amb els assistents de veu.
+        4. Afegir un **missatge escrit** («Falta l'adreça de correu»), perquè no tothom distingeix els colors.
+
+### C. El web
+
+!!! example "Repàs 3.14 ★ Quina característica del web és?"
+    Característiques: **interacció**, **accessibilitat**, **contingut dinàmic**, **hipertext**.
+
+    1. A la Wikipedia passes d'un article a un altre clicant paraules.
+    2. Un formulari et demana el nom i el correu.
+    3. Un diari digital canvia els titulars al llarg del dia.
+    4. Una persona cega pot navegar amb un lector de pantalla.
+
+    ??? success "Solució"
+        1. Hipertext. 2. Interacció. 3. Contingut dinàmic. 4. Accessibilitat.
+
+!!! example "Repàs 3.15 ★ Ordena el viatge d'una pàgina web"
+    - **A.** El servidor troba la pàgina i envia la resposta HTTP.
+    - **B.** Escrius l'adreça i prems ++enter++: fas una petició HTTP.
+    - **C.** El navegador llegeix l'HTML, el CSS i el JavaScript i et mostra la pàgina.
+    - **D.** El DNS tradueix el nom del web a una adreça IP.
+
+    ??? success "Solució"
+        **B → D → A → C**. Si després cliques un enllaç, es fa una petició nova i tot torna a començar. Ho tens dibuixat a l'esquema de l'apartat 3.4.2.
+
+!!! example "Repàs 3.16 ★ Relaciona cada paraula amb la seva definició"
+    Paraules: **URL**, **adreça IP**, **DNS**, **servidor**, **navegador**.
+
+    1. Programa amb què visites webs (Chrome, Firefox, Safari).
+    2. Ordinador on es guarden les pàgines web.
+    3. Adreça d'una pàgina que llegim les persones.
+    4. Número que identifica un servidor a la xarxa.
+    5. «Guia telefònica» que tradueix noms a números.
+
+    ??? success "Solució"
+        1. Navegador. 2. Servidor. 3. URL. 4. Adreça IP. 5. DNS.
+
+!!! example "Repàs 3.17 ★ Adreça IP correcta o no?"
+    Una adreça IP té **quatre nombres del 0 al 255 separats per punts**. Quines són correctes?
+
+    1. `80.123.45.251`
+    2. `192.168.1.1`
+    3. `300.12.4.8`
+    4. `10.0.0`
+    5. `255.255.255.0`
+
+    ??? success "Solució"
+        Correctes: **1**, **2** i **5**. La 3 no ho és perquè 300 és més gran que 255, i la 4 no ho és perquè només té tres nombres.
+
+!!! example "Repàs 3.18 ★ Client o servidor?"
+    Digues si passa al **costat del client** (el teu dispositiu, *frontend*) o al **costat del servidor** (*backend*).
+
+    1. Es busca la pàgina que has demanat i es preparen les dades.
+    2. El navegador pinta els colors i les lletres.
+    3. Un codi JavaScript comprova el correu del formulari abans d'enviar-lo.
+    4. Es guarden les pàgines web de la botiga.
+
+    ??? success "Solució"
+        1. Servidor. 2. Client. 3. Client (JavaScript s'executa al navegador). 4. Servidor.
+
+!!! example "Repàs 3.19 ★ HTML, CSS o JavaScript?"
+    1. Fa que el títol sigui de color blau.
+    2. Diu que una frase és un títol i una altra, un paràgraf.
+    3. Fa que en clicar un botó aparegui un missatge.
+    4. Posa una imatge i un enllaç a la pàgina.
+    5. Canvia la lletra i els marges.
+
+    ??? success "Solució"
+        1. CSS. 2. HTML. 3. JavaScript. 4. HTML. 5. CSS.
+
+!!! example "Repàs 3.20 ★★ Llegeix l'HTML"
+    ```html
+    <body>
+        <h1>La meva sortida</h1>
+        <p>Vam anar a Cabrera amb barca.</p>
+        <p>Vam veure el castell.</p>
+        <a href="https://www.caib.es">Més informació</a>
+    </body>
+    ```
+
+    1. Quin és el títol principal?
+    2. Quants de paràgrafs hi ha?
+    3. Quin text es podrà clicar?
+
+    ??? success "Solució"
+        1. «La meva sortida» (etiqueta `<h1>`).
+        2. **Dos** (dues etiquetes `<p>`).
+        3. «Més informació» (etiqueta `<a>`, que és un enllaç).
+
+!!! example "Repàs 3.21 ★★ Una regla de CSS"
+    La unitat mostra aquesta regla:
+
+    ```css
+    p { background-color: blue; }
+    ```
+
+    1. Què fa?
+    2. Escriu una regla que posi **vermell** (`red`) el **color del text** dels títols `<h1>`. Pista: la propietat del color del text és `color`.
+
+    ??? success "Solució"
+        1. Posa **blau el fons** de tots els paràgrafs (`<p>`).
+        2. `h1 { color: red; }`
+
+!!! example "Repàs 3.22 ★★ Troba l'error"
+    Aquest HTML té un error. Quin és?
+
+    ```html
+    <h1>Receptes de l'àvia</h1>
+    <p>Ensaïmada, crespells i robiols.
+    <p>Totes es fan amb farina.</p>
+    ```
+
+    ??? success "Solució"
+        Al primer paràgraf li falta l'**etiqueta de tancament** `</p>`. Ha de ser:
+
+        ```html
+        <p>Ensaïmada, crespells i robiols.</p>
+        ```
+
+        Molts de navegadors ho mostren bé igualment, però s'ha d'escriure correcte: una etiqueta que s'obre s'ha de tancar.
+
+### D. Realitat virtual, augmentada i mixta
+
+!!! example "Repàs 3.23 ★ RV, RA o RM?"
+    1. Unes ulleres que et fan entrar en un món fantàstic i no veus res del món real.
+    2. Apuntes amb el mòbil a un restaurant i en surten les ressenyes.
+    3. Col·loques un sofà virtual al teu menjador i el pots moure.
+    4. Un pilot s'entrena en un simulador de vol amb ulleres.
+    5. Un cirurgià veu informació del pacient sense apartar la vista de l'operació.
+
+    ??? success "Solució"
+        1. RV. 2. RA. 3. RM. 4. RV. 5. RA.
+
+        La **RV** substitueix el món real, la **RA** el complementa i la **RM** fa que objectes reals i virtuals interactuïn.
+
+!!! example "Repàs 3.24 ★ Relaciona cada eina"
+    Eines: **Unity**, **ARKit i ARCore**, **Meta Quest**, **Microsoft HoloLens**.
+
+    1. Ulleres de realitat virtual amb comandaments.
+    2. Motor de jocs per crear experiències de RV i RA.
+    3. Dispositiu de realitat mixta que posa hologrames al món real.
+    4. Eines d'Apple i Google per fer aplicacions de RA al mòbil.
+
+    ??? success "Solució"
+        1. Meta Quest. 2. Unity. 3. Microsoft HoloLens. 4. ARKit i ARCore.
+
+!!! example "Repàs 3.25 ★★★ Dissenya una aplicació per a l'institut"
+    Pensa una aplicació mòbil útil per a l'institut i escriu:
+
+    1. Què fa (una frase).
+    2. Amb quina eina la faries i per què.
+    3. Tres esdeveniments i la seva resposta.
+    4. Una dada que podria demanar a una API.
+    5. Dues mesures d'accessibilitat.
+
+    ??? success "Solució (exemple)"
+        1. Mostra l'horari del dia i avisa abans de cada classe.
+        2. **MIT App Inventor**, perquè es programa amb blocs i és més fàcil per començar.
+        3. Tocar un dia → mostra l'horari d'aquell dia; lliscar → passa al dia següent; arriba l'hora → vibra i mostra «Ara tens Tecnologia».
+        4. El temps que farà a l'hora del pati (d'un servei meteorològic).
+        5. Bon contrast i text que es pugui fer més gran; avisos amb vibració i amb text, no només amb so.
+
+        És correcta qualsevol idea que tengui les cinc parts ben explicades. **No** hi posis dades personals dels companys.
+
 ---
 
 !!! quote "Font"
-    Unitat traduïda i adaptada de [«Tema 3. Edición y creación de contenido»](https://lopegonzalez.es/eso-y-bachillerato/digitalizacion-4o-eso/tema-3-edicion-y-creacion-de-contenido/), de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis: traducció al català (també del codi d'exemple), adaptació al currículum de les Illes Balears, reorganització del format, animacions substituïdes per esquemes SVG propis (gestos, aplicació connectada a una API i accessibilitat), supressió de la fotografia de Tim Berners-Lee i actualització de la informació sobre Meta Quest. Les pràctiques guiades enllaçades i els vídeos són en castellà.
+    Unitat traduïda i adaptada de [«Tema 3. Edición y creación de contenido»](https://lopegonzalez.es/eso-y-bachillerato/digitalizacion-4o-eso/tema-3-edicion-y-creacion-de-contenido/), de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis: traducció al català (també del codi d'exemple), adaptació al currículum de les Illes Balears, reorganització del format, animacions substituïdes per esquemes SVG propis (gestos, aplicació connectada a una API i accessibilitat), supressió de la fotografia de Tim Berners-Lee i actualització de la informació sobre Meta Quest. Les pràctiques guiades enllaçades i els vídeos són en castellà. El resum «En poques paraules», el vocabulari, els esquemes SVG propis (CC BY-NC-SA 4.0) i els exercicis de repàs (3.6) són d'elaboració pròpia.

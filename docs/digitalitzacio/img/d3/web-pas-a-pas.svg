@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-label="Què passa quan escrius una adreça web, en cinc passes: 1 el navegador fa una petició HTTP; 2 el DNS tradueix el nom del web a una adreça IP, quatre nombres del 0 al 255; 3 el servidor troba la pàgina i envia una resposta HTTP, això és el costat del servidor o backend; 4 el navegador llegeix l&#x27;HTML, el CSS i el JavaScript i mostra la pàgina, el costat del client o frontend; 5 cada clic pot fer una petició nova.">
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#64748b"/></marker></defs>
+<rect width="720" height="320" rx="16" fill="#f8fafc"/>
+<text x="360.0" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Què passa quan escrius una adreça al navegador</text>
+<rect x="20" y="64" width="200" height="104" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="120.0" y="94" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1d4ed8" text-anchor="middle">1. Petició HTTP</text>
+<text x="120.0" y="120" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">Escrius</text>
+<text x="120.0" y="139" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">cienciaespacial.com</text>
+<text x="120.0" y="158" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">i prems Enter</text>
+<line x1="222" y1="116" x2="258" y2="116" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="260" y="64" width="200" height="104" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="360.0" y="94" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#b45309" text-anchor="middle">2. DNS</text>
+<text x="360.0" y="120" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">Tradueix el nom</text>
+<text x="360.0" y="139" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">a una adreça IP:</text>
+<text x="360.0" y="158" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">80.123.45.251</text>
+<line x1="462" y1="116" x2="498" y2="116" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="500" y="64" width="200" height="104" rx="12" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="600.0" y="94" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#6d28d9" text-anchor="middle">3. Servidor</text>
+<text x="600.0" y="120" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">Troba la pàgina i</text>
+<text x="600.0" y="139" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">envia la resposta</text>
+<text x="600.0" y="158" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">HTTP (backend)</text>
+<line x1="600" y1="170" x2="600" y2="196" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="260" y="198" width="440" height="82" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="480.0" y="228" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#15803d" text-anchor="middle">4. El navegador mostra la pàgina</text>
+<text x="480.0" y="254" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">Llegeix HTML, CSS i JavaScript (frontend, costat del client)</text>
+<rect x="20" y="198" width="200" height="82" rx="12" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="120.0" y="228" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#be185d" text-anchor="middle">5. Clic → petició nova</text>
+<text x="120.0" y="254" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">i tornam a la passa 1</text>
+<line x1="258" y1="239" x2="224" y2="239" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<line x1="120" y1="196" x2="120" y2="172" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<text x="360" y="306" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle">Tot passa molt ràpid (en qüestió de segons): és l&#x27;arquitectura client-servidor.</text>
+</svg>

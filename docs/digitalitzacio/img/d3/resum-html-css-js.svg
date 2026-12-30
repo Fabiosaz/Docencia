@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Les tres tecnologies d&#x27;una pàgina web comparades amb un cos: HTML és l&#x27;esquelet, l&#x27;estructura amb títols, paràgrafs, imatges i enllaços; CSS és la roba, l&#x27;aspecte amb colors, lletres i marges; JavaScript és el sistema nerviós, la interactivitat que respon als clics i a les tecles.">
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#64748b"/></marker></defs>
+<rect width="720" height="300" rx="16" fill="#f8fafc"/>
+<text x="360.0" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Una pàgina web té tres capes</text>
+<rect x="24" y="60" width="212" height="216" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="130.0" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle">HTML</text>
+<text x="130" y="122" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">= l&#x27;esquelet</text>
+<text x="130" y="154" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">Estructura: títols,</text>
+<text x="130" y="174" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">paràgrafs, imatges</text>
+<text x="130" y="194" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">i enllaços</text>
+<rect x="40" y="226" width="180" height="32" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="130" y="247" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#1e293b" text-anchor="middle">&lt;h1&gt;Hola&lt;/h1&gt;</text>
+<rect x="254" y="60" width="212" height="216" rx="12" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="360.0" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#be185d" text-anchor="middle">CSS</text>
+<text x="360" y="122" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">= la roba</text>
+<text x="360" y="154" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">Aspecte: colors,</text>
+<text x="360" y="174" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">lletres, marges</text>
+<text x="360" y="194" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">i mida</text>
+<rect x="270" y="226" width="180" height="32" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="360" y="247" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#1e293b" text-anchor="middle">h1 { color: blue; }</text>
+<rect x="484" y="60" width="212" height="216" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="590.0" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#b45309" text-anchor="middle">JavaScript</text>
+<text x="590" y="122" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">= els nervis</text>
+<text x="590" y="154" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">Interactivitat:</text>
+<text x="590" y="174" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">respon als clics</text>
+<text x="590" y="194" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">i a les tecles</text>
+<rect x="500" y="226" width="180" height="32" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="590" y="247" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#1e293b" text-anchor="middle">onclick=&quot;...&quot;</text>
+</svg>

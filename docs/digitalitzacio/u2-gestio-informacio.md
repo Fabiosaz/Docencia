@@ -8,6 +8,39 @@ Segur que trobaràs moltíssimes opcions per a cada detall de la festa. Hauràs 
 
 Al llarg d'aquesta unitat aprendrem a moure'ns per tots aquests processos, a fer-los part de les nostres habilitats quotidianes i a gestionar-los amb confiança.
 
+!!! abstract "En poques paraules"
+    - **Cercar**: tria bé les **paraules clau**, fes cerques concretes (de «cua llarga») i fes servir **operadors** com les cometes `" "`, el menys `-` o `site:`.
+    - **Avaluar**: abans de creure't una informació, mira la **font**, la **data**, si té **biaix**, si altres fonts **diuen el mateix**, si és **completa** i si està **ben escrita**.
+    - **Administrar**: ordena els arxius en **carpetes** i **etiquetes**, fes **còpies de seguretat** i fes servir **contrasenyes fortes**.
+    - **Seleccionar**: queda't amb la informació **rellevant**, **fiable**, **actual** i **objectiva**. Compte amb el **biaix de confirmació** i la **bombolla de filtres**.
+    - **Arxivar**: tria el mètode (**carpetes**, **etiquetes** o **base de dades**), protegeix l'arxiu i respecta la **privacitat** i els **drets d'autor**.
+
+<figure markdown="span">
+  ![Cinc tasques en cadena amb l'exemple de preparar una festa: 1 cercar idees a internet; 2 administrar, ordenar-les en carpetes i llistes; 3 gestionar, entendre-les i fer-les servir; 4 seleccionar, quedar-se amb les fiables; 5 arxivar, guardar fotos i notes. A baix: eines que hi ajuden i el recordatori de comprovar si és cert i respectar els drets d'autor i la privacitat](img/d2/resum-cinc-tasques.svg){ width="720" }
+  <figcaption>Les cinc tasques de la unitat, amb l'exemple de preparar una festa.</figcaption>
+</figure>
+
+### Vocabulari clau
+
+| Paraula | Què vol dir (fàcil) |
+| --- | --- |
+| **Cercador** | Web per trobar informació a internet: Google, Bing, DuckDuckGo... |
+| **Paraula clau** | Paraula important que escrius al cercador per trobar el que vols. |
+| **Cerca de cua llarga** | Cerca molt concreta, amb moltes paraules, que dona resultats més precisos. |
+| **Operador de cerca** | Símbol o paraula que afina la cerca: `" "`, `-`, `OR`, `site:`, `filetype:`... |
+| **Font** | D'on ve una informació: una web, un llibre, una persona, una institució. |
+| **Biaix** | Quan una informació s'inclina cap a una opinió o un interès i no és imparcial. |
+| **Contrastar** | Comprovar una informació en diverses fonts. |
+| ***Fake news*** | Notícia falsa feta per enganyar. |
+| **Categoria** | Grup gran on es classifica una cosa (com «Esports»). Cada cosa en sol tenir una. |
+| **Etiqueta** | Paraula clau que s'afegeix a una cosa per trobar-la (una cosa en pot tenir moltes). |
+| **Còpia de seguretat** | Còpia dels arxius en un altre lloc per si es perden els originals. |
+| **Biaix de confirmació** | Tendència a cercar i creure només el que confirma el que ja pensam. |
+| **Bombolla de filtres** | Quan els algorismes només ens mostren coses semblants al que ja ens agrada. |
+| **Xifratge** | Convertir la informació en un codi que només es pot llegir amb una clau. |
+| **Gestor de referències** | Programa que guarda les fonts consultades i fa les cites (Zotero, Mendeley). |
+| **Drets d'autor** | Drets de qui ha creat una obra: decideix qui la pot fer servir i com. |
+
 ## 2.1. Cerca d'informació
 
 La cerca d'informació és una habilitat clau en la nostra societat digital. De la mateixa manera que cal saber cercar en una biblioteca, saber cercar a internet és essencial per trobar la informació que necessitam de manera eficient.
@@ -631,7 +664,322 @@ L'arxiu de la informació ha evolucionat amb l'expansió de la tecnologia digita
 
     Escriu un document que reculli totes les reflexions que es demanen i, per acabar, resumeix el sistema d'arxiu proposat per a en Manel i defensa per què és una bona solució.
 
+
+## 2.6. Exercicis de repàs
+
+Exercicis per repassar tota la unitat, del més fàcil (★) al més difícil (★★★). Respon primer tot sol i després obre la solució per comprovar-ho. Són diferents dels exercicis 2.1-2.5, que són treballs de recerca: aquests es fan en pocs minuts i serveixen per preparar l'examen o la recuperació.
+
+### A. Cercar informació
+
+!!! example "Repàs 2.1 ★ Quina eina faries servir?"
+    Eines: **Google Acadèmic**, **DuckDuckGo**, **PubMed**, **Internet Archive (Wayback Machine)**, **Google Llibres**, **Pinterest**, **X**.
+
+    1. Vols veure com era una pàgina web fa deu anys.
+    2. Vols cercar sense que et segueixin ni guardin les teves dades.
+    3. Necessites estudis i articles per a un treball de l'institut.
+    4. Cerques idees de decoració per a la festa.
+    5. Vols saber què passa ara mateix en una notícia d'última hora.
+    6. Vols trobar en quin llibre surt una frase.
+    7. Cerques articles de medicina.
+
+    ??? success "Solució"
+        1. Internet Archive (Wayback Machine). 2. DuckDuckGo. 3. Google Acadèmic. 4. Pinterest. 5. X. 6. Google Llibres. 7. PubMed.
+
+!!! example "Repàs 2.2 ★ Relaciona cada operador amb la seva funció"
+    Operadors: `" "`, `-`, `OR`, `site:`, `filetype:`, `*`.
+
+    1. Cerca només dins una web.
+    2. Cerca una frase exacta.
+    3. Treu els resultats que tenen una paraula.
+    4. Cerca un tipus d'arxiu, per exemple PDF.
+    5. Dona resultats d'una paraula **o** de l'altra.
+    6. Fa de comodí: pot ser qualsevol paraula.
+
+    ??? success "Solució"
+        1. `site:` 2. `" "` 3. `-` 4. `filetype:` 5. `OR` 6. `*`
+
+!!! example "Repàs 2.3 ★★ Escriu la cerca"
+    Escriu què posaries al cercador per trobar:
+
+    1. Exactament la frase *la Mallorca musulmana*.
+    2. Informació del lleó (l'animal), però **sense** resultats de futbol.
+    3. Pàgines sobre els volcans **només** a la Wikipedia.
+    4. Documents **PDF** sobre el reciclatge de plàstic.
+    5. Pistes d'atletisme a Palma **o** a Inca.
+
+    ??? success "Solució"
+        1. `"la Mallorca musulmana"`
+        2. `lleó -futbol`
+        3. `site:wikipedia.org volcans`
+        4. `reciclatge plàstic filetype:pdf`
+        5. `pista atletisme Palma OR Inca`
+
+        Hi pot haver altres maneres d'escriure-ho; l'important és fer servir l'operador correcte.
+
+!!! example "Repàs 2.4 ★ Quina cerca és millor?"
+    Vols comprar unes botes de muntanya impermeables de la talla 40. Quina cerca et donarà resultats més útils?
+
+    - **a)** `botes`
+    - **b)** `botes muntanya`
+    - **c)** `botes muntanya impermeables talla 40`
+    - **d)** `comprar`
+
+    ??? success "Solució"
+        **c)**. És una cerca de **cua llarga**: com més concreta, més precisos són els resultats.
+
+!!! example "Repàs 2.5 ★ Vertader o fals"
+    1. Totes les cerques funcionen igual de bé si només escrius una paraula.
+    2. Google ja no admet l'operador `cache:`.
+    3. Els filtres del cercador permeten triar, per exemple, resultats d'una data.
+    4. DuckDuckGo personalitza els resultats segons el teu historial.
+
+    ??? success "Solució"
+        1. **Fals**: com més concreta és la cerca, millors resultats. 2. **Vertader**. 3. **Vertader**. 4. **Fals**: justament evita el seguiment i no personalitza els resultats.
+
+### B. Avaluar la informació
+
+!!! example "Repàs 2.6 ★ Quin criteri estàs aplicant?"
+    Criteris: **font**, **actualitat**, **objectivitat**, **precisió i veracitat**, **cobertura**, **disseny i presentació**.
+
+    1. «Quan es va publicar aquesta notícia?»
+    2. «Qui l'ha escrita? És un expert o una institució reconeguda?»
+    3. «Altres webs fiables diuen el mateix?»
+    4. «Té moltes faltes d'ortografia i paraules en un altre idioma.»
+    5. «Em vol informar o em vol vendre alguna cosa?»
+    6. «Només explica una part del tema i se'n deixa coses importants.»
+
+    ??? success "Solució"
+        1. Actualitat. 2. Font. 3. Precisió i veracitat (contrast). 4. Disseny i presentació. 5. Objectivitat (intenció). 6. Cobertura.
+
+!!! example "Repàs 2.7 ★★ Quina web és més fiable?"
+    Has de fer un treball sobre el reciclatge. Trobes dues webs:
+
+    - **Web A**: d'una institució pública, actualitzada aquest any, cita d'on treu les dades i està ben escrita.
+    - **Web B**: un blog sense autor, de fa deu anys, ple de faltes, que diu «el reciclatge no serveix per a res» i al final et ven un producte.
+
+    Quina triaries? Escriu **tres** motius fent servir els criteris de la unitat.
+
+    ??? success "Solució"
+        La **web A**. Motius (n'hi ha prou amb tres): la **font** és una institució reconeguda; és **actual**; cita **referències**; està ben **redactada**. La web B té autor desconegut, és antiga, té moltes faltes i té **biaix** (vol vendre una cosa).
+
+!!! example "Repàs 2.8 ★ Quina intenció té?"
+    Digues si cada contingut vol **informar**, **convèncer**, **vendre** o **entretenir**.
+
+    1. Un vídeo d'humor amb gats.
+    2. Un anunci de sabatilles.
+    3. L'horari d'autobusos de la web oficial.
+    4. Un article d'opinió que defensa prohibir els mòbils a l'institut.
+
+    ??? success "Solució"
+        1. Entretenir. 2. Vendre. 3. Informar. 4. Convèncer.
+
+### C. Administrar la informació
+
+!!! example "Repàs 2.9 ★ Categoria o etiqueta?"
+    Tens una foto d'un partit de bàsquet del teu equip al poliesportiu, el mes de maig. Per a cada paraula, digues si la posaries com a **categoria** o com a **etiqueta**.
+
+    1. Esports
+    2. bàsquet
+    3. poliesportiu
+    4. maig
+
+    ??? success "Solució"
+        1. **Categoria** (el grup gran; la foto en té una). 2, 3 i 4. **Etiquetes** (paraules clau; en pot tenir moltes).
+
+!!! example "Repàs 2.10 ★★ Ordena aquestes carpetes"
+    Tens aquests arxius tots desordenats a l'escriptori:
+
+    `examen_mates_juny.pdf`, `redaccio_catala.docx`, `fotos_sortida_cabrera.jpg`, `treball_historia.docx`, `exercicis_mates.pdf`
+
+    Dissenya una estructura de carpetes i subcarpetes i digues on va cada arxiu.
+
+    ??? success "Solució (exemple)"
+        ```text
+        4t ESO/
+        ├── Matemàtiques/
+        │   ├── examen_mates_juny.pdf
+        │   └── exercicis_mates.pdf
+        ├── Català/
+        │   └── redaccio_catala.docx
+        ├── Història/
+        │   └── treball_historia.docx
+        └── Sortides/
+            └── fotos_sortida_cabrera.jpg
+        ```
+
+        És correcta qualsevol estructura clara, amb noms que s'entenguin i sense arxius solts.
+
+!!! example "Repàs 2.11 ★ Quines contrasenyes són una mala idea?"
+    Marca les contrasenyes **dolentes**:
+
+    1. `123456`
+    2. `password`
+    3. `una contrasenya llarga amb majúscules, minúscules, nombres i símbols, diferent per a cada servei`
+    4. `marta2010` (el nom i l'any de naixement)
+    5. `abc123`
+
+    ??? success "Solució"
+        Són dolentes la 1, la 2, la 4 i la 5: són habituals i fàcils d'endevinar. La bona és la 3. Un **gestor de contrasenyes** ajuda a recordar-les totes.
+
+!!! example "Repàs 2.12 ★ Vertader o fals"
+    1. Les còpies de seguretat només serveixen si l'ordinador s'espatlla.
+    2. És bo revisar de tant en tant els arxius i esborrar els repetits o vells.
+    3. Arxivar vol dir guardar en un altre lloc el que no fas servir cada dia però et pot servir més endavant.
+    4. Tenir el programari actualitzat ajuda a protegir les dades.
+
+    ??? success "Solució"
+        1. **Fals**: també serveixen si tens un virus, si canvies de dispositiu o si esborres un arxiu per error. 2. **Vertader**. 3. **Vertader**. 4. **Vertader**.
+
+### D. Gestionar i seleccionar
+
+!!! example "Repàs 2.13 ★ Relaciona cada acció amb el seu nom"
+    Noms: **interpretar**, **integrar fonts**, **ús pràctic**, **comunicar**, **actualitzar-se**, **responsabilitat**.
+
+    1. Fer una infografia clara per explicar el que has après.
+    2. Comprovar si una informació és certa abans de compartir-la.
+    3. Entendre què vol dir un text i relacionar-lo amb altres coses.
+    4. Revisar fonts noves abans d'un debat.
+    5. Ajuntar el que diuen cinc fonts diferents en un sol text coherent.
+    6. Fer servir una guia d'alimentació per canviar el que menges.
+
+    ??? success "Solució"
+        1. Comunicar. 2. Responsabilitat. 3. Interpretar. 4. Actualitzar-se. 5. Integrar fonts. 6. Ús pràctic.
+
+!!! example "Repàs 2.14 ★ El treball d'en Jaume"
+    En Jaume fa un treball sobre Madina Mayurqa (la Mallorca musulmana). Quines fonts hauria de **triar** i quines **descartar**?
+
+    1. La web del Consell de Mallorca.
+    2. El treball que va penjar un alumne d'un altre institut.
+    3. Un article d'un professor de la Universitat de les Illes Balears.
+    4. Un blog sense autor ni fonts.
+    5. Un vídeo viral que no diu d'on treu les dades.
+
+    ??? success "Solució"
+        Triar: **1** i **3** (institucions i autors reconeguts). Descartar: **2**, **4** i **5** (informació no contrastada, sense autor o sense fonts).
+
+!!! example "Repàs 2.15 ★★ Biaix de confirmació o bombolla de filtres?"
+    1. A la Marta li encanten els videojocs i a TikTok ja només li surten vídeos de videojocs.
+    2. En Joan creu que una dieta és miraculosa i només llegeix les webs que diuen que sí.
+    3. El cercador et mostra primer les notícies del diari que llegeixes sempre.
+    4. Quan una notícia diu el contrari del que pens, ni la llegesc.
+
+    ??? success "Solució"
+        1. **Bombolla de filtres** (l'algorisme tria per tu). 2. **Biaix de confirmació** (la persona tria el que confirma la seva idea). 3. **Bombolla de filtres**. 4. **Biaix de confirmació**.
+
+        Diferència: al **biaix de confirmació** tries tu; a la **bombolla de filtres** tria l'algorisme.
+
+!!! example "Repàs 2.16 ★ Quin repte és?"
+    Reptes: **volum aclaparador**, **desinformació**, **cerques superficials**, **reptes tècnics**.
+
+    1. Només mires els tres primers resultats i ja n'hi ha prou.
+    2. Hi ha tantes opcions que no saps quina triar i no decideixes res.
+    3. No saps fer servir els operadors ni els filtres.
+    4. Una web difon una notícia falsa a propòsit.
+
+    ??? success "Solució"
+        1. Cerques superficials. 2. Volum aclaparador («paràlisi per anàlisi»). 3. Reptes tècnics. 4. Desinformació.
+
+!!! example "Repàs 2.17 ★★ Has compartit una notícia falsa"
+    Ahir vas compartir al grup de classe una notícia i avui descobreixes que era falsa. Què has de fer? Escriu **dues** accions.
+
+    ??? success "Solució"
+        - **Rectificar**: avisar al grup que era falsa i, si pots, esborrar-la.
+        - La pròxima vegada, **validar** abans de compartir: mirar la font i contrastar-la en altres fonts fiables.
+
+        Ser responsable també vol dir estar disposat a corregir-se.
+
+### E. Arxivar la informació
+
+!!! example "Repàs 2.18 ★ Quin mètode d'arxiu és?"
+    Mètodes: **jeràrquic**, **etiquetatge**, **base de dades**.
+
+    1. Les fotos d'Instagram amb #vacances i #amics.
+    2. La carpeta «4t ESO» amb subcarpetes «Matemàtiques», «Llengua»...
+    3. El catàleg d'una biblioteca on cada llibre té autor, gènere i any, i pots fer consultes.
+
+    ??? success "Solució"
+        1. Etiquetatge. 2. Jeràrquic. 3. Base de dades.
+
+!!! example "Repàs 2.19 ★ Avantatge de cada mètode"
+    Relaciona cada mètode amb el seu avantatge principal.
+
+    | Mètode | Avantatge |
+    | --- | --- |
+    | 1. Jeràrquic | a) Una mateixa cosa pot tenir moltes paraules per trobar-la. |
+    | 2. Etiquetatge | b) Permet cerques complexes amb moltíssimes dades. |
+    | 3. Base de dades | c) És intuïtiu i visual, com les carpetes de l'ordinador. |
+
+    ??? success "Solució"
+        1-c, 2-a, 3-b.
+
+!!! example "Repàs 2.20 ★ Quina eina d'arxiu?"
+    Eines: **núvol** (Google Drive, Dropbox, OneDrive), **gestor de referències** (Zotero, Mendeley), **CMS** (WordPress, Google Sites).
+
+    1. Vols fer un blog de ressenyes de pel·lícules ordenades per categories.
+    2. Vols treballar amb el teu grup en el mateix document alhora.
+    3. Vols que l'ordinador et faci les cites dels llibres que has llegit per al treball.
+
+    ??? success "Solució"
+        1. CMS. 2. Núvol. 3. Gestor de referències.
+
+!!! example "Repàs 2.21 ★★ Quina mesura de seguretat és?"
+    Mesures: **còpia de seguretat**, **xifratge**, **control d'accés**, **actualitzacions**, **formació**.
+
+    1. Encara que algú et robi l'USB, no podrà llegir els arxius sense la clau.
+    2. Guardes una còpia del treball al núvol per si el portàtil s'espatlla.
+    3. Al document del grup, els companys poden editar, però les famílies només el poden veure.
+    4. Instal·les el pedaç de seguretat que ha publicat el sistema operatiu.
+    5. A classe feis un taller per aprendre a reconèixer correus falsos.
+
+    ??? success "Solució"
+        1. Xifratge. 2. Còpia de seguretat. 3. Control d'accés. 4. Actualitzacions. 5. Formació.
+
+!!! example "Repàs 2.22 ★★ Posa els permisos"
+    El vostre grup fa un treball en un document compartit al núvol. Quin permís (**cap**, **veure** o **editar**) donaries a cadascú?
+
+    1. Els quatre membres del grup.
+    2. El professor, que només l'ha de corregir al final.
+    3. Una persona desconeguda que ha demanat accés.
+
+    ??? success "Solució"
+        1. **Editar**. 2. **Veure** (o comentar, si l'eina ho permet). 3. **Cap**: no es dona accés a desconeguts.
+
+        Idea clau: cada persona ha de tenir **només el permís que necessita**.
+
+!!! example "Repàs 2.23 ★ Vertader o fals"
+    1. Pots arxivar i compartir les fotos dels companys sense demanar-los permís.
+    2. Si fas servir material d'una altra persona, has de citar-ne l'autoria.
+    3. Un format d'arxiu d'avui podria no obrir-se d'aquí a molts d'anys.
+    4. La privacitat no té res a veure amb arxivar informació.
+
+    ??? success "Solució"
+        1. **Fals**: cal el seu consentiment. 2. **Vertader**. 3. **Vertader** (obsolescència). 4. **Fals**: arxivar dades privades sense permís pot tenir conseqüències legals i ètiques.
+
+!!! example "Repàs 2.24 ★★ Completa les frases"
+    Paraules: **contrastar**, **etiquetes**, **site:**, **còpia de seguretat**, **biaix**.
+
+    1. Per cercar només a la web de l'institut, faig servir l'operador ____.
+    2. Si diverses fonts fiables diuen el mateix, he pogut ____ la informació.
+    3. Una informació amb ____ s'inclina cap a una opinió o un interès.
+    4. Les ____ permeten que una foto es trobi amb diverses paraules.
+    5. Si perd el mòbil, puc recuperar les fotos gràcies a la ____.
+
+    ??? success "Solució"
+        1. `site:` 2. contrastar. 3. biaix. 4. etiquetes. 5. còpia de seguretat.
+
+!!! example "Repàs 2.25 ★★★ Pla per preparar la festa"
+    Organitzes la festa d'aniversari d'un amic. Escriu un pla curt amb **una frase per a cada una de les cinc tasques** de la unitat: cercar, administrar, gestionar, seleccionar i arxivar. Cada frase ha de dir **què faràs** i **amb quina eina o tècnica**.
+
+    ??? success "Solució (exemple)"
+        1. **Cercar**: cercaré `"pastís de xocolata sense forn"` amb cometes per trobar receptes exactes.
+        2. **Administrar**: guardaré les idees en una carpeta «Festa» amb subcarpetes «Menjar», «Música» i «Decoració».
+        3. **Gestionar**: llegiré bé les receptes i faré la llista de la compra.
+        4. **Seleccionar**: triaré la recepta d'una web fiable i recent, i descartaré la que no diu quantitats.
+        5. **Arxivar**: després de la festa, guardaré fotos i notes al núvol amb l'etiqueta «aniversari», i no compartiré fotos dels convidats sense permís.
+
+        És correcte qualsevol pla que tengui les cinc tasques en ordre i una eina o tècnica a cada una.
+
 ---
 
 !!! quote "Font"
-    Unitat traduïda i adaptada de [«Tema 2. Gestión de la información»](https://lopegonzalez.es/eso-y-bachillerato/digitalizacion-4o-eso/tema-2-gestion-de-la-informacion/), de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis: traducció al català, adaptació al currículum de les Illes Balears i reorganització del format. L'exemple de la Còrdova musulmana s'ha substituït per la Mallorca musulmana; s'han afegit avisos sobre els operadors de Google que ja no funcionen, sobre la desaparició del PageRank públic i d'Alexa i sobre les contrasenyes d'exemple. Els vídeos són en castellà.
+    Unitat traduïda i adaptada de [«Tema 2. Gestión de la información»](https://lopegonzalez.es/eso-y-bachillerato/digitalizacion-4o-eso/tema-2-gestion-de-la-informacion/), de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis: traducció al català, adaptació al currículum de les Illes Balears i reorganització del format. L'exemple de la Còrdova musulmana s'ha substituït per la Mallorca musulmana; s'han afegit avisos sobre els operadors de Google que ja no funcionen, sobre la desaparició del PageRank públic i d'Alexa i sobre les contrasenyes d'exemple. Els vídeos són en castellà. El resum «En poques paraules», el vocabulari, l'esquema de les cinc tasques (SVG propi, CC BY-NC-SA 4.0) i els exercicis de repàs (2.6) són d'elaboració pròpia.

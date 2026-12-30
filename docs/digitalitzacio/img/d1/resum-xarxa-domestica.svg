@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="Esquema d&#x27;una xarxa domèstica. El proveïdor d&#x27;internet arriba a casa amb fibra òptica fins a l&#x27;encaminador. De l&#x27;encaminador surten cables de parell trenat amb connector RJ45 cap a un ordinador i cap a un commutador, que dona més connexions per cable a una consola i a un televisor. L&#x27;encaminador també fa una xarxa wifi per al mòbil i la tauleta, i el mòbil es connecta per Bluetooth als auriculars.">
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#64748b"/></marker></defs>
+<rect width="720" height="330" rx="16" fill="#f8fafc"/>
+<text x="360.0" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Com arriba internet als dispositius de casa</text>
+<rect x="20" y="120" width="130" height="90" rx="12" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="85.0" y="150" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#475569" text-anchor="middle">Proveïdor</text>
+<text x="85.0" y="176" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">d&#x27;internet</text>
+<text x="85.0" y="195" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">(fora de casa)</text>
+<line x1="152" y1="165" x2="226" y2="165" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<text x="189" y="152" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">fibra</text>
+<text x="189" y="186" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">òptica</text>
+<rect x="230" y="110" width="150" height="110" rx="12" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="305.0" y="140" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f766e" text-anchor="middle">Encaminador</text>
+<text x="305.0" y="166" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">(router)</text>
+<text x="305.0" y="185" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">reparteix els</text>
+<text x="305.0" y="204" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">paquets</text>
+<line x1="382" y1="140" x2="470" y2="80" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="474" y="52" width="110" height="56" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="529.0" y="86" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">Ordinador</text>
+<line x1="382" y1="190" x2="470" y2="240" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<text x="430" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">cable RJ45</text>
+<rect x="474" y="214" width="110" height="56" rx="12" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="529.0" y="248" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#6d28d9" text-anchor="middle">Commutador</text>
+<text x="530" y="288" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">més «endolls» de xarxa</text>
+<line x1="586" y1="230" x2="620" y2="214" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<line x1="586" y1="254" x2="620" y2="270" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="622" y="192" width="82" height="40" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="663.0" y="217" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8" text-anchor="middle">Consola</text>
+<rect x="622" y="252" width="82" height="40" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="663.0" y="277" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8" text-anchor="middle">Televisor</text>
+<rect x="40" y="244" width="180" height="66" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="130.0" y="270" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#15803d" text-anchor="middle">Mòbil i tauleta</text>
+<text x="130.0" y="296" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#1e293b" text-anchor="middle">i, per Bluetooth, auriculars</text>
+<line x1="262" y1="222" x2="224" y2="256" stroke="#64748b" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#fl)"/>
+<text x="262" y="258" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f766e" text-anchor="start">wifi</text>
+</svg>
