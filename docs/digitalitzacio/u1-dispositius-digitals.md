@@ -25,8 +25,6 @@ La CPU (de l'anglès *Central Processing Unit*) és el cervell de l'ordinador. �
 !!! example "Exemple"
     Quan jugues a un videojoc de futbol a la consola o a l'ordinador, cada passada, cada gol i cada moviment dels jugadors els processa la CPU. És el cervell que decideix ràpidament què ha de passar a continuació en el joc.
 
-![Captura d'un videojoc de futbol](img/d1/videojoc-futbol.jpg){ width="480" }
-
 #### Memòria RAM
 
 La RAM (de l'anglès *Random Access Memory*, memòria d'accés aleatori) és com la nostra memòria a curt termini. Aquí es guarden les dades que l'ordinador està utilitzant en aquell moment. És una memòria volàtil: quan apagues l'ordinador, tot el que hi havia a la RAM desapareix. Com més gran i ràpida sigui, millor funcionarà l'ordinador. La seva velocitat es mesura en **MHz** (megahertzs) i la seva capacitat en **GB** (gigabytes).
@@ -69,8 +67,6 @@ S'encarrega de convertir les dades en les imatges i els vídeos que veus a la pa
 
 !!! example "Exemple"
     Si t'agraden els videojocs amb gràfics realistes, com *Assassin's Creed* o *Red Dead Redemption*, has de saber que aquests gràfics tan detallats són possibles gràcies a la potència de les targetes gràfiques avançades.
-
-![Imatge del videojoc Assassin's Creed](img/d1/assassins-creed.jpg){ width="480" }
 
 :material-movie-open: Aquí tens un vídeo molt complet on s'explica de manera senzilla com funciona cadascun dels elements principals d'un ordinador:
 
@@ -565,4 +561,4 @@ Com en tots els àmbits de la vida, hem de ser crítics i equilibrats en l'ús q
 ---
 
 !!! quote "Font"
-    Unitat traduïda i adaptada de [«Tema 1. Dispositivos digitales, sistemas operativos y de comunicación»](https://lopegonzalez.es/eso-y-bachillerato/digitalizacion-4o-eso/tema-1-dispositivos-digitales-sistemas-operativos-y-de-comunicacion/), de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis: traducció al català, adaptació al currículum de les Illes Balears, reorganització del format, taula SSD/HDD refeta en català, supressió de les recomanacions de compra i de la referència al sistema operatiu educatiu andalús. Alguns esquemes conserven textos en castellà i els vídeos són en castellà.
+    Unitat traduïda i adaptada de [«Tema 1. Dispositivos digitales, sistemas operativos y de comunicación»](https://lopegonzalez.es/eso-y-bachillerato/digitalizacion-4o-eso/tema-1-dispositivos-digitales-sistemas-operativos-y-de-comunicacion/), de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis: traducció al català, adaptació al currículum de les Illes Balears, reorganització del format, taula SSD/HDD refeta en català, supressió de les recomanacions de compra, de la referència al sistema operatiu educatiu andalús i de dues captures de videojocs comercials. Alguns esquemes conserven textos en castellà i els vídeos són en castellà.

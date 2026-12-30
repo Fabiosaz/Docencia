@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Sis esdeveniments que una aplicació mòbil pot detectar, cadascun amb la resposta que hi podria programar el desenvolupador: tocar, obre un element; tocar dues vegades, amplia una foto; mantenir premut, mostra un menú; lliscar, passa a la pàgina següent; pessigar, allunya o acosta un mapa; girar el mòbil, posa el vídeo en horitzontal.">
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#64748b"/></marker></defs>
+<rect width="720" height="300" rx="16" fill="#f8fafc"/>
+<text x="360.0" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Esdeveniment → resposta: sis gestos que una aplicació pot detectar</text>
+<rect x="24" y="56" width="216" height="104" rx="12" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="46" y="72" width="44" height="72" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<circle cx="68" cy="108" r="7" fill="#0f766e"/>
+<text x="164" y="100" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f766e" text-anchor="middle">Tocar</text>
+<text x="164" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">→ obre un element</text>
+<rect x="256" y="56" width="216" height="104" rx="12" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="278" y="72" width="44" height="72" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<circle cx="300" cy="108" r="7" fill="#0f766e"/><circle cx="300" cy="108" r="13" fill="none" stroke="#0f766e" stroke-width="2"/>
+<text x="396" y="100" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f766e" text-anchor="middle">Tocar dues vegades</text>
+<text x="396" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">→ amplia la foto</text>
+<rect x="488" y="56" width="216" height="104" rx="12" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="510" y="72" width="44" height="72" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<circle cx="532" cy="108" r="9" fill="#0f766e"/><path d="M517 126 h30" stroke="#0f766e" stroke-width="3" stroke-dasharray="3 3"/>
+<text x="628" y="100" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f766e" text-anchor="middle">Mantenir premut</text>
+<text x="628" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">→ mostra un menú</text>
+<rect x="24" y="174" width="216" height="104" rx="12" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="46" y="190" width="44" height="72" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<path d="M80 226 H58" stroke="#0f766e" stroke-width="3" marker-end="url(#fl)"/>
+<text x="164" y="218" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f766e" text-anchor="middle">Lliscar</text>
+<text x="164" y="242" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">→ pàgina següent</text>
+<rect x="256" y="174" width="216" height="104" rx="12" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="278" y="190" width="44" height="72" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<path d="M296 222 L286 212" stroke="#0f766e" stroke-width="3" marker-end="url(#fl)"/><path d="M304 230 L314 240" stroke="#0f766e" stroke-width="3" marker-end="url(#fl)"/>
+<text x="396" y="218" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f766e" text-anchor="middle">Pessigar</text>
+<text x="396" y="242" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">→ acosta o allunya</text>
+<rect x="488" y="174" width="216" height="104" rx="12" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="510" y="190" width="44" height="72" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<path d="M522 212 a14 14 0 1 1 -2 24" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#fl)"/>
+<text x="628" y="218" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f766e" text-anchor="middle">Girar el mòbil</text>
+<text x="628" y="242" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">→ vídeo horitzontal</text>
+</svg>

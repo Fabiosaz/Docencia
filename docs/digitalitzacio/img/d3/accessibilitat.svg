@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" role="img" aria-label="Quatre funcions d&#x27;accessibilitat d&#x27;una aplicació mòbil: control per veu, per exemple dir obre el calendari; lectura de la pantalla en veu alta, de text a veu; bon contrast de color entre el text i el fons; i text que es pot fer més gran. Serveixen a persones amb discapacitats visuals, auditives, motrius o cognitives i, sovint, a tothom.">
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#64748b"/></marker></defs>
+<rect width="720" height="290" rx="16" fill="#f8fafc"/>
+<text x="360.0" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Una aplicació accessible la pot fer servir tothom</text>
+<rect x="20" y="62" width="160" height="140" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="100.0" y="104" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1d4ed8" text-anchor="middle">Control per veu</text>
+<text x="100.0" y="130" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">«Obre el calendari»</text>
+<text x="100.0" y="149" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">sense tocar la pantalla</text>
+<rect x="192" y="62" width="160" height="140" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="272.0" y="104" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#15803d" text-anchor="middle">Text a veu</text>
+<text x="272.0" y="130" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">El mòbil llegeix</text>
+<text x="272.0" y="149" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">la pantalla en veu alta</text>
+<rect x="364" y="62" width="160" height="140" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="444.0" y="104" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#b45309" text-anchor="middle">Bon contrast</text>
+<text x="444.0" y="130" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">Text fosc sobre fons</text>
+<text x="444.0" y="149" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">clar (o a l&#x27;inrevés)</text>
+<rect x="536" y="62" width="160" height="140" rx="12" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="616.0" y="104" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#be185d" text-anchor="middle">Text més gran</text>
+<text x="616.0" y="130" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">Les lletres es poden</text>
+<text x="616.0" y="149" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">fer més grans</text>
+<rect x="20" y="218" width="330" height="50" rx="10" fill="#1e293b"/>
+<text x="185" y="249" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Contrast bo: es llegeix bé</text>
+<rect x="370" y="218" width="330" height="50" rx="10" fill="#e2e8f0"/>
+<text x="535" y="249" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#c7cdd6" text-anchor="middle">Contrast dolent: costa llegir</text>
+</svg>

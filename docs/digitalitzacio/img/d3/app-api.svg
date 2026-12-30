@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-label="Una aplicació del temps o de mapes no té les dades dins: 1 l&#x27;aplicació demana les dades a un servei en línia, una API, per exemple el de l&#x27;AEMET o un servei de mapes; 2 el servei respon amb dades en format JSON, com temperatura 18 graus i cel ennuvolat; 3 l&#x27;aplicació només les mostra de manera atractiva a la pantalla.">
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#64748b"/></marker></defs>
+<rect width="720" height="280" rx="16" fill="#f8fafc"/>
+<text x="360.0" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Una aplicació connectada demana les dades a una API</text>
+<rect x="40" y="70" width="100" height="180" rx="14" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<rect x="48" y="86" width="84" height="146" rx="4" fill="#f1f5f9"/>
+<rect x="78.0" y="76" width="24" height="4" rx="2" fill="#94a3b8"/>
+<text x="90" y="140" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">18 °C</text>
+<text x="90" y="164" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#1e293b" text-anchor="middle">ennuvolat</text>
+<text x="90" y="270" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">Aplicació</text>
+<line x1="150" y1="120" x2="440" y2="120" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<text x="295" y="108" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8" text-anchor="middle">1. Petició: «Quin temps fa a Palma?»</text>
+<line x1="440" y1="196" x2="150" y2="196" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="190" y="208" width="210" height="34" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="295" y="230" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#1e293b" text-anchor="middle">{"temp": 18, "cel": "ennuvolat"}</text>
+<text x="295" y="184" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#b45309" text-anchor="middle">2. Resposta amb dades (JSON)</text>
+<rect x="446" y="84" width="250" height="136" rx="12" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="571.0" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#6d28d9" text-anchor="middle">Servei en línia (API)</text>
+<text x="571.0" y="140" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">p. ex. el de l&#x27;AEMET</text>
+<text x="571.0" y="159" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">o un servei de mapes</text>
+<text x="571.0" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">té les dades al dia</text>
+<text x="360" y="268" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" text-anchor="middle">3. L&#x27;aplicació no inventa res: mostra les dades que rep.</text>
+</svg>

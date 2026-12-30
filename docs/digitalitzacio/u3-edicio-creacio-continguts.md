@@ -215,9 +215,10 @@ Crear una interfície d'usuari intuïtiva i atractiva és fonamental en les apli
 
 Les aplicacions mòbils són interactives per naturalesa. Aprendre a gestionar esdeveniments, com tocar la pantalla, lliscar el dit o fer gestos, és fonamental. Cal entendre els sistemes d'esdeveniments d'Android i iOS i saber programar les respostes per aconseguir una experiència d'usuari fluida.
 
-<video class="animacio" autoplay loop muted playsinline width="420" aria-label="Animació de diversos gestos tàctils sobre la pantalla d'un mòbil">
-  <source src="../img/d3/gestos.mp4" type="video/mp4">
-</video>
+<figure markdown="span">
+  ![Sis esdeveniments que una aplicació mòbil pot detectar, cadascun amb una resposta: tocar obre un element; tocar dues vegades amplia una foto; mantenir premut mostra un menú; lliscar passa a la pàgina següent; pessigar acosta o allunya; girar el mòbil posa el vídeo en horitzontal](img/d3/gestos.svg){ width="720" }
+  <figcaption>Cada gest és un esdeveniment, i el programa hi té preparada una resposta.</figcaption>
+</figure>
 
 Bàsicament, un **esdeveniment** és qualsevol acció que feim sobre el dispositiu: prémer un botó, tocar la pantalla, parlar-li, inclinar-lo, donar-li més llum, girar-lo, orientar-lo…
 
@@ -237,9 +238,10 @@ Sovint, les aplicacions mòbils han de guardar dades, ja sigui temporalment en l
 
 Les aplicacions mòbils sovint consumeixen dades d'internet. Això implica fer peticions a **API web** (serveis externs als quals ens connectam per obtenir dades), gestionar-ne les respostes i processar dades en formats com JSON.
 
-<video class="animacio" autoplay loop muted playsinline width="420" aria-label="Animació d'una aplicació de mapes que mostra una ruta en temps real">
-  <source src="../img/d3/gps.mp4" type="video/mp4">
-</video>
+<figure markdown="span">
+  ![Una aplicació del temps demana les dades a un servei en línia (API), per exemple el de l'AEMET o un de mapes; el servei respon amb dades en format JSON, com temperatura 18 graus i cel ennuvolat, i l'aplicació les mostra a la pantalla](img/d3/app-api.svg){ width="720" }
+  <figcaption>L'aplicació demana, l'API respon amb dades i l'aplicació només les presenta.</figcaption>
+</figure>
 
 Pensa en una aplicació que mostra el temps que farà. D'on treu la informació meteorològica de cada ciutat? Està connectada en temps real a un servei en línia de l'AEMET (Agència Estatal de Meteorologia), que li proporciona les dades perquè l'aplicació només les hagi de presentar a l'usuari d'una manera atractiva.
 
@@ -289,9 +291,10 @@ La interacció entre l'usuari i l'aplicació ha de ser intuïtiva. Els gestos t�
 
 Un aspecte sovint oblidat però important del disseny UI/UX és l'accessibilitat: aconseguir que l'aplicació la puguin utilitzar persones amb capacitats diverses, incloses les que tenen discapacitats visuals, auditives, motrius o cognitives.
 
-<video class="animacio" autoplay loop muted playsinline width="420" aria-label="Animació d'una aplicació mòbil controlada per veu">
-  <source src="../img/d3/accessibilitat.mp4" type="video/mp4">
-</video>
+<figure markdown="span">
+  ![Quatre funcions d'accessibilitat d'una aplicació mòbil: control per veu, lectura de la pantalla en veu alta, bon contrast entre el text i el fons, i text que es pot fer més gran; a baix, un exemple de contrast bo i un de contrast dolent](img/d3/accessibilitat.svg){ width="720" }
+  <figcaption>Quatre funcions d'accessibilitat. Ajuden les persones amb discapacitat i, sovint, tothom.</figcaption>
+</figure>
 
 Això implica funcions com un contrast de color adequat, opcions de conversió de text a veu i la possibilitat de navegar per l'aplicació amb assistents de veu o altres controls d'accessibilitat.
 
@@ -304,10 +307,6 @@ Les aplicacions mòbils s'han de dissenyar perquè s'adaptin a moltes mides i or
 ## 3.4. Desenvolupament bàsic d'aplicacions web
 
 Des dels primers dies del web als laboratoris del CERN, quan **Tim Berners-Lee** va idear una manera d'interconnectar la informació mitjançant l'hipertext, fins a l'univers digital dinàmic en què ens movem avui, el web ha estat testimoni i protagonista de revolucions silencioses i explosives.
-
-![Tim Berners-Lee davant d'un ordinador als laboratoris del CERN](img/d3/berners-lee.jpg){ width="400" }
-
-*Tim Berners-Lee als laboratoris del CERN.*
 
 Però què fa el web tan important avui dia? La resposta no és només la seva capacitat per emmagatzemar i transmetre informació, sinó com ha redefinit les relacions humanes, el comerç, l'educació i fins i tot la nostra percepció de la realitat. Amb exemples actuals, com l'impacte de les xarxes socials en la política i la societat o l'aparició de l'economia col·laborativa, veiem que el web no és un simple canal d'informació, sinó un espai d'interacció humana sense precedents.
 
@@ -606,4 +605,4 @@ Aquestes eines són fonamentals per desenvolupar aplicacions que no només entre
 ---
 
 !!! quote "Font"
-    Unitat traduïda i adaptada de [«Tema 3. Edición y creación de contenido»](https://lopegonzalez.es/eso-y-bachillerato/digitalizacion-4o-eso/tema-3-edicion-y-creacion-de-contenido/), de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis: traducció al català (també del codi d'exemple), adaptació al currículum de les Illes Balears, reorganització del format, animacions convertides a vídeo i actualització de la informació sobre Meta Quest. Les pràctiques guiades enllaçades i els vídeos són en castellà.
+    Unitat traduïda i adaptada de [«Tema 3. Edición y creación de contenido»](https://lopegonzalez.es/eso-y-bachillerato/digitalizacion-4o-eso/tema-3-edicion-y-creacion-de-contenido/), de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis: traducció al català (també del codi d'exemple), adaptació al currículum de les Illes Balears, reorganització del format, animacions substituïdes per esquemes SVG propis (gestos, aplicació connectada a una API i accessibilitat), supressió de la fotografia de Tim Berners-Lee i actualització de la informació sobre Meta Quest. Les pràctiques guiades enllaçades i els vídeos són en castellà.
