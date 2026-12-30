@@ -47,7 +47,10 @@ El **compressor** agafa aire de l'atmosfera i el comprimeix en un **dipòsit** o
 
 Els **cilindres** són els actuadors més habituals. Tenen un **èmbol** que llisca dins un tub i una **tija** que surt a l'exterior.
 
-![Símbols de cilindres i vàlvules](img/u5-simbols.svg)
+<figure markdown="span">
+  ![Símbols d'un cilindre de simple efecte amb molla, un cilindre de doble efecte, una vàlvula 3/2 normalment tancada i una vàlvula 5/2, totes dues amb polsador i molla i amb les vies numerades](img/u5-simbols.svg){ width="780" }
+  <figcaption>Símbols dels cilindres i de les vàlvules distribuïdores més habituals. Esquema propi.</figcaption>
+</figure>
 
 - **Cilindre de simple efecte**: l'aire entra per un sol costat i empeny l'èmbol cap a fora (**avanç**). La tornada (**retrocés**) la fa una **molla** interior quan s'allibera l'aire. Gasta menys aire, però la carrera és curta i la molla resta força.
 - **Cilindre de doble efecte**: té dues entrades. L'aire fa avançar l'èmbol per un costat i retrocedir-lo per l'altre. Pot fer força en tots dos sentits i tenir carreres més llargues.
@@ -136,13 +139,21 @@ Als costats del símbol es dibuixa com s'acciona la vàlvula i com torna a la po
 | **Selectora** (funció **OR**) | Té dues entrades i una sortida: hi surt aire si n'arriba per **qualsevol** de les entrades |
 | **De simultaneïtat** (funció **AND**) | Només hi surt aire si n'arriba per **totes dues** entrades alhora |
 
+<figure markdown="span">
+  ![Símbols de cinc vàlvules: antiretorn (una bola contra un seient en forma de V), reguladora de cabal (dues corbes que estrenyen el pas, travessades per una fletxa), reguladora unidireccional (una reguladora i un antiretorn en paral·lel dins un requadre), selectora i de simultaneïtat (un requadre amb dues entrades, X i Y, als costats i una sortida, A, a dalt)](img/u5-simbols-valvules.svg){ width="800" }
+  <figcaption>Símbols de les vàlvules antiretorn, reguladores, selectora i de simultaneïtat. Esquema propi.</figcaption>
+</figure>
+
 Fixa't que les vàlvules selectora i de simultaneïtat fan les mateixes funcions que les portes OR i AND de la unitat 4. Els circuits pneumàtics també poden prendre decisions lògiques.
 
 ## 5.4. Circuits bàsics
 
 ### 5.4.1. Control directe d'un cilindre de simple efecte
 
-![Control directe d'un cilindre de simple efecte](img/u5-circuit-simple.svg){ width="300" }
+<figure markdown="span">
+  ![Esquema: una vàlvula 3/2 normalment tancada amb polsador i molla alimenta per la via 2 un cilindre de simple efecte; la via 1 ve de la font d'aire i la via 3 és l'escapament](img/u5-circuit-simple.svg){ width="340" }
+  <figcaption>Control directe d'un cilindre de simple efecte. Esquema propi.</figcaption>
+</figure>
 
 - **En repòs**, la vàlvula 3/2 NT està en la posició de la dreta: l'entrada 1 està tancada i el cilindre està connectat a l'escapament (2 → 3). La molla manté la tija a dins.
 - **En prémer el polsador**, la vàlvula passa a la posició de l'esquerra: l'aire va de 1 a 2 i la tija **avança**.
@@ -150,7 +161,10 @@ Fixa't que les vàlvules selectora i de simultaneïtat fan les mateixes funcions
 
 ### 5.4.2. Control directe d'un cilindre de doble efecte
 
-![Control directe d'un cilindre de doble efecte amb una vàlvula 5/2](img/u5-circuit-doble.svg){ width="320" }
+<figure markdown="span">
+  ![Esquema: una vàlvula 5/2 amb polsador i molla alimenta un cilindre de doble efecte; la via 4 va al costat de l'èmbol i la via 2, al costat de la tija; la 1 és l'alimentació i la 3 i la 5 són escapaments](img/u5-circuit-doble.svg){ width="360" }
+  <figcaption>Control directe d'un cilindre de doble efecte amb una vàlvula 5/2. Esquema propi.</figcaption>
+</figure>
 
 - **En repòs**, l'aire va de 1 a 2 i entra pel costat de la tija: el cilindre es manté **retrocedit**. El costat de l'èmbol és connectat a l'escapament (4 → 5).
 - **En prémer el polsador**, l'aire va de 1 a 4 i entra pel costat de l'èmbol: la tija **avança**. L'aire de l'altre costat surt per 2 → 3.
@@ -276,4 +290,4 @@ Els circuits pneumàtics es dissenyen i es proven amb simuladors abans de muntar
 ---
 
 !!! quote "Font"
-    Unitat de creació pròpia. L'Aula de Martín té una unitat equivalent («Neumática básica»), amb una presentació, apunts i una relació d'exercicis resolts a Google Drive que no s'han pogut consultar en preparar aquesta versió; se n'ha recollit l'enllaç a l'activitat interactiva d'EducaMadrid. Símbols i esquemes simplificats elaborats amb Matplotlib.
+    Unitat de creació pròpia. L'Aula de Martín té una unitat equivalent («Neumática básica»), amb una presentació, apunts i una relació d'exercicis resolts a Google Drive que no s'han pogut consultar en preparar aquesta versió; se n'ha recollit l'enllaç a l'activitat interactiva d'EducaMadrid. Símbols i esquemes simplificats de creació pròpia en SVG, inspirats en la simbologia habitual de cilindres i vàlvules (no reprodueixen cap norma literalment). Llicència del text i dels esquemes: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca).
