@@ -71,9 +71,9 @@ Les **portes lògiques** són els circuits digitals més senzills. Reben un o m�
 
 | Porta | Símbol | Expressió | Regla |
 | --- | --- | --- | --- |
-| **NOT** (negació) | ![NOT](img/u4-porta-not.svg){ width="120" } | S = Ā | La sortida és la **contrària** de l'entrada |
-| **AND** (producte, «i») | ![AND](img/u4-porta-and.svg){ width="120" } | S = A · B | Val 1 **només si totes** les entrades valen 1 |
-| **OR** (suma, «o») | ![OR](img/u4-porta-or.svg){ width="120" } | S = A + B | Val 1 **si almanco una** entrada val 1 |
+| **NOT** (negació) | ![Símbol de la porta NOT: triangle amb un cercle a la sortida](img/u4-porta-not.svg){ width="130" } | S = Ā | La sortida és la **contrària** de l'entrada |
+| **AND** (producte, «i») | ![Símbol de la porta AND: forma de D amb dues entrades](img/u4-porta-and.svg){ width="130" } | S = A · B | Val 1 **només si totes** les entrades valen 1 |
+| **OR** (suma, «o») | ![Símbol de la porta OR: forma corbada i punxeguda amb dues entrades](img/u4-porta-or.svg){ width="130" } | S = A + B | Val 1 **si almanco una** entrada val 1 |
 
 Taules de veritat de les portes AND i OR:
 
@@ -93,9 +93,9 @@ Una manera d'entendre-les és amb interruptors: una porta **AND** és com dos in
 
 | Porta | Símbol | Expressió | Regla |
 | --- | --- | --- | --- |
-| **NAND** | ![NAND](img/u4-porta-nand.svg){ width="120" } | S = (A · B)‾ | AND negada: val 0 només si totes les entrades valen 1 |
-| **NOR** | ![NOR](img/u4-porta-nor.svg){ width="120" } | S = (A + B)‾ | OR negada: val 1 només si totes les entrades valen 0 |
-| **XOR** (o exclusiva) | ![XOR](img/u4-porta-xor.svg){ width="120" } | S = A ⊕ B | Val 1 si les entrades són **diferents** |
+| **NAND** | ![Símbol de la porta NAND: com la AND, amb un cercle a la sortida](img/u4-porta-nand.svg){ width="130" } | S = (A · B)‾ | AND negada: val 0 només si totes les entrades valen 1 |
+| **NOR** | ![Símbol de la porta NOR: com la OR, amb un cercle a la sortida](img/u4-porta-nor.svg){ width="130" } | S = (A + B)‾ | OR negada: val 1 només si totes les entrades valen 0 |
+| **XOR** (o exclusiva) | ![Símbol de la porta XOR: com la OR, amb una segona corba a les entrades](img/u4-porta-xor.svg){ width="130" } | S = A ⊕ B | Val 1 si les entrades són **diferents** |
 
 | A | B | NAND | NOR | XOR |
 | --- | --- | --- | --- | --- |
@@ -109,7 +109,10 @@ Les portes **NAND** i **NOR** es diuen **universals**, perquè combinant només 
 !!! example "Exercici 4.2. Interpretar un circuit"
     Escriu l'expressió i la taula de veritat d'aquest circuit:
 
-    ![Circuit lògic](img/u4-circuit-exemple.svg){ width="360" }
+    <figure markdown="span">
+      ![Circuit amb una porta AND que rep A i B i una porta NOT que rep C; les dues sortides van a una porta OR que dona S](img/u4-circuit-exemple.svg){ width="360" }
+      <figcaption>Circuit de l'exercici 4.2. Esquema propi.</figcaption>
+    </figure>
 
     ??? success "Solució"
         La porta AND fa A · B; la porta NOT, C̄; la porta OR les suma: **S = A · B + C̄**.
@@ -197,7 +200,10 @@ El mapa és una taula amb una casella per a cada combinació de les entrades. Le
 
 Exemple: una funció de tres variables val 1 en les combinacions 001, 011, 101, 110 i 111.
 
-![Mapa de Karnaugh](img/u4-karnaugh.svg){ width="300" }
+<figure markdown="span">
+  ![Mapa de Karnaugh de tres variables amb les columnes AB en l'ordre 00, 01, 11, 10 i les files C = 0 i C = 1. Hi ha uns a tota la fila C = 1 i a la casella AB = 11, C = 0. Un grup blau envolta la fila C = 1 i un grup verd, la columna AB = 11](img/u4-karnaugh.svg){ width="390" }
+  <figcaption>Els dos grups de l'exemple: la fila C = 1 (blau) i la columna AB = 11 (verd). Esquema propi.</figcaption>
+</figure>
 
 - **Grup blau** (la fila C = 1 sencera): A i B canvien, C sempre val 1 → **C**.
 - **Grup verd** (la columna AB = 11): A i B valen sempre 1, C canvia → **A · B**.
@@ -283,4 +289,4 @@ Per comprovar els circuits sense muntar-los, pots fer servir aquests simuladors 
 ---
 
 !!! quote "Font"
-    Unitat de creació pròpia. L'Aula de Martín té una unitat equivalent («UD3. Electrónica digital»), amb una presentació, activitats i exercicis a Google Drive que no s'han pogut consultar en preparar aquesta versió. Esquemes i mapa de Karnaugh elaborats amb [Schemdraw](https://schemdraw.readthedocs.io/).
+    Unitat de creació pròpia. L'Aula de Martín té una unitat equivalent («UD3. Electrónica digital»), amb una presentació, activitats i exercicis a Google Drive que no s'han pogut consultar en preparar aquesta versió. Portes i circuits dibuixats amb [Schemdraw](https://schemdraw.readthedocs.io/) i mapa de Karnaugh en SVG; tots els esquemes són de creació pròpia. Llicència del text i dels esquemes: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca).
