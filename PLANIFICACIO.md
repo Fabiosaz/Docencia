@@ -344,6 +344,11 @@ Feina d'una tasca programada diferent de la de continguts (dies senars). No toca
   - Els resultats **no s'han escrit a mà**: `eines/visualitzador_join.py` carrega `docs/ptd2/fitxers/institut_sqlite.sql` a SQLite, executa cada consulta i en registra l'origen amb els `rowid` (comprovant que coincideix amb la consulta visible); genera `javascripts/visualitzador-join-dades.js` (15 KB, només es carrega a la pàgina de l'app). Les solucions del «Prova-ho» s'han comprovat amb SQLite.
   - Targetes a l'índex d'Aplicacions, a la portada i nova secció «Aplicacions per practicar» a l'índex de PTD II (sense tocar cap unitat).
   - QA: `mkdocs build --strict` sense avisos; axe (WCAG 2.1 A/AA) sense incidències a la portada, Aplicacions, índex de PTD II i l'app nova, en clar a 1280 px i en fosc a 375 px; sense desbordament horitzontal; recorregudes les 15 combinacions pas a pas sense errors de JavaScript i amb el recompte final igual al de SQLite.
+- **2026-12-31**:
+  - *Laboratori de contrasenyes* (Digitalització U5, `aplicacions/contrasenyes.md` + `javascripts/contrasenyes.js`): analitza una contrasenya inventada (camp amagat amb botó «Mostra-la») i en dona la longitud, els tipus de caràcters, les possibilitats per lloc, les combinacions (amb `BigInt`), el temps per provar-les totes a una velocitat que es tria i que es diu que és una suposició, un nivell en 4 graons (barra + text) i els punts febles (habituals de l'exercici 5.2, curta, un sol tipus, només lletres, any, seqüències, tecles seguides, caràcters repetits). Avisa si és un dels exemples ja publicats a la unitat. Inclou el truc de la frase de la unitat (primera lletra de cada paraula + nombres i signes). No envia, no guarda (ni `localStorage`) i no consulta res extern.
+  - Comprovat amb Node: les 8 contrasenyes del repàs 5.5 surten com a la solució de la unitat; 10⁴, 10⁶ i 26⁸ coincideixen amb el repàs 5.10; la frase de l'esquema dona `EmcBm2gal8dv!`. Les solucions del «Prova-ho» s'han calculat amb el mateix codi.
+  - Targetes a l'índex d'Aplicacions i a la portada, i secció nova «Aplicacions per practicar» al final de l'índex de Digitalització (sense tocar cap unitat).
+  - QA: `mkdocs build --strict` sense avisos; axe (WCAG 2.1 A/AA) sense incidències a la portada, Aplicacions, índex de Digitalització i l'app nova, en clar a 1280 px i en fosc a 375 px; sense desbordament horitzontal ni errors de JavaScript.
 
 ### Pròximes passes (una per execució)
 
@@ -355,7 +360,8 @@ Feina d'una tasca programada diferent de la de continguts (dies senars). No toca
 | D4 | Il·lustracions SVG pròpies per a les capçaleres dels índexs de matèria | Fet (2026-12-27) |
 | D5 | Enllaçar cada app des de l'índex de la seva matèria (targeta, sense tocar el text de la unitat) | Fet (2026-12-27) |
 | D7 | App per a **PTD II** (p. ex. visualitzador de consultes SQL o de JOIN sobre una taula petita) | Fet (2026-12-29) |
-| D8 | App per a **Digitalització** (p. ex. comprovador de la força d'una contrasenya, sense enviar res) | Pendent |
+| D8 | App per a **Digitalització** (p. ex. comprovador de la força d'una contrasenya, sense enviar res) | Fet (2026-12-31) |
+| D9 | Revisió visual de conjunt: coherència de les targetes de les apps i il·lustració per a la portada d'Aplicacions amb les apps noves | Pendent |
 | D6 | Canviar l'enllaç del Passaport Europeu quan la web de l'institut passi de `/web_new/` a l'arrel del domini | Pendent (depèn del centre) |
 
 ### Decisions per revisar
@@ -374,3 +380,5 @@ Feina d'una tasca programada diferent de la de continguts (dies senars). No toca
 - **D-12. Visualitzador de JOIN amb resultats pregenerats** (com el traçador, D-8): l'alumnat no pot escriure consultes pròpies; per fer-ho caldria un SQLite en WebAssembly (~1 MB). Es mostren només algunes columnes de cada taula perquè càpiguen al mòbil.
 - **D-13. Parella professors-assignatures amb `professors` a l'esquerra**, a l'inrevés de l'exercici de la unitat, perquè amb les dades de la unitat és l'única parella on el `RIGHT JOIN` dona un resultat diferent del `JOIN` (Tecnologia no té professor). El «Prova-ho» demana escriure la versió equivalent amb `LEFT JOIN`.
 - **D-14. Sense `ORDER BY`**: les consultes són les de la unitat; l'ordre del resultat és el de SQLite i es diu a la pàgina que a MySQL pot canviar.
+- **D-15. Criteris del nivell de les contrasenyes** fets per a l'aplicació (no són d'una norma oficial): 26 + 26 + 10 + 33 possibilitats per lloc i llindars de 8, 12 i 16 caràcters. S'han triat perquè els resultats coincideixin amb les solucions del repàs 5.5 de la unitat. No hi ha diccionari: la pàgina diu que l'app no sap si és una paraula o un nom.
+- **D-16. Velocitat d'atac triable** (mil, un milió o mil milions per segon) i presentada com a suposició, en lloc d'una xifra «real», per no donar una dada que no es pot verificar amb una font de la unitat.
