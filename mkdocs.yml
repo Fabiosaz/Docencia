@@ -54,6 +54,7 @@ extra_javascript:
   - javascripts/circuits-ohm.js
   - javascripts/tracador-bucles.js
   - javascripts/visualitzador-join.js
+  - javascripts/contrasenyes.js
   - javascripts/accessibilitat.js
 
 plugins:
@@ -174,4 +175,5 @@ nav:
       - "Circuits i llei d'Ohm": aplicacions/circuits-ohm.md
       - "Traçador de bucles": aplicacions/tracador-bucles.md
       - "Visualitzador de JOIN": aplicacions/visualitzador-join.md
+      - "Laboratori de contrasenyes": aplicacions/contrasenyes.md
   - Sobre aquesta web: sobre.md

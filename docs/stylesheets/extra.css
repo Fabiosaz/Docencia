@@ -396,3 +396,31 @@ body[data-md-color-scheme="slate"] .md-typeset figure.capcalera-materia img { pa
 @media (max-width: 700px) {
   .md-typeset .app-join__cap { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Laboratori de contrasenyes */
+.md-typeset .app-contra__fila { display: flex; gap: .5rem; }
+.md-typeset .app-contra__fila .app-entrada { flex: 1 1 auto; min-width: 0; }
+.md-typeset .app-contra__mostra, .md-typeset .app-contra__usa {
+  flex: none; min-height: 2.75rem; padding: .3rem .9rem; border-radius: 12px; cursor: pointer; font: 700 .72rem var(--md-text-font-family);
+  color: var(--md-typeset-a-color); background: var(--md-default-bg-color); border: 2px solid var(--md-typeset-a-color);
+}
+.md-typeset .app-contra__mostra[aria-pressed="true"] { background: var(--md-typeset-a-color); color: var(--md-default-bg-color); }
+.md-typeset .app-contra__mostra:focus-visible, .md-typeset .app-contra__usa:focus-visible { outline: 3px solid var(--md-typeset-a-color); outline-offset: 2px; }
+.md-typeset .app-contra__ajuda { font-size: .68rem; color: var(--md-default-fg-color--light); margin: .3rem 0 0; }
+.md-typeset .app-contra__veredicte { margin: 1rem 0 .4rem; }
+.md-typeset .app-contra__veredicte p { margin: .3rem 0; font-size: .76rem; }
+.md-typeset .app-contra__barra { display: grid; grid-template-columns: repeat(4, 1fr); gap: .3rem; }
+.md-typeset .app-contra__barra span { height: .6rem; border-radius: 99px; background: var(--md-default-fg-color--lightest); }
+.md-typeset .app-contra__barra[data-nivell="0"] span:nth-child(-n+1) { background: #dc2626; }
+.md-typeset .app-contra__barra[data-nivell="1"] span:nth-child(-n+2) { background: #ea580c; }
+.md-typeset .app-contra__barra[data-nivell="2"] span:nth-child(-n+3) { background: #ca8a04; }
+.md-typeset .app-contra__barra[data-nivell="3"] span { background: #16a34a; }
+.md-typeset .app-contra__tipus { list-style: none; margin: .4rem 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.md-typeset .app-contra__tipus li { margin: 0; padding: .25rem .7rem; border-radius: 99px; font-size: .7rem; border: 1px solid var(--md-default-fg-color--lightest); background: var(--md-default-bg-color); }
+.md-typeset .app-contra__tipus li span { color: var(--md-default-fg-color--light); }
+.md-typeset .app-contra__tipus .app-contra__si { font-weight: 700; border-color: #16a34a; }
+.md-typeset .app-contra__no { color: var(--md-default-fg-color--light); }
+.md-typeset .app-contra__nota { font-size: .68rem; color: var(--md-default-fg-color--light); }
+.md-typeset .app-contra__frase-sortida { font-size: .76rem; display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+.md-typeset .app-contra__frase-sortida code { overflow-wrap: anywhere; }
+.md-typeset select.app-entrada { font-family: var(--md-text-font-family); font-size: .78rem; }
