@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Com trobar paraules clau. En un cercador escrius «receptes fàcils» i el cercador et suggereix el que la gent busca més: receptes fàcils per sopar, receptes fàcils amb pollastre, receptes fàcils per a infants. Tries les que encaixen amb el teu contingut i les fas servir al títol, al primer paràgraf, als subtítols i al text alternatiu de les imatges.">
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#64748b"/></marker></defs>
+<rect width="720" height="300" rx="16" fill="#f8fafc"/>
+<text x="360.0" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Paraules clau: escriu el que la gent cerca</text>
+<text x="24" y="70" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="start">1. Mira què suggereix el cercador</text>
+<rect x="24" y="84" width="300" height="40" rx="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="50" cy="103" r="8" fill="none" stroke="#334155" stroke-width="2.5"/><path d="M56 109 L63 116" stroke="#334155" stroke-width="2.5"/>
+<text x="74" y="109" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="start">receptes fàcils</text>
+<rect x="24" y="128" width="300" height="120" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="48" y="156" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="start">▸ receptes fàcils per sopar</text>
+<text x="48" y="182" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="start">▸ receptes fàcils amb pollastre</text>
+<text x="48" y="208" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="start">▸ receptes fàcils per a infants</text>
+<text x="48" y="234" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="start">▸ receptes fàcils sense forn</text>
+<path d="M332 170 L368 170" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<text x="376" y="70" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#15803d" text-anchor="start">2. Fes-les servir al contingut</text>
+<rect x="376" y="84" width="320" height="36" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="388" y="107" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#15803d" text-anchor="start">Títol:</text>
+<text x="504" y="107" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#1e293b" text-anchor="start">«5 receptes fàcils per sopar»</text>
+<rect x="376" y="126" width="320" height="36" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="388" y="149" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#15803d" text-anchor="start">Primer paràgraf:</text>
+<text x="504" y="149" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#1e293b" text-anchor="start">repeteix la paraula clau</text>
+<rect x="376" y="168" width="320" height="36" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="388" y="191" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#15803d" text-anchor="start">Subtítols:</text>
+<text x="504" y="191" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#1e293b" text-anchor="start">una idea per subtítol</text>
+<rect x="376" y="210" width="320" height="36" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="388" y="233" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#15803d" text-anchor="start">Text alternatiu:</text>
+<text x="504" y="233" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#1e293b" text-anchor="start">descriu bé cada imatge</text>
+<text x="360" y="282" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Exemple inventat. No omplis el text de paraules clau repetides: ha de seguir sent fàcil de llegir.</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="Tres usos de la comunicació en xarxa. Màrqueting digital: una empresa publica un producte a les xarxes, els clients hi comenten i l'empresa ajusta la campanya amb aquestes respostes. Moviment social: un grup explica una causa, la gent la comparteix i hi dona suport, i la causa arriba a més persones. Educació en xarxa: un centre penja cursos i recursos a una plataforma i l'alumnat aprèn al seu ritme des de qualsevol lloc.">
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#64748b"/></marker></defs>
+<rect width="720" height="330" rx="16" fill="#f8fafc"/>
+<text x="360.0" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Tres usos de la comunicació en xarxa</text>
+<rect x="24" y="52" width="208" height="258" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="128" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">Màrqueting digital</text>
+<rect x="48" y="94" width="160" height="40" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="128" y="119" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">Empresa</text>
+<rect x="48" y="196" width="160" height="40" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="78" cy="207" r="6" fill="#1d4ed8"/><path d="M69 225 a9 9 0 0 1 18 0 Z" fill="#1d4ed8"/>
+<circle cx="100" cy="207" r="6" fill="#1d4ed8"/><path d="M91 225 a9 9 0 0 1 18 0 Z" fill="#1d4ed8"/>
+<circle cx="122" cy="207" r="6" fill="#1d4ed8"/><path d="M113 225 a9 9 0 0 1 18 0 Z" fill="#1d4ed8"/>
+<text x="174" y="221" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">Clients</text>
+<path d="M62 136 L62 192" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<path d="M194 192 L194 138" stroke="#64748b" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#fl)"/>
+<text x="128" y="158" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1e293b" text-anchor="middle">↓ publica el producte</text>
+<text x="128" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1e293b" text-anchor="middle">↑ comenten i opinen</text>
+<rect x="48" y="254" width="160" height="38" rx="19" fill="#1d4ed8"/>
+<text x="128" y="278" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Ajusta la campanya</text>
+<rect x="256" y="52" width="208" height="258" rx="12" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="360" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#be185d" text-anchor="middle">Moviment social</text>
+<rect x="280" y="94" width="160" height="40" rx="8" fill="#ffffff" stroke="#be185d" stroke-width="2"/>
+<text x="360" y="119" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">Grup activista</text>
+<rect x="280" y="196" width="160" height="40" rx="8" fill="#ffffff" stroke="#be185d" stroke-width="2"/>
+<circle cx="310" cy="207" r="6" fill="#be185d"/><path d="M301 225 a9 9 0 0 1 18 0 Z" fill="#be185d"/>
+<circle cx="332" cy="207" r="6" fill="#be185d"/><path d="M323 225 a9 9 0 0 1 18 0 Z" fill="#be185d"/>
+<circle cx="354" cy="207" r="6" fill="#be185d"/><path d="M345 225 a9 9 0 0 1 18 0 Z" fill="#be185d"/>
+<text x="406" y="221" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">Gent</text>
+<path d="M294 136 L294 192" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<path d="M426 192 L426 138" stroke="#64748b" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#fl)"/>
+<text x="360" y="158" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1e293b" text-anchor="middle">↓ explica la causa</text>
+<text x="360" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1e293b" text-anchor="middle">↑ comparteix i signa</text>
+<rect x="280" y="254" width="160" height="38" rx="19" fill="#be185d"/>
+<text x="360" y="278" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">La causa arriba lluny</text>
+<rect x="488" y="52" width="208" height="258" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="592" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#15803d" text-anchor="middle">Educació en xarxa</text>
+<rect x="512" y="94" width="160" height="40" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="592" y="119" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">Centre</text>
+<rect x="512" y="196" width="160" height="40" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<circle cx="542" cy="207" r="6" fill="#15803d"/><path d="M533 225 a9 9 0 0 1 18 0 Z" fill="#15803d"/>
+<circle cx="564" cy="207" r="6" fill="#15803d"/><path d="M555 225 a9 9 0 0 1 18 0 Z" fill="#15803d"/>
+<circle cx="586" cy="207" r="6" fill="#15803d"/><path d="M577 225 a9 9 0 0 1 18 0 Z" fill="#15803d"/>
+<text x="638" y="221" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">Alumnat</text>
+<path d="M526 136 L526 192" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<path d="M658 192 L658 138" stroke="#64748b" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#fl)"/>
+<text x="592" y="158" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1e293b" text-anchor="middle">↓ penja cursos</text>
+<text x="592" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1e293b" text-anchor="middle">↑ pregunta i lliura</text>
+<rect x="512" y="254" width="160" height="38" rx="19" fill="#15803d"/>
+<text x="592" y="278" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Aprèn al seu ritme</text>
+</svg>

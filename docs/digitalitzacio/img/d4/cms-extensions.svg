@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Un CMS com WordPress és la base de la web i ja permet escriure entrades i pàgines. Hi afegim extensions com peces: una de SEO, una de formulari de contacte, una de botons de xarxes socials i una de galeria de fotos. El resultat és la mateixa web amb funcions noves, sense haver escrit codi.">
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#64748b"/></marker></defs>
+<rect width="720" height="300" rx="16" fill="#f8fafc"/>
+<text x="360.0" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Les extensions (plugins) donen funcions noves al CMS</text>
+<rect x="24" y="70" width="210" height="190" rx="12" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="129" y="104" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155" text-anchor="middle">CMS (WordPress)</text>
+<text x="129" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">Ja sap fer:</text>
+<text x="129" y="156" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">· entrades i pàgines</text>
+<text x="129" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">· menús i imatges</text>
+<text x="129" y="200" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">· usuaris i comentaris</text>
+<text x="129" y="240" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Sense escriure codi</text>
+<rect x="276" y="62" width="196" height="42" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="290" y="80" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8" text-anchor="start">+ SEO</text>
+<text x="290" y="97" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1e293b" text-anchor="start">surt més amunt al cercador</text>
+<rect x="276" y="114" width="196" height="42" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="290" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#15803d" text-anchor="start">+ Formulari</text>
+<text x="290" y="149" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1e293b" text-anchor="start">et poden escriure</text>
+<rect x="276" y="166" width="196" height="42" rx="8" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="290" y="184" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#be185d" text-anchor="start">+ Xarxes</text>
+<text x="290" y="201" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1e293b" text-anchor="start">botons per compartir</text>
+<rect x="276" y="218" width="196" height="42" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="290" y="236" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#b45309" text-anchor="start">+ Galeria</text>
+<text x="290" y="253" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1e293b" text-anchor="start">fotos en mosaic</text>
+<path d="M240 165 L270 165" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<path d="M478 165 L508 165" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="514" y="70" width="182" height="190" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="605" y="104" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#15803d" text-anchor="middle">La teva web</text>
+<text x="605" y="134" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">la base del CMS</text>
+<text x="605" y="156" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">+ SEO</text>
+<text x="605" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">+ formulari</text>
+<text x="605" y="200" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">+ botons de xarxes</text>
+<text x="605" y="222" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">+ galeria</text>
+<text x="360" y="284" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Consell: instal·la només les extensions que necessites i mantén-les actualitzades.</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Publicitat de pagament a les xarxes. Qui fa l'anunci tria a qui el vol mostrar segons tres filtres: l'edat (de 16 a 25 anys), el lloc (Mallorca) i els interessos (música en directe). Paga perquè l'anunci només surti a les persones que compleixen els filtres; a la resta no els surt. A les xarxes, l'anunci sol dur una etiqueta com «Patrocinat» o «Publicitat».">
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#64748b"/></marker></defs>
+<rect width="720" height="300" rx="16" fill="#f8fafc"/>
+<text x="360.0" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Publicitat de pagament: tries a qui surt l'anunci</text>
+<rect x="24" y="60" width="200" height="196" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="124" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">Anunci d'un concert</text>
+<rect x="74" y="102" width="100" height="120" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<rect x="84" y="114" width="80" height="50" rx="4" fill="#fef3c7"/><path d="M110 150 v-26 l20 -4 v26" fill="none" stroke="#b45309" stroke-width="3"/><circle cx="106" cy="150" r="5" fill="#b45309"/><circle cx="126" cy="146" r="5" fill="#b45309"/>
+<text x="124" y="184" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle">Patrocinat</text>
+<text x="124" y="204" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1e293b" text-anchor="middle">Concert dissabte</text>
+<text x="124" y="244" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">es paga per mostrar-lo</text>
+<path d="M230 158 L262 158" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<text x="366" y="70" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">Filtres que tries</text>
+<rect x="268" y="84" width="196" height="46" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="282" y="104" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8" text-anchor="start">Edat</text>
+<text x="282" y="122" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#1e293b" text-anchor="start">de 16 a 25 anys</text>
+<rect x="268" y="140" width="196" height="46" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="282" y="160" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8" text-anchor="start">Lloc</text>
+<text x="282" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#1e293b" text-anchor="start">Mallorca</text>
+<rect x="268" y="196" width="196" height="46" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="282" y="216" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8" text-anchor="start">Interessos</text>
+<text x="282" y="234" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#1e293b" text-anchor="start">música en directe</text>
+<path d="M470 130 L502 108" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<path d="M470 186 L502 210" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="508" y="60" width="188" height="96" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="602" y="86" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#15803d" text-anchor="middle">Compleixen els filtres</text>
+<circle cx="554" cy="113" r="6" fill="#15803d"/><path d="M545 131 a9 9 0 0 1 18 0 Z" fill="#15803d"/>
+<circle cx="586" cy="113" r="6" fill="#15803d"/><path d="M577 131 a9 9 0 0 1 18 0 Z" fill="#15803d"/>
+<circle cx="618" cy="113" r="6" fill="#15803d"/><path d="M609 131 a9 9 0 0 1 18 0 Z" fill="#15803d"/>
+<circle cx="650" cy="113" r="6" fill="#15803d"/><path d="M641 131 a9 9 0 0 1 18 0 Z" fill="#15803d"/>
+<text x="602" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#1e293b" text-anchor="middle">els surt l'anunci</text>
+<rect x="508" y="172" width="188" height="84" rx="12" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="602" y="196" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155" text-anchor="middle">No els compleixen</text>
+<circle cx="554" cy="219" r="6" fill="#94a3b8"/><path d="M545 237 a9 9 0 0 1 18 0 Z" fill="#94a3b8"/>
+<circle cx="586" cy="219" r="6" fill="#94a3b8"/><path d="M577 237 a9 9 0 0 1 18 0 Z" fill="#94a3b8"/>
+<circle cx="618" cy="219" r="6" fill="#94a3b8"/><path d="M609 237 a9 9 0 0 1 18 0 Z" fill="#94a3b8"/>
+<circle cx="650" cy="219" r="6" fill="#94a3b8"/><path d="M641 237 a9 9 0 0 1 18 0 Z" fill="#94a3b8"/>
+<text x="602" y="250" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#1e293b" text-anchor="middle">no els surt</text>
+<text x="360" y="284" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Exemple inventat. Si veus «Patrocinat» o «Publicitat», algú ha pagat perquè ho vegis tu.</text>
+</svg>

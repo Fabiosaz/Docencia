@@ -44,8 +44,6 @@ En aquest apartat veurem com les xarxes han revolucionat la nostra manera de com
 
 La comunicació en xarxa es basa en l'ús d'internet per connectar les persones i permetre'ls intercanviar informació de manera instantània i sense barreres geogràfiques.
 
-![Un grup de joves somrients saluden a través d'una videotrucada amb el mòbil](img/d4/comunicar-en-xarxa.jpg)
-
 Les xarxes socials, els blogs, les pàgines web i les aplicacions de missatgeria són només algunes de les eines que faciliten aquest tipus de comunicació. Vegem-ne algunes de les més habituals:
 
 - **Xarxes socials**: llocs com Facebook, X o LinkedIn permeten no només la comunicació d'un a un, sinó també el diàleg obert i la creació de comunitats al voltant d'interessos comuns.
@@ -61,16 +59,13 @@ Comunicar de manera efectiva en xarxa requereix tenir en compte aspectes com la 
 Alguns exemples habituals de comunicació en xarxa:
 
 - **Campanyes de màrqueting digital**: empreses que utilitzen les xarxes socials per llançar productes. La interacció directa amb els consumidors els permet adaptar ràpidament les estratègies a partir de les respostes que reben.
-
-    ![Mosaic de fotografies d'una campanya de cosmètica a Instagram](img/d4/campanya-marqueting.jpg){ width="360" }
-
 - **Moviments socials**: grups activistes que utilitzen plataformes com X o Change.org per mobilitzar la gent. Aprofiten l'abast global per conscienciar sobre causes concretes i aconseguir suports.
-
-    ![Petició a Change.org contra la discriminació per edat, amb el lema #StopEdadismo](img/d4/moviment-social-change.jpg){ width="520" }
-
 - **Educació en xarxa**: universitats i centres de formació que utilitzen plataformes d'aprenentatge en línia (*e-learning*) per oferir recursos educatius. Així, l'alumnat pot aprendre al seu ritme i des de qualsevol lloc del món.
 
-    ![Resultats de cerca de cursos de ciberseguretat a la plataforma Udemy](img/d4/educacio-en-xarxa.jpg)
+<figure markdown="span">
+  ![Tres usos de la comunicació en xarxa. Màrqueting digital: l'empresa publica el producte, els clients comenten i l'empresa ajusta la campanya. Moviment social: el grup explica la causa, la gent la comparteix i la signa, i la causa arriba lluny. Educació en xarxa: el centre penja cursos, l'alumnat pregunta i lliura feines i aprèn al seu ritme](img/d4/usos-xarxa.svg){ width="720" }
+  <figcaption>En els tres casos la comunicació va i torna: qui publica rep una resposta i hi pot reaccionar.</figcaption>
+</figure>
 
 La comunicació en xarxa té molts d'avantatges: la rapidesa en la transmissió de la informació, un cost baix en comparació amb els mitjans de comunicació tradicionals i la capacitat d'arribar a una audiència global. A més, permet una interacció més gran entre emissor i receptor, cosa que enriqueix l'experiència comunicativa.
 
@@ -108,7 +103,10 @@ Avui dia, publicar continguts és una pràctica fonamental per a moltíssimes pe
 
 Amb eines com **WordPress**, aquesta tasca s'ha simplificat molt: qualsevol usuari pot crear i gestionar els seus propis continguts de manera efectiva i amb una aparença realment professional.
 
-![Pantalla d'administració de WordPress per afegir extensions (plugins)](img/d4/plugins-wordpress.jpg)
+<figure markdown="span">
+  ![Un CMS com WordPress ja sap fer entrades, pàgines, menús, imatges, usuaris i comentaris. Hi afegim extensions com peces: SEO, formulari de contacte, botons de xarxes socials i galeria de fotos. El resultat és la mateixa web amb aquestes funcions noves, sense escriure codi](img/d4/cms-extensions.svg){ width="720" }
+  <figcaption>El CMS és la base i cada extensió hi afegeix una funció. Esquema genèric: cada CMS té les seves extensions.</figcaption>
+</figure>
 
 !!! info "Sabies que...?"
     Més del 40 % de tots els llocs web del món estan fets amb WordPress.
@@ -156,27 +154,33 @@ Vegem algunes estratègies habituals per a una difusió efectiva:
     - Campanyes específiques per promocionar esdeveniments, llançaments o ofertes especials.
     - Segmentació de l'audiència per adaptar els missatges als seus interessos i fer-los més eficaços.
 
-    ![Esquema de segmentació: dos correus diferents, A i B, enviats a grups diferents de persones](img/d4/email-segmentacio.jpg)
+    <figure markdown="span">
+      ![Una botiga d'esports divideix els seus sis subscriptors en dos grups: als tres a qui agrada córrer els envia el correu A, amb sabatilles noves; als tres a qui agrada nedar, el correu B, amb ulleres i casquets](img/d4/segmentacio-correu.svg){ width="720" }
+      <figcaption>Segmentar és enviar a cada grup el missatge que li interessa. Exemple inventat.</figcaption>
+    </figure>
 
 - **Col·laboracions**: arribar a audiències noves a través de col·laboracions pot ser molt beneficiós.
     - Publicar com a autor convidat (*guest posting*) en blogs o plataformes d'altres que ja tenen la seva pròpia audiència.
     - Convidar persones expertes a participar a la nostra plataforma per atreure els seus seguidors.
     - Fer seminaris web i pòdcasts conjunts amb persones expertes o *influencers* per ampliar molt l'abast.
-
-    ![Tres creadors de contingut en un estudi de pòdcast](img/d4/col-laboracio-podcast.jpg)
-
 - **SEO i màrqueting de continguts**: optimitzar el contingut per als cercadors és clau perquè l'audiència el trobi fàcilment.
     - Utilitzar paraules clau rellevants pot millorar molt la visibilitat a les cerques.
     - Crear contingut original i útil pot fer que altres llocs hi enllacin, cosa excel·lent per al SEO.
     - Actualitzar continguts antics amb informació i paraules clau actuals pot tornar-los a fer rellevants i millorar-ne la posició.
 
-    ![Suggeriments de cerca de Google per a l'expressió «palabras clave»](img/d4/paraules-clau-google.jpg){ width="420" }
+    <figure markdown="span">
+      ![A un cercador s'escriu «receptes fàcils» i surten suggeriments: per sopar, amb pollastre, per a infants, sense forn. Les paraules clau triades es fan servir al títol, al primer paràgraf, als subtítols i al text alternatiu de les imatges](img/d4/paraules-clau.svg){ width="720" }
+      <figcaption>Els suggeriments del cercador mostren el que la gent cerca. Exemple inventat.</figcaption>
+    </figure>
 
 - **Publicitat de pagament**: invertir en publicitat pot ser una manera ràpida d'augmentar la visibilitat.
     - Els anuncis a xarxes socials permeten triar amb precisió el públic segons l'edat, el lloc o els interessos.
     - Google Ads, Facebook Ads o TikTok Ads poden situar el contingut directament davant de persones que cerquen temes relacionats.
 
-    ![Exemples d'anuncis de TikTok en tres pantalles de mòbil](img/d4/tiktok-ads.jpg)
+    <figure markdown="span">
+      ![L'anunci d'un concert es mostra només a qui compleix tres filtres: edat de 16 a 25 anys, lloc Mallorca i interès per la música en directe. A qui compleix els filtres li surt l'anunci; a la resta, no. L'anunci duu l'etiqueta «Patrocinat»](img/d4/publicitat-segmentada.svg){ width="720" }
+      <figcaption>Amb la publicitat de pagament tries a qui surt l'anunci. Exemple inventat.</figcaption>
+    </figure>
 
 Cadascuna d'aquestes estratègies es pot adaptar i combinar segons els objectius de difusió i les característiques de l'audiència a la qual vols arribar. Experimentar amb enfocaments diferents i mesurar-ne els resultats t'ajudarà a descobrir quines tècniques funcionen millor per al teu contingut i el teu públic.
 
@@ -561,6 +565,111 @@ Exercicis per repassar tota la unitat, del més fàcil (★) al més difícil (�
         - Explica **dues estratègies** de la unitat (xarxes, correu, col·laboracions, SEO o publicitat).
         - Inclou almenys una **norma de responsabilitat** concreta («no publicaré cap foto de ningú sense permís», «citaré sempre d'on trec la informació»).
 
+### F. Llegeix els esquemes
+
+Aquests exercicis es fan mirant els esquemes de la unitat. Torna a l'esquema si no recordes alguna cosa.
+
+!!! example "Repàs 4.31 ★ Qui respon?"
+    Mira l'esquema «Tres usos de la comunicació en xarxa» (apartat 4.1). Completa la taula: qui **publica** i qui **respon** a cada cas.
+
+    | Ús | Qui publica | Qui respon |
+    | --- | --- | --- |
+    | Màrqueting digital | ? | ? |
+    | Moviment social | ? | ? |
+    | Educació en xarxa | ? | ? |
+
+    ??? success "Solució"
+        | Ús | Qui publica | Qui respon |
+        | --- | --- | --- |
+        | Màrqueting digital | L'empresa | Els clients (comenten i opinen) |
+        | Moviment social | El grup activista | La gent (comparteix i signa) |
+        | Educació en xarxa | El centre | L'alumnat (pregunta i lliura feines) |
+
+!!! example "Repàs 4.32 ★ Tria l'opció correcta"
+    A l'esquema dels tres usos, per què les fletxes van **cap avall i cap amunt**?
+
+    - **a)** Perquè la informació només va de qui publica a la gent.
+    - **b)** Perquè la comunicació va i torna: la gent també respon.
+    - **c)** Perquè cada cas fa servir dues xarxes socials diferents.
+    - **d)** Perquè primer es publica a l'ordinador i després al mòbil.
+
+    ??? success "Solució"
+        **b)**. A la comunicació en xarxa, qui publica rep respostes (comentaris, signatures, preguntes) i hi pot reaccionar. Això és un dels avantatges respecte de la televisió o la ràdio.
+
+!!! example "Repàs 4.33 ★ Base o extensió?"
+    Mira l'esquema del CMS i les extensions (apartat 4.3). Digues si cada funció ja la té **la base del CMS** o si s'hi afegeix amb una **extensió**.
+
+    1. Escriure entrades i pàgines.
+    2. Posar botons per compartir a les xarxes.
+    3. Que els usuaris deixin comentaris.
+    4. Un formulari perquè et puguin escriure.
+    5. Millorar la posició als cercadors (SEO).
+
+    ??? success "Solució"
+        1. **Base**. 2. **Extensió**. 3. **Base**. 4. **Extensió**. 5. **Extensió**.
+
+!!! example "Repàs 4.34 ★★ Quina extensió necessita?"
+    La Marta té un blog de fotografia fet amb un CMS. Digues quina extensió de l'esquema li convé per a cada desig.
+
+    1. «Vull que les fotos es vegin en un mosaic bonic.»
+    2. «Vull que la gent em pugui demanar pressupost des de la web.»
+    3. «Vull sortir més amunt quan algú cerca "fotògraf a Inca".»
+
+    ??? success "Solució"
+        1. **Galeria**. 2. **Formulari** (de contacte). 3. **SEO**.
+
+!!! example "Repàs 4.35 ★★ Segmenta tu"
+    Mira l'esquema de la segmentació del correu (apartat 4.4). Una llibreria té subscriptors a qui agraden **els còmics** i subscriptors a qui agraden **les novel·les de misteri**. Ha arribat un còmic nou i fan una fira de novel·la negra.
+
+    1. En quants grups dividiries la llista?
+    2. Quin correu enviaries a cada grup?
+    3. Per què és millor que enviar el mateix correu a tothom?
+
+    ??? success "Solució"
+        1. En **dos grups**: còmics i misteri.
+        2. Al grup de còmics, el correu del **còmic nou**; al grup de misteri, el de la **fira de novel·la negra**.
+        3. Perquè cada persona rep el que **li interessa**; així és més fàcil que l'obri i hi faci cas, i no se'n cansa.
+
+!!! example "Repàs 4.36 ★★ On va la paraula clau?"
+    Mira l'esquema de les paraules clau. Has fet un vídeo sobre «**rutes en bici per Mallorca**». Escriu:
+
+    1. Un **títol** que dugui la paraula clau.
+    2. Una frase per al **primer paràgraf**.
+    3. Un **text alternatiu** per a una foto d'un camí amb bicicletes.
+
+    ??? success "Solució"
+        Respostes possibles:
+
+        1. «Tres rutes en bici per Mallorca per a tota la família».
+        2. «En aquest vídeo et mostram tres rutes en bici per Mallorca fàcils i segures.»
+        3. «Camí de terra entre ametlers amb dues bicicletes aturades.» (Ha de **descriure la foto**; si hi encaixa, pot dur la paraula clau, però sense forçar-la.)
+
+!!! example "Repàs 4.37 ★★ Vertader o fals"
+    Sobre l'esquema de la publicitat de pagament:
+
+    1. Amb la publicitat de pagament es pot triar l'edat de les persones a qui surt l'anunci.
+    2. L'anunci surt a tothom, però a uns més que a altres.
+    3. Si veus «Patrocinat» en una publicació, vol dir que algú ha pagat perquè la vegis.
+    4. A la publicitat de pagament no es pot triar el lloc on viu la gent.
+
+    ??? success "Solució"
+        1. **Vertader**: l'edat és un dels filtres.
+        2. **Fals**: només surt a qui compleix els filtres.
+        3. **Vertader**.
+        4. **Fals**: el lloc (per exemple, Mallorca) és un altre filtre.
+
+!!! example "Repàs 4.38 ★★★ Tria els filtres"
+    Un gimnàs de Manacor vol anunciar classes de ioga per a gent gran a les xarxes. Mira l'esquema de la publicitat i respon:
+
+    1. Quins **tres filtres** posaries (edat, lloc i interessos)?
+    2. A qui **no** li hauria de sortir l'anunci? Posa'n un exemple.
+    3. Per què el gimnàs estalvia doblers si posa bé els filtres?
+
+    ??? success "Solució"
+        1. Per exemple: **edat** de més de 60 anys; **lloc**: Manacor i pobles del voltant; **interessos**: salut, esport suau o ioga.
+        2. Per exemple, a un al·lot de 16 anys de Palma, o a algú que viu a Barcelona.
+        3. Perquè només paga perquè l'anunci surti a les persones que hi poden estar interessades, i no el malgasta amb gent que no hi vendrà.
+
 ## 4.7. Pràctica guiada: publica la teva primera pàgina web
 
 En aquesta pràctica crearàs una pàgina web senzilla amb **Google Sites**, l'eina gratuïta de Google per fer webs sense programar (com un CMS molt fàcil). La pàgina serà **«La meva recomanació»**: un llibre, una sèrie, un videojoc, una cançó o un lloc de Mallorca que t'agradi.
@@ -637,4 +746,4 @@ Marca cada punt abans de lliurar. Cada punt val **1 punt** (total: 10).
 ---
 
 !!! quote "Font"
-    Unitat traduïda i adaptada de [«Tema 4. Publicación y difusión de contenidos»](https://lopegonzalez.es/eso-y-bachillerato/digitalizacion-4o-eso/tema-4-publicacion-y-difusion-de-contenidos/), de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis: traducció al català, adaptació al currículum de les Illes Balears i reorganització del format. Els vídeos són de YouTube i en castellà. El resum «En poques paraules», el vocabulari, l'esquema de les quatre passes (SVG propi, CC BY-NC-SA 4.0), els exercicis de repàs (4.6) i la pràctica guiada (4.7) són d'elaboració pròpia.
+    Unitat traduïda i adaptada de [«Tema 4. Publicación y difusión de contenidos»](https://lopegonzalez.es/eso-y-bachillerato/digitalizacion-4o-eso/tema-4-publicacion-y-difusion-de-contenidos/), de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis: traducció al català, adaptació al currículum de les Illes Balears i reorganització del format. Els vídeos són de YouTube i en castellà. Les captures i fotografies de l'original (videotrucada, campanya d'Instagram, petició de Change.org, Udemy, administració de WordPress, segmentació del correu, pòdcast, suggeriments de Google i anuncis de TikTok) s'han suprimit o substituït per esquemes propis. El resum «En poques paraules», el vocabulari, els sis esquemes SVG propis (quatre passes, usos de la comunicació en xarxa, CMS i extensions, segmentació del correu, paraules clau i publicitat de pagament; CC BY-NC-SA 4.0), els exercicis de repàs (4.6) i la pràctica guiada (4.7) són d'elaboració pròpia. Els exemples dels esquemes són inventats.
