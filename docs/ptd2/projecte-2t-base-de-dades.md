@@ -17,6 +17,9 @@ En aquest projecte fareu, de principi a fi, el que fa un equip que informatitza 
     4. La **declaració d'ús de la IA** (al final del document).
     5. Una **demostració** de 5 minuts a classe, a la darrera sessió.
 
+!!! tip "Plantilla del document de disseny"
+    Descarregau la plantilla en format [ODT (LibreOffice)](fitxers/plantilla-projecte-2t.odt) o [DOCX (Word, Google Docs)](fitxers/plantilla-projecte-2t.docx). Té un apartat per a cada fase (anàlisi, diagrama E-R, model relacional i normalització, script i proves de les restriccions, consultes), la declaració d'ús de la IA i la llista de comprovació. Ompliu-la a mesura que avançau, sessió a sessió, i exportau-la a PDF per lliurar-la.
+
 ## P.1. Requisits tècnics mínims
 
 La vostra base de dades ha de tenir:
@@ -684,4 +687,4 @@ Total: **10 punts**. La demostració serveix per confirmar l'autoria: si un memb
 ---
 
 !!! quote "Fonts i llicència"
-    Projecte elaborat per a aquesta web (enunciat, casos, exemple resolt, exercicis i rúbrica propis), com a aplicació de la [unitat 5](u5-model-er.md) i la [unitat 6](u6-sql-consultes.md), que segueixen el curs [«Hello SQL»](https://youtu.be/OuJerKzV5T0) de Brais Moure (MoureDev). La base de dades `protectora` i totes les seves dades són inventades. Totes les consultes i les proves de les restriccions s'han executat amb MariaDB 10.11 abans de publicar-les. Llicència: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca).
+    Projecte elaborat per a aquesta web (enunciat, casos, exemple resolt, exercicis i rúbrica propis), com a aplicació de la [unitat 5](u5-model-er.md) i la [unitat 6](u6-sql-consultes.md), que segueixen el curs [«Hello SQL»](https://youtu.be/OuJerKzV5T0) de Brais Moure (MoureDev). La base de dades `protectora` i totes les seves dades són inventades. Totes les consultes i les proves de les restriccions s'han executat amb MariaDB 10.11 abans de publicar-les. La plantilla del document de disseny és pròpia i s'ha generat amb Pandoc a partir d'un original en Markdown. Llicència: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca).
