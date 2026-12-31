@@ -166,6 +166,7 @@ nav:
       - "Unitat 8. Banc d'exercicis d'SQL avançat i Python": ptd2/u8-exercicis.md
       - "Unitat 9. HTML i CSS per publicar dades": ptd2/u9-html-css.md
       - "Projecte del 3r trimestre: de la base de dades a la web": ptd2/projecte-3t-informe-web.md
+      - "Ampliació opcional. Bases de dades no relacionals: JSON i MongoDB": materials/bd/nosql.md
   - Aplicacions:
       - aplicacions/index.md
       - "Laboratori de portes lògiques": aplicacions/portes-logiques.md

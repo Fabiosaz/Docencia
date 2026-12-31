@@ -776,6 +776,9 @@ Fixa't que `True` s'ha convertit en `true`, i que sense `ensure_ascii=False` la 
 
         El programa segueix el cicle de feina amb JSON: **llegir → modificar l'objecte de Python → escriure**. No es modifica el fitxer «per dins»: es torna a escriure sencer. S'ha guardat en un fitxer nou per no perdre l'original mentre proves.
 
+!!! tip "Per anar més enfora: bases de dades de documents"
+    Hi ha bases de dades que guarden directament documents com aquests, sense taules: són les **NoSQL documentals**, com MongoDB. Si acabes abans o t'interessa, l'[ampliació opcional de NoSQL](../materials/bd/nosql.md) parteix d'aquí: JSON amb Python, models NoSQL i consultes a MongoDB, amb 26 exercicis de repàs.
+
 ## 7.9. Convertir d'un format a l'altre
 
 Molts programes reals no fan res més que això: llegeixen dades en un format, les transformen i les escriuen en un altre. Per exemple, passar les notes del CSV del full de càlcul a un JSON que pugui fer servir una pàgina web:

@@ -100,6 +100,12 @@ Les lliçons 74 i 75 («Extras») es fan servir on cal: la lectura de teclat amb
 
     Un programa en Python que llegeix la base de dades del 2n trimestre i en genera un petit lloc web, amb un exemple resolt i 9 exercicis de preparació.
 
+-   :material-code-json: Ampliació opcional
+
+    [Bases de dades no relacionals: JSON i MongoDB](../materials/bd/nosql.md)
+
+    Per a qui acaba abans o vol anar més enfora després de les unitats 7 i 8: models NoSQL, documents i consultes a MongoDB. Amb un repte i 26 exercicis de repàs.
+
 </div>
 
 ## Aplicacions per practicar

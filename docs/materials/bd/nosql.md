@@ -8,6 +8,7 @@ Les bases de dades relacionals funcionen molt bé quan saps per endavant quines 
 | **Requisits previs** | [Unitat 5 de PTD II, Model entitat-relació i normalització](../../ptd2/u5-model-er.md). Per a l'apartat 3, Python: llistes, diccionaris i fitxers |
 | **Vídeo** | No n'hi ha cap d'associat. El curs «Hello SQL» de MoureDev només tracta bases de dades relacionals |
 | **Durada orientativa** | 6-8 sessions |
+| **On encaixa** | **Ampliació opcional** de PTD II, després de la [unitat 7](../../ptd2/u7-fitxers-formats.md) (JSON amb Python) i de la [unitat 8](../../ptd2/u8-sql-avancat.md). El calendari del 3r trimestre no hi deixa temps per a tot el grup: és per a l'alumnat que acaba abans el projecte, per a treball autònom o per a un curs amb més sessions |
 | **Relació amb el currículum** | PTD II, competència específica 3 («utilitzar les bases de dades i els diferents repositoris com a fonts de dades») i criteri d'avaluació 3.3 (formats com CSV i JSON; programes que fan servir fitxers). Sabers: formats d'emmagatzematge d'informació i lectura i escriptura de fitxers. Les bases de dades NoSQL no apareixen explícitament al currículum: són ampliació |
 
 ## 1. Més enllà de les taules
@@ -601,7 +602,9 @@ Les referències són adequades quan les dades relacionades tenen sentit per si 
 
 ## 8. Exercicis de repàs
 
-Vuit exercicis més per repassar JSON, els models NoSQL i les consultes de MongoDB. Els filtres s'han provat amb una simulació de MongoDB en Python.
+Vint-i-sis exercicis més per repassar JSON, els models NoSQL i les consultes de MongoDB: vuit de bàsics i un banc ampliat de divuit, graduat. Els filtres s'han provat amb una simulació de MongoDB en Python.
+
+### 8.1. Repàs bàsic
 
 !!! example "Repàs 1. Vàlid o no vàlid?"
     Indica quins d'aquests textos són JSON vàlid. Corregeix els que no ho siguin.
@@ -758,7 +761,388 @@ Vuit exercicis més per repassar JSON, els models NoSQL i les consultes de Mongo
     ??? success "Solució"
         1: referenciar, en una col·lecció `faltes`, perquè creixen sense límit. 2: niuar, perquè són poques dades que pertanyen a l'alumne i es consulten amb ell. 3: referenciar: l'alumne és una entitat amb sentit propi; el més habitual és guardar l'`_id` del grup dins el document de cada alumne.
 
+### 8.2. Banc ampliat
+
+Divuit exercicis més, graduats: ★ bàsic, ★★ mitjà, ★★★ repte. Si no s'indica el contrari, totes les consultes són sobre la col·lecció `titols` tal com queda després d'importar [`titols.json`](fitxers/titols.json), sense cap modificació. Els filtres, les modificacions i les agregacions s'han provat amb `mongomock`; els programes de Python, amb Python 3.
+
+!!! example "Repàs 9 ★. Del món relacional al documental"
+    Relaciona cada concepte d'una base de dades relacional amb el seu equivalent aproximat a MongoDB: *taula*, *fila*, *columna*, *clau primària*, *clau forana*, *`WHERE`*.
+
+    Opcions: camp, document, col·lecció, `_id`, filtre de `find`, referència a un altre `_id`.
+
+    ??? success "Solució"
+        | Relacional | MongoDB |
+        | --- | --- |
+        | Taula | Col·lecció |
+        | Fila | Document |
+        | Columna | Camp |
+        | Clau primària | `_id` |
+        | Clau forana | Referència a un altre `_id` (que MongoDB **no** comprova) |
+        | `WHERE` | Filtre de `find` (el primer paràmetre) |
+
+!!! example "Repàs 10 ★. Vertader o fals?"
+    1. NoSQL vol dir que aquestes bases de dades no fan servir mai cap llenguatge de consulta.
+    2. Dos documents de la mateixa col·lecció poden tenir camps diferents.
+    3. MongoDB guarda internament els documents com a text JSON.
+    4. Si no indiques `_id` en inserir un document, MongoDB en crea un.
+    5. MongoDB impedeix esborrar un usuari si algun document de `valoracions` el referencia.
+    6. Una base de dades de MongoDB no existeix fins que s'hi guarda el primer document.
+
+    ??? success "Solució"
+        1. **Fals**: vol dir *not only SQL*; MongoDB, per exemple, té el seu propi llenguatge de consulta.
+        2. **Vertader**: és la diferència fonamental amb una taula.
+        3. **Fals**: guarda BSON, una versió binària amb més tipus de dades.
+        4. **Vertader**: un `ObjectId`.
+        5. **Fals**: les referències no es comproven; és feina de l'aplicació.
+        6. **Vertader**.
+
+!!! example "Repàs 11 ★. Quin tipus de dada JSON?"
+    Indica el tipus JSON (cadena, nombre, booleà, nul, llista o objecte) de cada valor del document de *La Mediterrània submergida*: `"documental"`, `2021`, `["natura", "ciencia"]`, `true`, `{ "mitjana": 9.0, "vots": 1800 }`, `[{ "numero": 1, "episodis": 5 }]`. I quin tipus tendria un camp que encara no té valor?
+
+    ??? success "Solució"
+        Cadena, nombre, llista de cadenes, booleà, objecte i llista d'objectes. Un camp sense valor seria `null`, tot i que a MongoDB és més habitual **no posar el camp** (com la valoració d'*El darrer far*).
+
+!!! example "Repàs 12 ★★. Escriu el filtre"
+    Escriu el filtre de cada consulta i indica quins títols retorna. Dos operadors nous: `$nin` (el valor **no** és cap dels de la llista) i `$size` (la llista té exactament *n* elements).
+
+    1. Sèries aptes per a 12 anys o menys.
+    2. Títols estrenats entre el 2019 i el 2023, tots dos inclosos.
+    3. Títols que no són ni de drama ni de misteri.
+    4. Títols que es poden veure en un sol idioma.
+    5. Títols de menys de 100 minuts **o** amb una valoració mitjana de 9 o més.
+    6. Títols no disponibles.
+    7. Títols que tenen una narradora.
+    8. Títols amb temporades i menys de 3.000 vots.
+
+    ??? success "Solució"
+        | # | Filtre | Resultat |
+        | --- | --- | --- |
+        | 1 | `{ tipus: "serie", edat: { $lte: 12 } }` | Els guardians de Cabrera, Institut Son Robot |
+        | 2 | `{ any: { $gte: 2019, $lte: 2023 } }` | Els guardians de Cabrera, Tramuntana, La Mediterrània submergida |
+        | 3 | `{ generes: { $nin: ["drama", "misteri"] } }` | La Mediterrània submergida, Codi vermell, Institut Son Robot |
+        | 4 | `{ idiomes: { $size: 1 } }` | El darrer far |
+        | 5 | `{ $or: [ { durada: { $lt: 100 } }, { "valoracio.mitjana": { $gte: 9 } } ] }` | La Mediterrània submergida, El darrer far |
+        | 6 | `{ disponible: false }` | Codi vermell |
+        | 7 | `{ narradora: { $exists: true } }` | La Mediterrània submergida |
+        | 8 | `{ temporades: { $exists: true }, "valoracio.vots": { $lt: 3000 } }` | La Mediterrània submergida, Institut Son Robot |
+
+        A la 2, les dues condicions sobre el mateix camp van dins el mateix objecte, com un `BETWEEN`. A la 3, `$nin` amb una llista retorna els documents en què **cap** element de `generes` és a la llista: *Els guardians de Cabrera* queda fora perquè té «misteri», encara que també tengui «aventura».
+
+!!! example "Repàs 13 ★★. Llegeix i preveu"
+    Sense executar-les, digues quins títols retorna cada consulta.
+
+    1. `db.titols.find({ edat: { $in: [0, 7] } })`
+    2. `db.titols.find({ tipus: "pellicula", any: { $gte: 2019 } }).sort({ any: -1 })`
+    3. `db.titols.find({ $and: [ { generes: "drama" }, { generes: "misteri" } ] })`
+    4. `db.titols.find({ "temporades.episodis": { $gte: 8 } })`
+    5. `db.titols.find({ "temporades.1": { $exists: true } })`
+
+    ??? success "Solució"
+        1. La Mediterrània submergida (0) i Institut Son Robot (7).
+        2. Codi vermell (2024) i Tramuntana (2019), en aquest ordre.
+        3. El darrer far: és l'únic que té tots dos gèneres. És el mateix que `{ generes: { $all: ["drama", "misteri"] } }`.
+        4. Els guardians de Cabrera (té una temporada de 8) i Institut Son Robot (10).
+        5. Els guardians de Cabrera. `temporades.1` és el **segon** element de la llista (es compta des de 0): només existeix si la sèrie té dues temporades o més.
+
+!!! example "Repàs 14 ★★. Troba l'error"
+    Cada filtre vol fer el que diu el comentari, però no ho fa. Explica què passa i corregeix-lo.
+
+    ```javascript
+    // a) Títols amb mitjana superior a 8
+    { valoracio.mitjana: { $gt: 8 } }
+
+    // b) Títols del 2020 o després
+    { any: { gte: 2020 } }
+
+    // c) Títols de misteri
+    { generes: ["misteri"] }
+
+    // d) Títols per a totes les edats o per a majors de 7 anys
+    { $or: { edat: 0, edat: 7 } }
+    ```
+
+    ??? success "Solució"
+        a) Una clau amb un punt ha d'anar entre cometes: `{ "valoracio.mitjana": { $gt: 8 } }`. Sense cometes, mongosh dona un error de sintaxi.
+
+        b) Falta el `$`: sense, MongoDB cerca documents en què `any` **sigui igual** a l'objecte `{ gte: 2020 }`, i no en troba cap. Correcte: `{ any: { $gte: 2020 } }`.
+
+        c) Amb una llista com a valor, MongoDB cerca documents en què `generes` sigui **exactament** `["misteri"]`, i cap títol té només aquest gènere: no en retorna cap. Correcte: `{ generes: "misteri" }`.
+
+        d) `$or` necessita una **llista** de condicions i dona error si rep un objecte. A més, un objecte no pot repetir la clau `edat`. Correcte: `{ $or: [ { edat: 0 }, { edat: 7 } ] }` o, més curt, `{ edat: { $in: [0, 7] } }`.
+
+!!! example "Repàs 15 ★★. Ordenar, limitar i comptar"
+    Escriu l'ordre de mongosh i el resultat:
+
+    1. Els dos títols més antics, mostrant només el títol i l'any.
+    2. Quants títols estan disponibles.
+    3. Quantes pel·lícules hi ha.
+    4. Quina consulta SQL equival a la 1, si `titols` fos una taula?
+
+    ??? success "Solució"
+        1. `db.titols.find({}, { titol: 1, any: 1, _id: 0 }).sort({ any: 1 }).limit(2)` → El darrer far (2016) i Tramuntana (2019).
+        2. `db.titols.countDocuments({ disponible: true })` → 5.
+        3. `db.titols.countDocuments({ tipus: "pellicula" })` → 3.
+        4. `SELECT titol, any FROM titols ORDER BY any LIMIT 2;`
+
+!!! example "Repàs 16 ★★. Valors diferents"
+    `db.titols.distinct("camp")` retorna la llista de valors diferents d'un camp, com `SELECT DISTINCT`. Si el camp és una llista, en treu els elements. Quin resultat donen `db.titols.distinct("tipus")` i `db.titols.distinct("generes")`?
+
+    ??? success "Solució"
+        `tipus`: `["documental", "pellicula", "serie"]`. `generes`: `["accio", "aventura", "ciencia", "ciencia-ficcio", "comedia", "drama", "misteri", "natura"]`: vuit gèneres, encara que n'hi hagi que apareixen en dos títols. (L'ordre en què els mostra mongosh pot variar; aquí són per ordre alfabètic.)
+
+!!! example "Repàs 17 ★★. Com queda el document?"
+    S'executen aquestes ordres, una darrere l'altra. Dos operadors nous: `$inc` suma una quantitat a un camp numèric i `$unset` esborra un camp.
+
+    ```javascript
+    db.titols.updateOne({ titol: "Institut Son Robot" },
+                        { $push: { temporades: { numero: 2, episodis: 8 } } })
+    db.titols.updateOne({ titol: "Tramuntana" }, { $inc: { "valoracio.vots": 1 } })
+    db.titols.updateOne({ titol: "La Mediterrània submergida" }, { $unset: { narradora: "" } })
+    ```
+
+    1. Quants episodis té en total *Institut Son Robot*?
+    2. Quants vots té ara *Tramuntana*?
+    3. Què retorna ara `db.titols.countDocuments({ narradora: { $exists: true } })`?
+
+    ??? success "Solució"
+        1. 18: la temporada 1 en tenia 10 i la nova en té 8. `temporades` queda `[{ numero: 1, episodis: 10 }, { numero: 2, episodis: 8 }]`.
+        2. 3.101. La mitjana (7,1) no canvia: `$inc` només toca el camp indicat.
+        3. 0: era l'únic document amb aquest camp.
+
+!!! example "Repàs 18 ★★. Quants documents canvien?"
+    Sobre la col·lecció original, quants documents modifica o esborra cada ordre? Executa-les per separat, tornant a importar `titols.json` entre una i l'altra.
+
+    1. `db.titols.updateMany({ edat: 16 }, { $set: { edat: 18 } })`
+    2. `db.titols.deleteMany({ any: { $lt: 2018 } })`
+    3. `db.titols.deleteMany({ disponible: false })`
+    4. `db.titols.updateMany({}, { $set: { disponible: true } })`
+
+    ??? success "Solució"
+        1. 2 (Tramuntana i Codi vermell). 2. 1 (El darrer far). 3. 1 (Codi vermell). 4. Els sis compleixen el filtre buit, però només 1 canvia de debò (Codi vermell): mongosh ho mostra amb `matchedCount: 6` i `modifiedCount: 1`.
+
+        Abans d'un `updateMany` o un `deleteMany`, fes un `find` amb el mateix filtre, igual que amb el `WHERE` d'un `UPDATE` o un `DELETE` d'SQL.
+
+!!! example "Repàs 19 ★★. El perill de substituir"
+    Un company vol marcar *Tramuntana* com a no disponible i escriu:
+
+    ```javascript
+    db.titols.replaceOne({ titol: "Tramuntana" }, { titol: "Tramuntana", disponible: false })
+    ```
+
+    Com queda el document? Quina ordre hauria d'haver escrit?
+
+    ??? success "Solució"
+        Queda només amb `_id`, `titol` i `disponible`: s'han perdut `tipus`, `any`, `generes`, `durada`, `edat`, `idiomes` i `valoracio`. Hauria d'haver escrit `db.titols.updateOne({ titol: "Tramuntana" }, { $set: { disponible: false } })`.
+
+!!! example "Repàs 20 ★★. Els filtres, en Python"
+    Sense MongoDB: llegeix `titols.json` amb Python i obtén el mateix que els filtres `{ generes: "misteri" }` i `{ "valoracio.mitjana": { $gt: 8 } }`.
+
+    ??? success "Solució"
+        ```python
+        import json
+
+        with open("titols.json", encoding="utf-8") as fitxer:
+            titols = json.load(fitxer)
+
+        # Equivalent de { generes: "misteri" } i de { "valoracio.mitjana": { $gt: 8 } }
+        misteri = [t["titol"] for t in titols if "misteri" in t["generes"]]
+        print("Misteri:", misteri)
+
+        bons = [t["titol"] for t in titols
+                if "valoracio" in t and t["valoracio"]["mitjana"] > 8]
+        print("Més de 8:", bons)
+        ```
+
+        ```text
+        Misteri: ['Els guardians de Cabrera', 'El darrer far']
+        Més de 8: ['Els guardians de Cabrera', 'La Mediterrània submergida']
+        ```
+
+        El `"valoracio" in t` fa la feina que MongoDB fa sol: un document sense el camp no compleix la condició. Sense la comprovació, *El darrer far* provocaria un `KeyError`.
+
+!!! example "Repàs 21 ★★. Un índex per gèneres"
+    Amb Python, construeix un diccionari en què cada clau sigui un gènere i el valor, la llista de títols d'aquest gènere. Mostra'l per ordre alfabètic dels gèneres.
+
+    ??? success "Solució"
+        ```python
+        import json
+
+        with open("titols.json", encoding="utf-8") as fitxer:
+            titols = json.load(fitxer)
+
+        per_genere = {}
+        for t in titols:
+            for genere in t["generes"]:
+                if genere not in per_genere:
+                    per_genere[genere] = []
+                per_genere[genere].append(t["titol"])
+
+        for genere in sorted(per_genere):
+            print(f"{genere}: {', '.join(per_genere[genere])}")
+        ```
+
+        ```text
+        accio: Codi vermell
+        aventura: Els guardians de Cabrera
+        ciencia: La Mediterrània submergida
+        ciencia-ficcio: Codi vermell, Institut Son Robot
+        comedia: Institut Son Robot
+        drama: Tramuntana, El darrer far
+        misteri: Els guardians de Cabrera, El darrer far
+        natura: La Mediterrània submergida
+        ```
+
+!!! example "Repàs 22 ★★★. La teva pestanya *Schema*"
+    Escriu un programa que imiti l'anàlisi d'estructura de Compass (apartat 5.5): per a cada camp de primer nivell, en quants documents apareix i quin percentatge representa, de més a menys freqüent.
+
+    ??? success "Solució"
+        ```python
+        import json
+
+        with open("titols.json", encoding="utf-8") as fitxer:
+            titols = json.load(fitxer)
+
+        # Quins camps té cada document? (com la pestanya Schema de Compass)
+        recompte = {}
+        for t in titols:
+            for camp in t:
+                recompte[camp] = recompte.get(camp, 0) + 1
+
+        for camp, n in sorted(recompte.items(), key=lambda parella: -parella[1]):
+            print(f"{camp:12} {n}/{len(titols)}  {100 * n // len(titols)} %")
+        ```
+
+        ```text
+        tipus        6/6  100 %
+        titol        6/6  100 %
+        any          6/6  100 %
+        generes      6/6  100 %
+        edat         6/6  100 %
+        disponible   6/6  100 %
+        valoracio    5/6  83 %
+        temporades   3/6  50 %
+        durada       3/6  50 %
+        idiomes      3/6  50 %
+        narradora    1/6  16 %
+        ```
+
+        `sorted` manté l'ordre original dels camps que empaten. Amb una ampliació, el programa podria anotar també el tipus de cada valor (`type(t[camp]).__name__`) i avisar si un camp té tipus diferents en documents diferents.
+
+!!! example "Repàs 23 ★★★. D'un CSV a documents"
+    Un club té els socis en un CSV, `socis.csv`. Converteix-lo en una llista de documents JSON en què el telèfon **només aparegui si en té** i els esports siguin una llista (al CSV van separats per `;`).
+
+    ```text
+    nom,edat,telefon,esports
+    Marta,16,600111222,futbol;natació
+    Pau,17,,bàsquet
+    Neus,15,600333444,
+    ```
+
+    ??? success "Solució"
+        ```python
+        import csv
+        import json
+
+        documents = []
+        with open("socis.csv", encoding="utf-8", newline="") as fitxer:
+            for fila in csv.DictReader(fitxer):
+                soci = {"nom": fila["nom"], "edat": int(fila["edat"])}
+                if fila["telefon"]:                      # només si en té
+                    soci["telefon"] = fila["telefon"]
+                soci["esports"] = fila["esports"].split(";") if fila["esports"] else []
+                documents.append(soci)
+
+        with open("socis.json", "w", encoding="utf-8") as fitxer:
+            json.dump(documents, fitxer, ensure_ascii=False, indent=2)
+
+        print(len(documents), "documents")
+        print(documents[1])
+        ```
+
+        ```text
+        3 documents
+        {'nom': 'Pau', 'edat': 17, 'esports': ['bàsquet']}
+        ```
+
+        En una taula, el telèfon de Pau seria `NULL`; en el document, el camp no hi és. L'edat es converteix a `int` perquè el CSV ho llegeix tot com a text, i a MongoDB interessa que sigui un nombre per poder fer servir `$gt` o `$lt`.
+
+!!! example "Repàs 24 ★★★. Validar abans d'importar"
+    Com que MongoDB no imposa una estructura, és l'aplicació qui ha de vigilar les dades. Escriu un programa que comprovi que cada document de `titols.json` té els camps `tipus`, `titol`, `any`, `generes`, `edat` i `disponible`, que `any` és un enter i que les pel·lícules tenen `durada`. Ha de mostrar la llista d'errors o un missatge que tot és correcte.
+
+    ??? success "Solució"
+        ```python
+        import json
+
+        with open("titols.json", encoding="utf-8") as fitxer:
+            titols = json.load(fitxer)
+
+        errors = []
+        for posicio, t in enumerate(titols):
+            for camp in ("tipus", "titol", "any", "generes", "edat", "disponible"):
+                if camp not in t:
+                    errors.append(f"Document {posicio}: falta «{camp}»")
+            if not isinstance(t.get("any"), int):
+                errors.append(f"Document {posicio}: «any» no és un enter")
+            if t.get("tipus") == "pellicula" and "durada" not in t:
+                errors.append(f"Document {posicio}: pel·lícula sense «durada»")
+
+        print(errors if errors else "Tots els documents són correctes")
+        ```
+
+        ```text
+        Tots els documents són correctes
+        ```
+
+        Prova-ho: esborra la `durada` d'una pel·lícula en una còpia del fitxer o canvia un `any` per `"2020"` (entre cometes), i el programa ho ha de detectar. Aquestes regles són les que, en una taula, farien `NOT NULL` i el tipus `INT`. MongoDB també permet definir regles de validació a la col·lecció (*schema validation*), però queda fora d'aquest mòdul.
+
+!!! example "Repàs 25 ★★★. Una primera agregació"
+    El `GROUP BY` de MongoDB és l'etapa `$group` d'una **agregació**: una llista d'etapes que els documents travessen una darrere l'altra.
+
+    ```javascript
+    db.titols.aggregate([
+      { $group: { _id: "$tipus", n: { $sum: 1 } } }
+    ])
+
+    db.titols.aggregate([
+      { $match: { valoracio: { $exists: true } } },
+      { $group: { _id: "$tipus", mitjana: { $avg: "$valoracio.mitjana" } } }
+    ])
+    ```
+
+    1. Quin resultat dona cada agregació?
+    2. Escriu les consultes SQL equivalents, si `titols` fos una taula amb una columna `mitjana`.
+    3. Per què a la segona hi ha un `$match` abans del `$group`?
+
+    ??? success "Solució"
+        1. Primera: documental 1, pellicula 3, serie 2. Segona: documental 9,0; pellicula 6,7; serie 8,1. (L'ordre dels grups pot variar.)
+        2. `SELECT tipus, COUNT(*) AS n FROM titols GROUP BY tipus;` i `SELECT tipus, AVG(mitjana) FROM titols WHERE mitjana IS NOT NULL GROUP BY tipus;`
+        3. Fa de `WHERE`: deixa fora *El darrer far*, que no té valoració. La mitjana de les pel·lícules és (7,1 + 6,3) / 2 = 6,7. (`$avg` ja ignora els documents sense el camp, però el `$match` deixa clar què es vol calcular.) El `"$tipus"` amb `$` vol dir «el valor del camp `tipus`».
+
+!!! example "Repàs 26 ★★★. Del projecte relacional al documental"
+    Pren el cas del **lloguer de bicicletes** del [projecte del 2n trimestre](../../ptd2/projecte-2t-base-de-dades.md#p2-casos-per-triar): bicicletes, estacions, clients, lloguers i incidències.
+
+    1. Si l'haguessis de fer amb MongoDB, quines col·leccions crearies? Què niuaries i què referenciaries?
+    2. Escriu un document d'exemple de la col·lecció que tengui més moviment.
+    3. Quina part del cas continuaries guardant en una base de dades relacional? Per què?
+
+    ??? success "Solució orientativa"
+        1. `estacions`, `bicicletes`, `clients` i `lloguers`, amb referències entre elles: cada lloguer té sentit per si mateix, n'hi ha milers i es consulten per separat (per client, per bicicleta, per estació). Les **incidències** es podrien niuar dins el lloguer en què es varen produir, perquè en són poques i s'hi consulten juntes; si s'han de gestionar a part (estat, reparació), millor una col·lecció pròpia.
+        2. Un lloguer:
+
+            ```json
+            {
+              "client_id": "ObjectId del client",
+              "bicicleta_id": "ObjectId de la bicicleta",
+              "sortida": { "estacio_id": "ObjectId", "data_hora": "2027-03-08T09:15" },
+              "arribada": { "estacio_id": "ObjectId", "data_hora": "2027-03-08T09:52" },
+              "minuts": 37,
+              "incidencies": [ { "tipus": "frens", "descripcio": "Frena poc" } ]
+            }
+            ```
+
+        3. Els lloguers i els pagaments: no es pot llogar la mateixa bicicleta dues vegades alhora, i les claus foranes, les restriccions i les transaccions d'un gestor relacional ho garanteixen sense que ho hagi de vigilar l'aplicació. Aquest cas, de fet, encaixa millor en el model relacional; per això és al projecte.
+
 ---
 
 !!! quote "Fonts"
-    Mòdul elaborat a partir de [«Tema 5. Bases de datos no relacionales»](https://lopegonzalez.es/eso-y-bachillerato/programacion-y-computacion-2o-bachillerato/tema-5-bases-de-datos-no-relacionales/) de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis respecte de l'original: traducció al català; la col·lecció d'exemple (una plataforma de vídeo) es manté com a idea però amb títols i dades inventats; no s'han reproduït les imatges originals. L'exercici 3 adapta l'«Ejercicio resuelto – Plataforma de videojuegos» de Lope. Són propis: el fitxer `titols.json`, els apartats de JSON amb Python, la comparació entre models, la modificació de documents, la reflexió sobre niuar o referenciar, la resta d'exercicis, el repte i les solucions. Les consultes s'han provat amb `mongomock`, una biblioteca de Python que imita MongoDB, i no amb un servidor MongoDB real.
+    Mòdul elaborat a partir de [«Tema 5. Bases de datos no relacionales»](https://lopegonzalez.es/eso-y-bachillerato/programacion-y-computacion-2o-bachillerato/tema-5-bases-de-datos-no-relacionales/) de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis respecte de l'original: traducció al català; la col·lecció d'exemple (una plataforma de vídeo) es manté com a idea però amb títols i dades inventats; no s'han reproduït les imatges originals. L'exercici 3 adapta l'«Ejercicio resuelto – Plataforma de videojuegos» de Lope. Són propis: el fitxer `titols.json`, els apartats de JSON amb Python, la comparació entre models, la modificació de documents, la reflexió sobre niuar o referenciar, la resta d'exercicis (inclòs el banc ampliat de l'apartat 8.2), el repte i les solucions. Les consultes, modificacions i agregacions s'han provat amb `mongomock`, una biblioteca de Python que imita MongoDB, i no amb un servidor MongoDB real; els programes de Python s'han executat amb Python 3. Les ordres que donen error (repàs 14) s'han descrit a partir de la sintaxi de JavaScript i del comportament documentat de MongoDB, i no s'han provat a mongosh.
