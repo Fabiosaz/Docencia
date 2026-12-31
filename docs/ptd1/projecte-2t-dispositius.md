@@ -15,6 +15,9 @@ En aquest projecte programareu una **micro:bit** o un **mBot2** perquè faci una
     2. Un **document breu** (PDF, 3-5 pàgines): el repte i com l'heu interpretat, el diagrama de flux, quines dades guardau a la llista, la taula de proves, la taula de correspondència blocs ↔ Python i la declaració d'ús de la IA.
     3. Una **demostració** de 5 minuts a classe, a la darrera sessió, amb una pregunta individual a cada membre de la parella.
 
+!!! tip "Plantilla del document"
+    Descarregau la plantilla en format [ODT (LibreOffice)](fitxers/plantilla-projecte-2t.odt) o [DOCX (Word, Google Docs)](fitxers/plantilla-projecte-2t.docx). Té un apartat per a cada part del document (el repte i com l'heu interpretat, el diagrama de flux, les dades de la llista, on es compleix cada requisit, l'ampliació, la taula de proves, la taula blocs ↔ Python dels tres nivells i la declaració d'ús de la IA) i la llista de comprovació. Cada apartat indica a quina sessió s'omple: no ho deixeu tot per a la sessió 7. En acabar, exportau-la a PDF per lliurar-la.
+
 ## P.1. L'esquema comú
 
 Tots els reptes del projecte tenen la mateixa estructura en tres parts. Si la teniu clara abans de començar, programar serà molt més fàcil.
@@ -248,7 +251,7 @@ Exemple de fila (nivell 1, micro:bit amb MakeCode):
 | 4 | Llista i anàlisi | Les dades es guarden a la llista i se'n calculen els dos resultats mínims |
 | 5 | Missatge i ampliació | Missatge final (R7) i una ampliació pròpia començada |
 | 6 | Proves | Taula de proves completa i errors corregits |
-| 7 | Document | Diagrama, taula de proves, taula blocs ↔ Python i declaració d'IA |
+| 7 | Document | Diagrama, taula de proves, taula blocs ↔ Python i declaració d'IA a la [plantilla](fitxers/plantilla-projecte-2t.docx) |
 | 8 | Demostració | 5 minuts per parella i una pregunta individual a cada membre |
 
 !!! tip "Provau l'anàlisi a VS Code"
@@ -777,4 +780,4 @@ Total: **10 punts**. El nivell triat no limita la nota: un nivell 1 ben fet pot 
 ---
 
 !!! quote "Fonts i llicència"
-    Projecte elaborat per a aquesta web (enunciat, reptes, exemples resolts, exercicis, il·lustració i rúbrica propis), com a aplicació de les unitats 4 a 7, que segueixen el [curs de Python des de zero](https://youtu.be/Kp4Mvapo5kc) de Brais Moure (MoureDev), i de les [pràctiques amb dispositius](practiques/index.md). Les instruccions de la micro:bit segueixen la [documentació de MicroPython per a la micro:bit](https://microbit-micropython.readthedocs.io/) i les de l'mBot2, les mateixes fonts que les pràctiques 3 i 4 ([lbotics.at](https://www.lbotics.at/mbot2/mbot2-mit-python/grundlagen/fahrfunktionen) i el [manual de Python per a mBot2 i CyberPi](https://robocoast.tech/wp-content/uploads/2023/05/MakeBlock-mBot2-Python-Booklet-v4-1.pdf)). Els dos exemples resolts s'han provat amb simulacions de les llibreries, no amb els dispositius reals; els exercicis del P.7 s'han executat amb Python 3. Llicència: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca).
+    Projecte elaborat per a aquesta web (enunciat, reptes, exemples resolts, exercicis, il·lustració i rúbrica propis), com a aplicació de les unitats 4 a 7, que segueixen el [curs de Python des de zero](https://youtu.be/Kp4Mvapo5kc) de Brais Moure (MoureDev), i de les [pràctiques amb dispositius](practiques/index.md). Les instruccions de la micro:bit segueixen la [documentació de MicroPython per a la micro:bit](https://microbit-micropython.readthedocs.io/) i les de l'mBot2, les mateixes fonts que les pràctiques 3 i 4 ([lbotics.at](https://www.lbotics.at/mbot2/mbot2-mit-python/grundlagen/fahrfunktionen) i el [manual de Python per a mBot2 i CyberPi](https://robocoast.tech/wp-content/uploads/2023/05/MakeBlock-mBot2-Python-Booklet-v4-1.pdf)). Els dos exemples resolts s'han provat amb simulacions de les llibreries, no amb els dispositius reals; els exercicis del P.7 s'han executat amb Python 3. La plantilla del document és pròpia i s'ha generat amb Pandoc a partir d'un original en Markdown. Llicència: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca).
