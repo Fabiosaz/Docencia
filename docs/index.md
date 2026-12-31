@@ -101,6 +101,12 @@ Per experimentar amb el que s'explica a classe, des de l'ordinador o el mòbil i
 
     Dues taules, una condició `ON` i el resultat, fila a fila.
 
+-   :material-form-textbox-password: Digitalització · U5
+
+    [Laboratori de contrasenyes](aplicacions/contrasenyes.md)
+
+    Combinacions, punts febles i el truc de la frase, sense enviar res.
+
 -   :material-passport: Unió Europea · 1r Batx.
 
     [Passaport Europeu :octicons-link-external-16:](https://iessoncladera.com/web_new/ca/aplicacions/passaport-europeu/)

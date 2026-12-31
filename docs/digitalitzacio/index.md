@@ -71,3 +71,17 @@ Aquests blocs es desenvolupen en set unitats i un projecte per trimestre:
     Programar amb blocs a MakeCode un invent útil i sense dades personals: tres minipràctiques, exemple resolt, 26 exercicis i rúbrica.
 
 </div>
+
+## Aplicacions per practicar
+
+Aplicacions interactives relacionades amb aquestes unitats. S'obren al navegador, també al mòbil, i no guarden cap dada. [Totes les aplicacions :octicons-arrow-right-24:](../aplicacions/index.md)
+
+<div class="grid cards unitats" markdown>
+
+-   :material-form-textbox-password: Unitat 5 · App
+
+    [Laboratori de contrasenyes](../aplicacions/contrasenyes.md)
+
+    Comprova contrasenyes inventades, compta'n les combinacions i fes-ne una amb el truc de la frase. No s'envia ni es guarda res.
+
+</div>

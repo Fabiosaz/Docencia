@@ -41,6 +41,12 @@ Petites aplicacions interactives per practicar el que s'explica a les unitats: s
 
     Combina dues taules amb `JOIN`, `LEFT JOIN` o `RIGHT JOIN` i segueix fila a fila d'on surt cada resultat.
 
+-   :material-form-textbox-password: Digitalització · U5
+
+    [Laboratori de contrasenyes](contrasenyes.md)
+
+    Mira quantes combinacions té una contrasenya inventada, quins punts febles té i fes-ne una a partir d'una frase. No s'envia res.
+
 -   :material-passport: Unió Europea · 1r Batx.
 
     [Passaport Europeu :octicons-link-external-16:](https://iessoncladera.com/web_new/ca/aplicacions/passaport-europeu/)
