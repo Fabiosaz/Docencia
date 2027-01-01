@@ -424,3 +424,21 @@ body[data-md-color-scheme="slate"] .md-typeset figure.capcalera-materia img { pa
 .md-typeset .app-contra__frase-sortida { font-size: .76rem; display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
 .md-typeset .app-contra__frase-sortida code { overflow-wrap: anywhere; }
 .md-typeset select.app-entrada { font-family: var(--md-text-font-family); font-size: .78rem; }
+
+/* Targetes d'aplicacions (portada i índex d'Aplicacions): cada una amb el color de la seva matèria.
+   La marca és una classe a la icona, p. ex. :material-gate-and:{ .app-tec } */
+.md-typeset .grid.cards.unitats > ul > li:has(.app-dig)  { --targeta: var(--c-digitalitzacio); --md-typeset-a-color: var(--c-digitalitzacio); --mat-suau: #e3f4f1; }
+.md-typeset .grid.cards.unitats > ul > li:has(.app-tec)  { --targeta: var(--c-tecnologia);     --md-typeset-a-color: var(--c-tecnologia);     --mat-suau: #fcf1df; }
+.md-typeset .grid.cards.unitats > ul > li:has(.app-ptd1) { --targeta: var(--c-ptd1);           --md-typeset-a-color: var(--c-ptd1);           --mat-suau: #e6eefd; }
+.md-typeset .grid.cards.unitats > ul > li:has(.app-ptd2) { --targeta: var(--c-ptd2);           --md-typeset-a-color: var(--c-ptd2);           --mat-suau: #efe9fc; }
+.md-typeset .grid.cards.unitats > ul > li:has(.app-ue)   { --targeta: var(--c-aplicacions);    --md-typeset-a-color: var(--c-aplicacions);    --mat-suau: #fdeaee; }
+body[data-md-color-scheme="slate"] .md-typeset .grid.cards.unitats > ul > li:has(.app-dig)  { --targeta: #2dd4bf; --md-typeset-a-color: #2dd4bf; --mat-suau: #0f766e38; }
+body[data-md-color-scheme="slate"] .md-typeset .grid.cards.unitats > ul > li:has(.app-tec)  { --targeta: #fbbf24; --md-typeset-a-color: #fbbf24; --mat-suau: #b4530938; }
+body[data-md-color-scheme="slate"] .md-typeset .grid.cards.unitats > ul > li:has(.app-ptd1) { --targeta: #7fb0fb; --md-typeset-a-color: #7fb0fb; --mat-suau: #1d4ed838; }
+body[data-md-color-scheme="slate"] .md-typeset .grid.cards.unitats > ul > li:has(.app-ptd2) { --targeta: #b39dfa; --md-typeset-a-color: #b39dfa; --mat-suau: #6d28d938; }
+body[data-md-color-scheme="slate"] .md-typeset .grid.cards.unitats > ul > li:has(.app-ue)   { --targeta: #fb7185; --md-typeset-a-color: #fb7185; --mat-suau: #be123c38; }
+/* Llegenda de colors de l'índex d'Aplicacions */
+.md-typeset ul.llegenda-apps { display: flex; flex-wrap: wrap; gap: .4rem .9rem; margin: .2em 0 1em; padding: 0; list-style: none; font-size: .72rem; }
+.md-typeset ul.llegenda-apps li { margin: 0; display: flex; align-items: center; gap: .35rem; }
+.md-typeset ul.llegenda-apps li::before { content: ""; width: .8rem; height: .8rem; border-radius: 3px; background: var(--c); }
+body[data-md-color-scheme="slate"] .md-typeset ul.llegenda-apps li::before { background: var(--c-fosc); }

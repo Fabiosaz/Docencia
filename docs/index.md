@@ -71,43 +71,43 @@ Per experimentar amb el que s'explica a classe, des de l'ordinador o el mòbil i
 
 <div class="grid cards unitats apps-portada" markdown>
 
--   :material-gate-and: Tecnologia · U4
+-   :material-gate-and:{ .app-tec } Tecnologia · U4
 
     [Laboratori de portes lògiques](aplicacions/portes-logiques.md)
 
     Interruptors, LED i taules de veritat que es calculen soles.
 
--   :material-swap-horizontal: Tecnologia · PTD I
+-   :material-swap-horizontal:{ .app-tec } Tecnologia · PTD I
 
     [Conversor de bases pas a pas](aplicacions/conversor-bases.md)
 
     Decimal, binari i hexadecimal, amb tots els passos a la vista.
 
--   :material-flash-outline: Tecnologia · U0
+-   :material-flash-outline:{ .app-tec } Tecnologia · U0
 
     [Circuits i llei d'Ohm](aplicacions/circuits-ohm.md)
 
     Sèrie, paral·lel i mixt, amb el corrent que es mou pels fils.
 
--   :material-shoe-print: PTD I · U5
+-   :material-shoe-print:{ .app-ptd1 } PTD I · U5
 
     [Traçador de bucles](aplicacions/tracador-bucles.md)
 
     Executa un bucle línia a línia i mira com canvien les variables.
 
--   :material-database-search-outline: PTD II · U6
+-   :material-database-search-outline:{ .app-ptd2 } PTD II · U6
 
     [Visualitzador de JOIN](aplicacions/visualitzador-join.md)
 
     Dues taules, una condició `ON` i el resultat, fila a fila.
 
--   :material-form-textbox-password: Digitalització · U5
+-   :material-form-textbox-password:{ .app-dig } Digitalització · U5
 
     [Laboratori de contrasenyes](aplicacions/contrasenyes.md)
 
     Combinacions, punts febles i el truc de la frase, sense enviar res.
 
--   :material-passport: Unió Europea · 1r Batx.
+-   :material-passport:{ .app-ue } Unió Europea · 1r Batx.
 
     [Passaport Europeu :octicons-link-external-16:](https://iessoncladera.com/web_new/ca/aplicacions/passaport-europeu/)
 

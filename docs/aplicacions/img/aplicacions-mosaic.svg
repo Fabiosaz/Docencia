@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-labelledby="t d">
+  <title id="t">Les aplicacions de la web</title>
+  <desc id="d">Una finestra de navegador amb vuit requadres de colors: una porta lògica que encén un LED, un nombre convertit a binari i hexadecimal, un circuit amb una pila i una resistència, un bucle for amb la seva taula de traça, dos cercles que s'encavalquen com un JOIN, un cadenat amb una barra de força, un passaport amb un cercle d'estrelles i un requadre buit amb un signe més per a les aplicacions que vindran.</desc>
+  <rect width="640" height="320" rx="18" fill="#f8fafc"/>
+  <rect x="24" y="18" width="592" height="284" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <path d="M24 32a14 14 0 0 1 14-14h564a14 14 0 0 1 14 14v18H24z" fill="#e2e8f0"/>
+  <circle cx="44" cy="34" r="5" fill="#f87171"/><circle cx="60" cy="34" r="5" fill="#fbbf24"/><circle cx="76" cy="34" r="5" fill="#34d399"/>
+  <rect x="100" y="27" width="300" height="14" rx="7" fill="#fff"/>
+  <g font-family="Atkinson Hyperlegible, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">
+    <!-- 1. Portes lògiques (Tecnologia) -->
+    <g transform="translate(38 66)">
+      <rect width="132" height="104" rx="12" fill="#fcf1df" stroke="#b45309" stroke-width="2"/>
+      <g stroke="#b45309" stroke-width="4" stroke-linecap="round" fill="none"><path d="M14 30h26"/><path d="M14 50h26"/><path d="M76 40h18"/></g>
+      <path d="M40 22h18a18 18 0 0 1 0 36H40z" fill="#fff" stroke="#1e293b" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="106" cy="40" r="16" fill="#fde68a" opacity=".8"/>
+      <circle cx="106" cy="40" r="10" fill="#f59e0b" stroke="#1e293b" stroke-width="2.5"/>
+      <text x="66" y="92">Portes lògiques</text>
+    </g>
+    <!-- 2. Conversor de bases (Tecnologia · PTD I) -->
+    <g transform="translate(182 66)">
+      <rect width="132" height="104" rx="12" fill="#fcf1df" stroke="#b45309" stroke-width="2"/>
+      <g font-family="JetBrains Mono, monospace" font-size="17">
+        <text x="66" y="34">13 → 1101₂</text>
+        <text x="66" y="62" fill="#b45309">= D₁₆</text>
+      </g>
+      <text x="66" y="92">Conversor</text>
+    </g>
+    <!-- 3. Circuits i llei d'Ohm (Tecnologia) -->
+    <g transform="translate(326 66)">
+      <rect width="132" height="104" rx="12" fill="#fcf1df" stroke="#b45309" stroke-width="2"/>
+      <path d="M30 22h20l4-7 8 14 8-14 8 14 8-14 4 7h12v44H30V50" fill="none" stroke="#1e293b" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M30 22v14" stroke="#1e293b" stroke-width="3"/>
+      <path d="M20 36h20M24 50h12" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M52 66h36" stroke="#b45309" stroke-width="4" stroke-dasharray="3 7" stroke-linecap="round"/>
+      <text x="66" y="92">Llei d'Ohm</text>
+    </g>
+    <!-- 4. Traçador de bucles (PTD I) -->
+    <g transform="translate(470 66)">
+      <rect width="132" height="104" rx="12" fill="#e6eefd" stroke="#1d4ed8" stroke-width="2"/>
+      <text x="66" y="25" font-family="JetBrains Mono, monospace" font-size="10.5" textLength="112" lengthAdjust="spacingAndGlyphs" fill="#1d4ed8">for i in range(3):</text>
+      <rect x="26" y="34" width="80" height="40" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/>
+      <rect x="27" y="47" width="78" height="13" fill="#bfdbfe"/>
+      <g font-family="JetBrains Mono, monospace" font-size="11"><text x="48" y="45">i</text><text x="84" y="45">s</text><text x="48" y="58">1</text><text x="84" y="58">1</text><text x="48" y="71">2</text><text x="84" y="71">3</text></g>
+      <text x="66" y="92">Traçador</text>
+    </g>
+    <!-- 5. Visualitzador de JOIN (PTD II) -->
+    <g transform="translate(38 182)">
+      <rect width="132" height="104" rx="12" fill="#efe9fc" stroke="#6d28d9" stroke-width="2"/>
+      <circle cx="54" cy="42" r="24" fill="#fff" stroke="#1e293b" stroke-width="2.5"/>
+      <circle cx="78" cy="42" r="24" fill="#fff" stroke="#1e293b" stroke-width="2.5"/>
+      <path d="M66 21.2a24 24 0 0 1 0 41.6a24 24 0 0 1 0-41.6z" fill="#6d28d9"/>
+      <circle cx="54" cy="42" r="24" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+      <circle cx="78" cy="42" r="24" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+      <text x="66" y="92">JOIN</text>
+    </g>
+    <!-- 6. Laboratori de contrasenyes (Digitalització) -->
+    <g transform="translate(182 182)">
+      <rect width="132" height="104" rx="12" fill="#e3f4f1" stroke="#0f766e" stroke-width="2"/>
+      <path d="M30 34v-8a12 12 0 0 1 24 0v8" fill="none" stroke="#1e293b" stroke-width="3.5"/>
+      <rect x="24" y="34" width="36" height="28" rx="5" fill="#0f766e" stroke="#1e293b" stroke-width="2.5"/>
+      <circle cx="42" cy="46" r="4" fill="#fff"/><path d="M42 48v7" stroke="#fff" stroke-width="3"/>
+      <g fill="#1e293b"><circle cx="74" cy="32" r="3.5"/><circle cx="84" cy="32" r="3.5"/><circle cx="94" cy="32" r="3.5"/><circle cx="104" cy="32" r="3.5"/><circle cx="114" cy="32" r="3.5"/></g>
+      <g><rect x="70" y="48" width="10" height="9" rx="2" fill="#0f766e"/><rect x="83" y="48" width="10" height="9" rx="2" fill="#0f766e"/><rect x="96" y="48" width="10" height="9" rx="2" fill="#0f766e"/><rect x="109" y="48" width="10" height="9" rx="2" fill="#cbd5e1"/></g>
+      <text x="66" y="92">Contrasenyes</text>
+    </g>
+    <!-- 7. Passaport Europeu (Unió Europea) -->
+    <g transform="translate(326 182)">
+      <rect width="132" height="104" rx="12" fill="#fdeaee" stroke="#be123c" stroke-width="2"/>
+      <rect x="44" y="12" width="44" height="60" rx="5" fill="#be123c" stroke="#1e293b" stroke-width="2.5"/>
+      <g fill="#fde68a">
+        <circle cx="66" cy="28" r="2.2"/><circle cx="73" cy="30" r="2.2"/><circle cx="78" cy="35" r="2.2"/><circle cx="80" cy="42" r="2.2"/><circle cx="78" cy="49" r="2.2"/><circle cx="73" cy="54" r="2.2"/><circle cx="66" cy="56" r="2.2"/><circle cx="59" cy="54" r="2.2"/><circle cx="54" cy="49" r="2.2"/><circle cx="52" cy="42" r="2.2"/><circle cx="54" cy="35" r="2.2"/><circle cx="59" cy="30" r="2.2"/>
+      </g>
+      <text x="66" y="92">Passaport</text>
+    </g>
+    <!-- 8. Lloc per a les que vindran -->
+    <g transform="translate(470 182)">
+      <rect width="132" height="104" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7 6"/>
+      <path d="M66 24v32M50 40h32" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+      <text x="66" y="92" fill="#475569">I més…</text>
+    </g>
+  </g>
+</svg>
