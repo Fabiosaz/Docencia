@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 336" role="img" aria-label="Qui et pot ajudar amb la seguretat a internet. AEPD, Agència Espanyola de Protecció de Dades: les teves dades personals, qui les té, per a què les fa servir i com pots demanar que les esborrin. INCIBE, Institut Nacional de Ciberseguretat: virus, estafes, comptes robats, consells i eines gratuïtes; línia d&#x27;ajuda gratuïta 017. El teu centre, tutor o tutora, orientació, professorat i família: sempre el primer pas, explica-ho a un adult de confiança. L&#x27;OSI és la part de l&#x27;INCIBE pensada per a la ciutadania.">
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#64748b"/></marker></defs>
+<rect width="720" height="336" rx="16" fill="#f8fafc"/>
+<text x="360" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Qui et pot ajudar amb la seguretat a internet</text>
+<rect x="24" y="56" width="208" height="230" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="128" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#1d4ed8" text-anchor="middle">AEPD</text>
+<text x="128" y="112" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="middle">Agència Espanyola de</text>
+<text x="128" y="130" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="middle">Protecció de Dades</text>
+<line x1="44" y1="140" x2="212" y2="140" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="128" y="168" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">Les teves dades personals:</text>
+<text x="128" y="190" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">qui les té, per a què les fa</text>
+<text x="128" y="212" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">servir i com pots demanar</text>
+<text x="128" y="234" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">que les esborrin.</text>
+<rect x="256" y="56" width="208" height="230" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="360" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#15803d" text-anchor="middle">INCIBE</text>
+<text x="360" y="112" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="middle">Institut Nacional de</text>
+<text x="360" y="130" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="middle">Ciberseguretat</text>
+<line x1="276" y1="140" x2="444" y2="140" stroke="#15803d" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="360" y="168" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">Virus, estafes, comptes</text>
+<text x="360" y="190" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">robats, consells i eines</text>
+<text x="360" y="212" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">gratuïtes. Línia d&#x27;ajuda</text>
+<text x="360" y="234" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">gratuïta: 017.</text>
+<rect x="488" y="56" width="208" height="230" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="592" y="88" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#b45309" text-anchor="middle">El teu centre</text>
+<text x="592" y="112" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="middle">Tutor o tutora, orientació,</text>
+<text x="592" y="130" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="middle">professorat i família</text>
+<line x1="508" y1="140" x2="676" y2="140" stroke="#b45309" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="592" y="168" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">Sempre el primer pas:</text>
+<text x="592" y="190" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">explica-ho a un adult de</text>
+<text x="592" y="212" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">confiança. No ho has de</text>
+<text x="592" y="234" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">resoldre tot tot sol.</text>
+<text x="360" y="316" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">L&#x27;OSI (Oficina de Seguretat de l&#x27;Internauta) és la part de l&#x27;INCIBE pensada per a la ciutadania.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 346" role="img" aria-label="Un desconegut et vol agregar: senyals d&#x27;alerta. Va molt de pressa: et diu que ets especial en pocs dies. Et demana secret: no ho diguis als teus pares, això és només entre nosaltres. Et demana coses: fotos, dades, codis o doblers, sovint amb una història que fa pena. No es deixa veure: no vol fer videotrucada o el perfil té poques fotos i és molt nou. Què fas: no acceptis qui no coneixes de debò, no enviïs res, bloqueja i denuncia el perfil i explica-ho a un adult.">
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#64748b"/></marker></defs>
+<rect width="720" height="346" rx="16" fill="#f8fafc"/>
+<text x="360" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Un desconegut et vol agregar: senyals d&#x27;alerta</text>
+<rect x="24" y="56" width="330" height="82" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="40" y="82" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#b91c1c" text-anchor="start">⚠ Va molt de pressa</text>
+<text x="40" y="106" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Et diu que ets especial o que</text>
+<text x="40" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">sou «ànimes bessones» en pocs dies.</text>
+<rect x="366" y="56" width="330" height="82" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="382" y="82" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#b91c1c" text-anchor="start">⚠ Et demana secret</text>
+<text x="382" y="106" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">«No ho diguis als teus pares»,</text>
+<text x="382" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">«això és només entre nosaltres».</text>
+<rect x="24" y="152" width="330" height="82" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="40" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#b91c1c" text-anchor="start">⚠ Et demana coses</text>
+<text x="40" y="202" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Fotos, dades, codis o doblers,</text>
+<text x="40" y="220" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">sovint amb una història que fa pena.</text>
+<rect x="366" y="152" width="330" height="82" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="382" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#b91c1c" text-anchor="start">⚠ No es deixa veure</text>
+<text x="382" y="202" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">No vol fer videotrucada o el perfil</text>
+<text x="382" y="220" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">té poques fotos i és molt nou.</text>
+<rect x="24" y="256" width="672" height="70" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="40" y="282" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#15803d" text-anchor="start">Què fas?</text>
+<text x="40" y="306" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="400" fill="#1e293b" text-anchor="start">No acceptis qui no coneixes de debò · no enviïs res · bloqueja i denuncia el perfil · explica-ho a un adult.</text>
+</svg>

@@ -66,7 +66,10 @@ La primera barrera de seguretat per protegir la privacitat dels nostres disposit
 
 La [Guia de privacitat i seguretat a internet](https://www.aepd.es/documento/guia-privacidad-y-seguridad-en-internet.pdf) (en castellà), elaborada per l'Agència Espanyola de Protecció de Dades (AEPD), l'Institut Nacional de Ciberseguretat (INCIBE) i l'Oficina de Seguretat de l'Internauta (OSI), recull consells i recomanacions sobre contrasenyes, patrons i gestors de contrasenyes.
 
-![Logotips de l'AEPD, l'INCIBE i l'OSI](img/d5/aepd-incibe-osi.png){ width="480" }
+<figure markdown="span">
+  ![Tres caixes: l'AEPD s'ocupa de les dades personals; l'INCIBE, de virus, estafes i comptes robats, amb la línia gratuïta 017; i el centre (tutor o tutora, orientació, professorat i família) és sempre el primer pas](img/d5/qui-ens-ajuda.svg){ width="720" }
+  <figcaption>Qui et pot ajudar. L'OSI, que surt a moltes guies, és la part de l'INCIBE per a la ciutadania.</figcaption>
+</figure>
 
 Aquestes són, al meu parer, les dues recomanacions més importants:
 
@@ -99,9 +102,12 @@ Com que bona part de la seguretat depèn de l'accés controlat als dispositius m
 
 Ara bé, quan tenim moltes contrasenyes, pot ser complicat recordar-les totes. Per gestionar-les i no oblidar-les, sense caure en la temptació d'apuntar-les, d'usar claus fàcils de recordar o de repetir la mateixa contrasenya a tot arreu, hi ha eines que ens permeten guardar totes les claus de manera segura. Només hem de recordar una única contrasenya: la d'accés al gestor de contrasenyes.
 
-![Logotip del gestor de contrasenyes NordPass](img/d5/nordpass.png){ width="360" }
+<figure markdown="span">
+  ![Esquema: tu recordes només la contrasenya mestra; el gestor, una caixa forta xifrada, guarda una contrasenya diferent per al correu, l'institut, la xarxa social i la botiga. Avís: si algú endevina la mestra ho té tot](img/d5/gestor-contrasenyes.svg){ width="720" }
+  <figcaption>Un gestor de contrasenyes: una sola clau per recordar i una contrasenya diferent per a cada lloc.</figcaption>
+</figure>
 
-[NordPass](https://nordpass.com/es/) és una de les millors eines d'aquest tipus.
+N'hi ha de gratuïts i de pagament. Els navegadors i els sistemes dels mòbils en solen dur un d'integrat, i l'INCIBE en recull a la categoria «Gestor de contraseñas» de les seves [eines gratuïtes](https://www.incibe.es/ciudadania/herramientas). Tria'n un de conegut, baixa'l de la botiga oficial i protegeix-lo amb una contrasenya mestra molt robusta i l'autenticació en dos passos.
 
 !!! example "Exercici 5.2. Contrasenyes segures"
     Aquestes són deu de les contrasenyes més habituals. Indica en cada cas si la contrasenya és segura o no, i per què.
@@ -129,18 +135,19 @@ En cas de pèrdua del mòbil, hi ha **eines antirobatori** que permeten, per exe
 
 ### 5.1.2. Eines de protecció
 
-Aquí tens una selecció d'eines gratuïtes recollides al web de l'[INCIBE](https://www.incibe.es/ciudadania/herramientas) que et poden ajudar a protegir els teus dispositius i a comprovar-ne la privacitat. És important tenir en compte que **les aplicacions s'han de descarregar sempre des de les botigues oficials** i s'han de mantenir actualitzades.
+L'INCIBE manté una pàgina d'[eines gratuïtes](https://www.incibe.es/ciudadania/herramientas) (en castellà) ordenada per **finalitats**. No cal aprendre noms d'aplicacions, que canvien cada any: el que has de saber és **quin tipus d'eina** necessites per a cada problema. Les aplicacions s'han de baixar **sempre de les botigues oficials** i s'han de mantenir actualitzades.
 
-Aquestes són algunes de les millors opcions:
-
-| Finalitat | Eina | Sistema |
+| Vull... | Tipus d'eina | On la trobes |
 | --- | --- | --- |
-| Protecció davant d'accessos no desitjats | [Secure Gallery](https://www.osi.es/es/herramientas-gratuitas/secure-gallery) | Android |
-| Gestió de contrasenyes | [LastPass](https://www.incibe.es/ciudadania/herramientas/lastpass) | Android, iOS |
-| Detecció d'accessos o usos no controlats | Lock It Tight | Android, iOS |
-| Antivirus | [Malwarebytes Mobile Security](https://www.incibe.es/ciudadania/herramientas/malwarebytes-antimalware) | Android, iOS |
-| Anàlisi i neteja | Clean Master | Android |
-| Xifratge per a ordinadors | [Windows](https://www.incibe.es/ciudadania/blog/cifrado-y-almacenamiento-seguro-de-ficheros-paso-paso), macOS | Ordinador |
+| Detectar virus i programes maliciosos | **Antivirus** | Eines gratuïtes de l'INCIBE, categoria «Antivirus y cleaners» |
+| Guardar moltes contrasenyes diferents | **Gestor de contrasenyes** | Integrat al navegador o al mòbil, o a la categoria «Gestor de contraseñas» |
+| Que no m'entrin al compte encara que sàpiguen la contrasenya | **Autenticació en dos passos** | A la configuració de seguretat de cada compte (correu, xarxes socials...) |
+| Trobar, bloquejar o esborrar el mòbil si el perd | **Antirobatori** | L'eina de localitzar del sistema del mòbil, o la categoria «Antirrobo» |
+| Que ningú no pugui llegir les meves dades si em roben el dispositiu | **Xifratge** | A la configuració del mòbil o de l'ordinador ([guia de l'INCIBE per a Windows](https://www.incibe.es/ciudadania/blog/cifrado-y-almacenamiento-seguro-de-ficheros-paso-paso)) |
+| No perdre les fotos i els documents | **Còpia de seguretat** | Al núvol o a un disc extern; categoria «Copias de seguridad» |
+
+!!! warning "Les aplicacions també desapareixen"
+    Una eina que avui és popular pot deixar de ser segura. Per exemple, el febrer de 2020 Google va retirar de Google Play totes les aplicacions de Cheetah Mobile, l'empresa que feia **Clean Master**, un «netejador» de mòbils molt conegut ([Xataka Android](https://www.xatakandroid.com/aplicaciones-android/google-play-store-elimina-todas-aplicaciones-cheetah-mobile-creadores-clean-master-quickpic), en castellà). Per això val més fer servir les eines que ja duu el sistema i les de llistes oficials, i revisar de tant en tant les que tens instal·lades.
 
 ## 5.2. Seguretat de les dades
 
@@ -183,9 +190,12 @@ Les xarxes socials són un terreny on la identitat i la reputació estan molt ex
 - **Publicacions amb cura**: pensa-t'ho abans de publicar. No comparteixis informació personal sensible ni fotografies compromeses.
 - **Contactes**: tria bé qui acceptes com a amic o contacte a les xarxes socials. No tothom ha de tenir accés a tota la teva vida a internet.
 
-![Cartell del documental de Netflix «El estafador de Tinder»](img/d5/estafador-tinder.jpg){ width="520" }
+<figure markdown="span">
+  ![Quatre senyals d'alerta d'un desconegut que et vol agregar: va molt de pressa, et demana secret, et demana coses (fotos, dades, codis o doblers) i no es deixa veure. Què fas: no acceptar-lo, no enviar res, bloquejar i denunciar el perfil i explicar-ho a un adult](img/d5/contacte-desconegut.svg){ width="720" }
+  <figcaption>Senyals d'alerta d'un contacte desconegut. Si en veus un, atura't i demana ajuda.</figcaption>
+</figure>
 
-El documental *El estafador de Tinder* (Netflix) il·lustra molt bé aquest darrer punt.
+El documental *The Tinder Swindler* (Netflix, 2022) explica el cas d'un estafador que enganyava persones adultes a través d'una aplicació de cites: mostra que aquests senyals també enganyen els adults.
 
 ## 5.3. Seguretat en la salut física i mental
 
@@ -197,9 +207,10 @@ Assegura't que els dispositius digitals estan col·locats de manera adequada per
 
 Passar moltes hores davant de pantalles pot causar fatiga visual. Fer descansos regulars i ajustar la il·luminació de la pantalla hi pot ajudar.
 
-![Infografia de les lesions derivades de l'ús prolongat del mòbil: mals de cap, dolor al coll i a l'esquena, alteracions de la columna i inflamació dels nervis del braç i la mà](img/d5/lesions-us-mobil.png){ width="560" }
-
-*Font de la imatge: [Quiromasaje Jesús Fernández](https://jesusfernandezquiromasaje.es/).*
+<figure markdown="span">
+  ![Dues figures. A l'esquerra, amb el cap cot mirant el mòbil durant hores: mal de cap, dolor de coll i d'esquena, columna forçada i braç i mà inflamats. A la dreta, millor: pantalla més amunt amb el cap recte, esquena recolzada, descansos i límit de temps](img/d5/postura-mobil.svg){ width="720" }
+  <figcaption>L'ús prolongat del mòbil amb el cap cot pot provocar mals de cap, dolor de coll i d'esquena, problemes de columna i inflamació dels nervis del braç i la mà.</figcaption>
+</figure>
 
 ### 5.3.2. Salut mental
 
@@ -628,6 +639,106 @@ Exercicis per repassar tota la unitat, del més fàcil (★) al més difícil (�
         - Acaba dient **on demanar ajuda**: professorat, tutor o tutora, família i el **017**.
         - No té cap consell fals o perillós (per exemple, «accepta tothom a les xarxes»).
 
+### E. Llegeix els esquemes i tria l'eina
+
+!!! example "Repàs 5.31 ★ Qui m'ajuda?"
+    Mira l'esquema «Qui et pot ajudar» (apartat 5.1.1). Per a cada cas, digues a qui acudiries **primer** i a qui **després**.
+
+    1. Una web on et vas registrar fa anys no vol esborrar el teu compte amb les teves dades.
+    2. Has rebut un SMS d'un «banc» que et demana una clau i no saps si és una estafa.
+    3. Un grup de classe es riu cada dia d'un company amb mems seus.
+
+    ??? success "Solució"
+        1. Primer, reclama a la mateixa web. Si no ho esborra, l'**AEPD** (protecció de dades personals). Si tens dubtes, demana ajuda a la família.
+        2. **No responguis ni cliquis res.** Explica-ho a la família i, si tens dubtes, telefona al **017** (INCIBE).
+        3. És **ciberassetjament**: primer, el **centre** (tutor o tutora, orientació). També la família i, si cal, el **017**.
+
+!!! example "Repàs 5.32 ★ Vertader o fals: el gestor de contrasenyes"
+    Mira l'esquema del gestor de contrasenyes i digues si és vertader (V) o fals (F):
+
+    1. Amb un gestor has de recordar totes les contrasenyes.
+    2. El gestor guarda una contrasenya diferent per a cada lloc.
+    3. La contrasenya mestra pot ser curta perquè el gestor ja és segur.
+    4. Si algú sap la contrasenya mestra, pot entrar a tots els teus comptes.
+    5. Va bé activar l'autenticació en dos passos al gestor.
+
+    ??? success "Solució"
+        1. **F**: només n'has de recordar una, la mestra.
+        2. **V**.
+        3. **F**: ha de ser **molt robusta**, perquè protegeix totes les altres.
+        4. **V**: per això és tan important.
+        5. **V**: així, encara que algú sàpiga la mestra, li falta el segon codi.
+
+!!! example "Repàs 5.33 ★ Quina eina necessit?"
+    Fes servir la taula de 5.1.2. Digues quin **tipus d'eina** necessita cada persona:
+
+    1. En Joan sempre fa servir la mateixa contrasenya perquè no les recorda.
+    2. La Maria ha perdut el mòbil a la platja.
+    3. En Pau té por de perdre les fotos del viatge si se li espatlla l'ordinador.
+    4. A la Laura li han robat la contrasenya del correu i vol que no li tornin a entrar.
+    5. L'ordinador d'en Marc va molt lent i li surten finestres estranyes.
+
+    ??? success "Solució"
+        1. **Gestor de contrasenyes**. 2. **Antirobatori** (l'eina de localitzar el mòbil). 3. **Còpia de seguretat**. 4. Canviar la contrasenya i activar l'**autenticació en dos passos**. 5. **Antivirus** (i, si no se'n surt, demanar ajuda).
+
+!!! example "Repàs 5.34 ★ Els senyals d'alerta"
+    Relaciona cada missatge amb el **senyal d'alerta** de l'esquema (va molt de pressa · et demana secret · et demana coses · no es deixa veure):
+
+    1. «Ara no puc fer videotrucada, tenc la càmera espatllada.»
+    2. «Fa dos dies que parlam i ja sé que ets la persona de la meva vida.»
+    3. «Envia'm el codi que t'arribarà per SMS, és per a un joc.»
+    4. «No ho diguis a ningú, no ho entendrien.»
+
+    ??? success "Solució"
+        1. **No es deixa veure**. 2. **Va molt de pressa**. 3. **Et demana coses** (el codi serveix per entrar al teu compte). 4. **Et demana secret**.
+
+!!! example "Repàs 5.35 ★ Postura correcta"
+    Mira l'esquema de la postura. Escriu **dos** canvis que pot fer una persona que mira el mòbil amb el cap cot durant dues hores seguides.
+
+    ??? success "Solució"
+        Dos d'aquests: **alçar la pantalla** per dur el cap recte; **recolzar l'esquena**; **fer descansos** (alçar la vista i moure's); posar-se un **límit de temps**.
+
+!!! example "Repàs 5.36 ★★ Per què tipus i no noms?"
+    La taula de 5.1.2 diu «tipus d'eina» i no diu noms d'aplicacions. Explica amb les teves paraules **per què**, fent servir el cas de Clean Master.
+
+    ??? success "Solució"
+        Perquè les aplicacions **canvien**: n'apareixen de noves i algunes deixen de ser segures o desapareixen. Clean Master era molt conegut i el 2020 Google el va retirar de Google Play. Si saps **quin tipus** d'eina necessites, en pots cercar una de vigent a una llista oficial (com la de l'INCIBE) o fer servir la que ja duu el sistema.
+
+!!! example "Repàs 5.37 ★★ Una aplicació sospitosa"
+    Un company et passa un enllaç per baixar, fora de la botiga oficial, una aplicació que «neteja el mòbil i el fa anar el doble de ràpid». Escriu **tres motius** per no instal·lar-la i què faries en lloc seu.
+
+    ??? success "Solució"
+        Motius: (1) no ve de la **botiga oficial**, i pot dur programes maliciosos; (2) promet massa («el doble de ràpid») i no saps qui l'ha feta; (3) pot demanar **permisos** per llegir les teves dades. En lloc seu: esborra les aplicacions i les fotos que no necessites, **actualitza** el mòbil i fes servir les eines que ja duu el sistema. Si hi ha un problema de debò, demana ajuda.
+
+!!! example "Repàs 5.38 ★★ Ordena els passos"
+    A la Joana li han entrat a Instagram i publiquen coses en nom seu. Ordena aquests passos:
+
+    a) Activar l'autenticació en dos passos.
+    b) Avisar els contactes que no facin cas dels missatges estranys.
+    c) Canviar la contrasenya per una de nova i robusta (si encara pot entrar) o demanar recuperar el compte.
+    d) Explicar-ho a un adult de confiança.
+
+    ??? success "Solució"
+        Un ordre raonable: **d → c → a → b**. Primer demana ajuda (d); després recupera el control canviant la contrasenya (c); després posa l'autenticació en dos passos perquè no tornin a entrar (a); i avisa els contactes (b). Si ho fas en un altre ordre però recuperes el compte abans d'activar els dos passos, també és correcte.
+
+!!! example "Repàs 5.39 ★★ Dissenya un senyal nou"
+    A l'esquema dels senyals d'alerta n'hi ha quatre. Inventa'n un **cinquè** amb un títol curt i un exemple de missatge.
+
+    ??? success "Solució"
+        Resposta oberta. Exemples vàlids: **«Et vol treure de l'aplicació»** («parlem per una altra aplicació on no ens vegin»); **«Et fa sentir culpable»** («si no m'ho envies és que no confies en mi»); **«Et fa regals»** («t'he fet una recàrrega al joc, ara em deus un favor»). Ha de ser un comportament que serveixi per **manipular** o **aïllar** la persona.
+
+!!! example "Repàs 5.40 ★★★ El cartell de l'aula"
+    Fes un cartell (en paper o amb una eina digital) que uneixi **dos** dels esquemes de la unitat en un de sol, per penjar a l'aula de 1r d'ESO. Ha de tenir un títol, com a màxim 30 paraules i dir **on demanar ajuda**.
+
+    ??? success "Solució"
+        Comprova que el teu cartell:
+
+        - Té un **títol** curt i clar.
+        - Agafa idees de **dos esquemes** (per exemple, el gestor de contrasenyes i els senyals d'alerta) i no copia tot el text.
+        - Té **30 paraules o menys**, es llegeix des de lluny i no té faltes.
+        - Diu **on demanar ajuda**: professorat, família i el **017**.
+        - No té fotos de persones reals ni dades personals.
+
 ## 5.5. Pràctica guiada: revisa la seguretat i la privacitat del teu mòbil
 
 En aquesta pràctica faràs una **revisió de seguretat** d'un mòbil i ompliràs una fitxa. No has de lliurar cap captura de pantalla ni cap dada personal: només la fitxa amb **sí / no** i les millores que proposes.
@@ -738,4 +849,4 @@ Cada punt val **1 punt** (total: 10).
 ---
 
 !!! quote "Font"
-    Unitat traduïda i adaptada de [«Tema 5. Seguridad y bienestar digital»](https://lopegonzalez.es/eso-y-bachillerato/digitalizacion-4o-eso/tema-5-seguridad-y-bienestar-digital/), de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis: traducció al català, adaptació al currículum de les Illes Balears, reorganització del format i afegit el requadre «Si necessites ajuda». Els enllaços externs són en castellà. El resum «En poques paraules», el vocabulari, els esquemes de les tres proteccions i de la contrasenya a partir d'una frase (SVG propis, CC BY-NC-SA 4.0), els exercicis de repàs (5.4) i la pràctica guiada (5.5) són d'elaboració pròpia. Els logotips, el cartell i la infografia de la unitat són de les seves entitats o autors; es revisaran més endavant per substituir-los per material propi o amb llicència lliure.
+    Unitat traduïda i adaptada de [«Tema 5. Seguridad y bienestar digital»](https://lopegonzalez.es/eso-y-bachillerato/digitalizacion-4o-eso/tema-5-seguridad-y-bienestar-digital/), de Lope González Vázquez ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)). Canvis: traducció al català, adaptació al currículum de les Illes Balears, reorganització del format i afegit el requadre «Si necessites ajuda». Els enllaços externs són en castellà. El resum «En poques paraules», el vocabulari, els esquemes de les tres proteccions i de la contrasenya a partir d'una frase (SVG propis, CC BY-NC-SA 4.0), els exercicis de repàs (5.4) i la pràctica guiada (5.5) són d'elaboració pròpia. Els esquemes de qui et pot ajudar, del gestor de contrasenyes, dels senyals d'alerta i de la postura (SVG propis, CC BY-NC-SA 4.0) substitueixen els logotips, el cartell i la infografia de tercers de l'original, i la taula d'eines de 5.1.2 s'ha refet per tipus d'eina a partir de la pàgina d'eines gratuïtes de l'INCIBE (consultada el gener de 2027), sense recomanar aplicacions concretes.

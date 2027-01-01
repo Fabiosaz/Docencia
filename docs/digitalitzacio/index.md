@@ -44,7 +44,7 @@ Aquests blocs es desenvolupen en set unitats i un projecte per trimestre:
 
     [Seguretat i benestar digital](u5-seguretat-i-benestar.md)
 
-    Protegir els dispositius, les dades i la salut física i mental. 30 exercicis de repàs i pràctica: revisa la seguretat del teu mòbil.
+    Protegir els dispositius, les dades i la salut física i mental. 40 exercicis de repàs (10 amb esquemes) i pràctica: revisa la seguretat del teu mòbil.
 
 -   :material-bullhorn-outline: Projecte · 2n trimestre
 

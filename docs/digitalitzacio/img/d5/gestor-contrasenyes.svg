@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="Com funciona un gestor de contrasenyes. Tu recordes només una contrasenya mestra, llarga i que no has fet servir enlloc més. El gestor, una caixa forta xifrada, guarda i omple per tu les altres contrasenyes, una diferent per a cada lloc (correu, institut, xarxa social, botiga), i en pot crear de noves. Avís: si algú endevina la contrasenya mestra ho té tot; fes-la molt robusta, activa l&#x27;autenticació en dos passos i no la diguis a ningú.">
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#64748b"/></marker></defs>
+<rect width="720" height="330" rx="16" fill="#f8fafc"/>
+<text x="360" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">Com funciona un gestor de contrasenyes</text>
+<rect x="24" y="70" width="180" height="150" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="114" y="100" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">Tu recordes</text>
+<text x="114" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle">NOMÉS UNA</text>
+<text x="114" y="146" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">contrasenya mestra,</text>
+<text x="114" y="166" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">llarga i que no has</text>
+<text x="114" y="186" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">fet servir enlloc més</text>
+<line x1="208" y1="145" x2="262" y2="145" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="270" y="60" width="180" height="170" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="360" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1d4ed8" text-anchor="middle">El gestor</text>
+<text x="360" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">(una «caixa forta»</text>
+<text x="360" y="134" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">xifrada)</text>
+<text x="360" y="166" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">guarda i omple</text>
+<text x="360" y="186" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">les altres per tu</text>
+<text x="360" y="212" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">i en pot crear de noves</text>
+<line x1="454" y1="145" x2="512" y2="75" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="516" y="56" width="180" height="34" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="606" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="middle">Correu: Xq7#…</text>
+<line x1="454" y1="145" x2="512" y2="119" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="516" y="100" width="180" height="34" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="606" y="122" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="middle">Institut: 9vL!…</text>
+<line x1="454" y1="145" x2="512" y2="163" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="516" y="144" width="180" height="34" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="606" y="166" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="middle">Xarxa social: m2&amp;P…</text>
+<line x1="454" y1="145" x2="512" y2="207" stroke="#64748b" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="516" y="188" width="180" height="34" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="606" y="210" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="middle">Botiga: Tz4%…</text>
+<rect x="24" y="252" width="672" height="60" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="360" y="276" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#b91c1c" text-anchor="middle">Si algú endevina la contrasenya mestra, ho té tot:</text>
+<text x="360" y="298" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1e293b" text-anchor="middle">fes-la molt robusta, activa l&#x27;autenticació en dos passos i no la diguis a ningú.</text>
+</svg>

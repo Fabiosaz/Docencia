@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 406" role="img" aria-label="El mòbil i el cos: com el mires importa. A l&#x27;esquerra, malament: una persona amb el cap cot durant hores mirant el mòbil a l&#x27;altura de la cintura; riscs: mal de cap, dolor de coll i d&#x27;esquena, columna forçada i braç i mà inflamats. Com més inclinat el cap, més força fa el coll. A la dreta, millor: pantalla més amunt amb el cap recte, esquena recolzada, descansos per alçar la vista i moure&#x27;s, i un límit de temps. Amb l&#x27;ordinador, cadira i taula adequades.">
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#64748b"/></marker></defs>
+<rect width="720" height="406" rx="16" fill="#f8fafc"/>
+<text x="360" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">El mòbil i el cos: com el mires importa</text>
+<rect x="24" y="56" width="330" height="330" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="189" y="80" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#b91c1c" text-anchor="middle">✗ Cap cot durant hores</text>
+<circle cx="132" cy="110" r="18" fill="#ffffff" stroke="#b91c1c" stroke-width="3"/>
+<path d="M126 128 Q 106 140 102 170 L 102 250" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+<path d="M104 160 L 140 196 L 166 186" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+<rect x="162" y="172" width="12" height="22" rx="2" fill="#1e293b" transform="rotate(-20 168 183)"/>
+<line x1="142" y1="116" x2="164" y2="176" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M102 250 L 86 300 M102 250 L 126 300" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+<text x="206" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="start">Mal de cap</text>
+<text x="206" y="168" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="start">Dolor de coll</text>
+<text x="206" y="188" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">i d&#x27;esquena</text>
+<text x="206" y="228" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="start">Columna forçada</text>
+<text x="206" y="264" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="start">Braç i mà</text>
+<text x="206" y="284" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">inflamats</text>
+<rect x="366" y="56" width="330" height="330" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="531" y="80" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#15803d" text-anchor="middle">✓ Millor així</text>
+<circle cx="450" cy="96" r="18" fill="#ffffff" stroke="#15803d" stroke-width="3"/>
+<path d="M450 114 L 450 250" fill="none" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+<path d="M450 140 L 486 160 L 500 104" fill="none" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+<rect x="494" y="84" width="12" height="22" rx="2" fill="#1e293b"/>
+<line x1="464" y1="96" x2="494" y2="95" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M450 250 L 426 300 M450 250 L 466 300" fill="none" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+<text x="548" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="start">Pantalla més</text>
+<text x="548" y="152" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">amunt, cap recte</text>
+<text x="548" y="192" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="start">Esquena recolzada</text>
+<text x="548" y="228" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="start">Descansos: alça</text>
+<text x="548" y="248" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">la vista i mou-te</text>
+<text x="548" y="288" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="start">Límit de temps</text>
+<text x="189" y="364" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">Com més inclinat el cap, més força fa el coll.</text>
+<text x="531" y="364" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">Amb l&#x27;ordinador: cadira i taula adequades.</text>
+</svg>
