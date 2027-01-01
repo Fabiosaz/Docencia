@@ -362,6 +362,12 @@ Feina d'una tasca programada diferent de la de continguts (dies senars). No toca
   - Targetes a l'índex d'Aplicacions i a la portada, i secció nova «Aplicacions per practicar» al final de l'índex de Digitalització (sense tocar cap unitat).
   - QA: `mkdocs build --strict` sense avisos; axe (WCAG 2.1 A/AA) sense incidències a la portada, Aplicacions, índex de Digitalització i l'app nova, en clar a 1280 px i en fosc a 375 px; sense desbordament horitzontal ni errors de JavaScript.
 
+- **2027-01-01** (D9, revisió visual de les apps):
+  - **Targetes de colors per matèria**: a l'índex d'Aplicacions i a la portada, cada targeta d'app té ara el color de la seva matèria (vora, etiqueta i fons de la icona), en clar i en fosc, en lloc de ser totes grana. La marca és una classe a la icona (`:material-gate-and:{ .app-tec }`; també `.app-dig`, `.app-ptd1`, `.app-ptd2`, `.app-ue`), i les regles són al final d'`extra.css`. Llegenda de colors a l'índex d'Aplicacions.
+  - **Il·lustració nova** de l'índex d'Aplicacions (`aplicacions/img/aplicacions-mosaic.svg`, 6,5 KB, fons `#f8fafc`, text alternatiu i peu): una finestra amb un requadre per a cada app, del color de la seva matèria, i un requadre buit «I més…» per a les futures. Substitueix `aplicacions.svg`, que només mostrava les dues primeres apps (queda a l'historial de git).
+  - **Error corregit**: la icona d'enllaç extern del títol del Passaport Europeu prenia l'estil de la icona gran de la targeta (requadre de color i mida doble); ara té la mida del text.
+  - QA: `mkdocs build --strict` sense avisos; axe (WCAG 2.1 A/AA) sense incidències a la portada i a Aplicacions, en clar a 1280 px i en fosc a 375 px; sense desbordament horitzontal ni errors de JavaScript. No s'ha tocat cap text d'unitat.
+
 ### Pròximes passes (una per execució)
 
 | # | Feina | Estat |
@@ -373,7 +379,9 @@ Feina d'una tasca programada diferent de la de continguts (dies senars). No toca
 | D5 | Enllaçar cada app des de l'índex de la seva matèria (targeta, sense tocar el text de la unitat) | Fet (2026-12-27) |
 | D7 | App per a **PTD II** (p. ex. visualitzador de consultes SQL o de JOIN sobre una taula petita) | Fet (2026-12-29) |
 | D8 | App per a **Digitalització** (p. ex. comprovador de la força d'una contrasenya, sense enviar res) | Fet (2026-12-31) |
-| D9 | Revisió visual de conjunt: coherència de les targetes de les apps i il·lustració per a la portada d'Aplicacions amb les apps noves | Pendent |
+| D9 | Revisió visual de conjunt: coherència de les targetes de les apps i il·lustració per a la portada d'Aplicacions amb les apps noves | Fet (2027-01-01) |
+| D10 | App per a **PTD I U6** (cadenes): índexs i talls (`s[i]`, `s[a:b:c]`) amb les posicions positives i negatives a la vista, resultats generats amb Python | Pendent |
+| D11 | Revisió de les pàgines de cada app: capçalera amb el color i l'etiqueta de la seva matèria (ara totes diuen «Aplicacions interactives» en grana) | Pendent |
 | D6 | Canviar l'enllaç del Passaport Europeu quan la web de l'institut passi de `/web_new/` a l'arrel del domini | Pendent (depèn del centre) |
 
 ### Decisions per revisar
@@ -394,3 +402,5 @@ Feina d'una tasca programada diferent de la de continguts (dies senars). No toca
 - **D-14. Sense `ORDER BY`**: les consultes són les de la unitat; l'ordre del resultat és el de SQLite i es diu a la pàgina que a MySQL pot canviar.
 - **D-15. Criteris del nivell de les contrasenyes** fets per a l'aplicació (no són d'una norma oficial): 26 + 26 + 10 + 33 possibilitats per lloc i llindars de 8, 12 i 16 caràcters. S'han triat perquè els resultats coincideixin amb les solucions del repàs 5.5 de la unitat. No hi ha diccionari: la pàgina diu que l'app no sap si és una paraula o un nom.
 - **D-16. Velocitat d'atac triable** (mil, un milió o mil milions per segon) i presentada com a suposició, en lloc d'una xifra «real», per no donar una dada que no es pot verificar amb una font de la unitat.
+- **D-17. Color de les targetes d'apps segons la matèria** (no el grana de la secció): facilita relacionar cada app amb la seva matèria i fa el conjunt coherent amb els índexs de matèria. El Conversor de bases (Tecnologia i PTD I) té el color de Tecnologia, la primera que figura a l'etiqueta. El Passaport Europeu manté el grana de la secció perquè la Unió Europea no és cap matèria d'aquesta web.
+- **D-18. La il·lustració antiga d'Aplicacions s'ha esborrat** del repositori en lloc de conservar-la sense ús; es pot recuperar de l'historial de git (commit anterior a `900dfa5`).
