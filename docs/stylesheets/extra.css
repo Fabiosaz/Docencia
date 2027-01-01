@@ -442,3 +442,6 @@ body[data-md-color-scheme="slate"] .md-typeset .grid.cards.unitats > ul > li:has
 .md-typeset ul.llegenda-apps li { margin: 0; display: flex; align-items: center; gap: .35rem; }
 .md-typeset ul.llegenda-apps li::before { content: ""; width: .8rem; height: .8rem; border-radius: 3px; background: var(--c); }
 body[data-md-color-scheme="slate"] .md-typeset ul.llegenda-apps li::before { background: var(--c-fosc); }
+/* Icona d'enllaç extern dins el títol d'una targeta: mida de text, sense el requadre de la icona principal */
+.md-typeset .grid.cards.unitats > ul > li > p:nth-child(2) .twemoji { width: .9em; height: .9em; padding: 0; background: none; border-radius: 0; vertical-align: -.05em; margin-left: .15em; color: var(--md-typeset-a-color); }
+.md-typeset .grid.cards.unitats > ul > li > p:nth-child(2) .twemoji svg { width: .9em; height: .9em; }
