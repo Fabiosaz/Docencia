@@ -13,8 +13,10 @@ En aquest projecte construireu la **maqueta d'un espai** (una habitació, una cu
 !!! abstract "Què heu de lliurar"
     1. La **maqueta** funcionant, amb les dues micro:bit.
     2. Els **programes** de les dues plaques (fitxer `.hex` de MakeCode o `.py` de l'Editor de Python).
-    3. Un **dossier breu** (PDF, 4-6 pàgines) amb les fases de la unitat 1: l'encàrrec, la taula de funcions, l'esquema de connexions, el diagrama de flux, la taula de proves, el pressupost de components i la declaració d'ús de la IA.
+    3. Un **dossier breu** (PDF, unes 6-8 pàgines amb les fotos i els esquemes) amb les fases de la unitat 1: l'encàrrec, la taula de funcions, l'esquema de connexions, el diagrama de flux, la taula de proves, el pressupost de components i la declaració d'ús de la IA.
     4. Una **presentació** de 4 minuts a classe, amb una pregunta individual a cada membre del grup.
+
+    Descarregau la plantilla del dossier en format [ODT (LibreOffice)](fitxers/plantilla-projecte-2t.odt) o [DOCX (Word, Google Docs)](fitxers/plantilla-projecte-2t.docx). Té un apartat per a cada fase (l'encàrrec, la taula de funcions, l'esquema i el càlcul de resistències, l'esbós de la maqueta, el diagrama de flux, on es compleix cada requisit, la construcció, la taula de proves, el pressupost, l'avaluació i la declaració d'ús de la IA) i la llista de comprovació. Cada apartat indica a quina sessió s'omple. En acabar, exportau-la a PDF per lliurar-la.
 
 ## P.1. L'esquema comú
 
@@ -279,7 +281,7 @@ Les fases són les del procés de resolució de problemes de la [unitat 1](u1-re
 | 3 | Programació (I) | Diagrama de flux i les dues primeres funcions funcionant a la placa, sense maqueta |
 | 4 | Construcció | Maqueta construïda i components fixats; tercera funció i mode manual programats |
 | 5 | Programació (II) | Ràdio i central funcionant; constants amb nom |
-| 6 | Proves i dossier | Taula de proves completa, errors corregits, dossier gairebé acabat |
+| 6 | Proves i dossier | Taula de proves completa, errors corregits, [dossier](fitxers/plantilla-projecte-2t.docx) gairebé acabat |
 | 7 | Presentació | 4 minuts per grup, demostració de la maqueta i una pregunta a cada membre |
 
 !!! tip "Repartiu la feina, però no el coneixement"
@@ -441,4 +443,4 @@ Total: **10 punts**. Programar amb blocs o amb Python **no canvia la nota**. La 
 ---
 
 !!! quote "Fonts i llicència"
-    Projecte elaborat per a aquesta web (enunciat, encàrrecs, exemple resolt, exercicis, esquemes i rúbrica propis), a partir del repte 6.2 de la [unitat 6](u6-control-robotica-iot.md) i amb les fases de projecte de la [unitat 1](u1-resolucio-problemes.md). Les funcions de MicroPython segueixen la [documentació de MicroPython per a la micro:bit](https://microbit-micropython.readthedocs.io/) (mòduls `microbit`, `radio` i `music`); els noms dels blocs són els de l'editor [MakeCode](https://makecode.microbit.org/) en anglès. Els programes de l'exemple i dels exercicis P.7 i P.10 s'han provat amb Python 3 i una simulació de la llibreria de la micro:bit, no amb plaques reals. Els valors dels components (tensions dels LED, corrents) són valors d'exemple per fer els càlculs. Llicència: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca).
+    Projecte elaborat per a aquesta web (enunciat, encàrrecs, exemple resolt, exercicis, esquemes i rúbrica propis), a partir del repte 6.2 de la [unitat 6](u6-control-robotica-iot.md) i amb les fases de projecte de la [unitat 1](u1-resolucio-problemes.md). Les funcions de MicroPython segueixen la [documentació de MicroPython per a la micro:bit](https://microbit-micropython.readthedocs.io/) (mòduls `microbit`, `radio` i `music`); els noms dels blocs són els de l'editor [MakeCode](https://makecode.microbit.org/) en anglès. Els programes de l'exemple i dels exercicis P.7 i P.10 s'han provat amb Python 3 i una simulació de la llibreria de la micro:bit, no amb plaques reals. Els valors dels components (tensions dels LED, corrents) són valors d'exemple per fer els càlculs. La plantilla del dossier és pròpia i s'ha generat amb Pandoc a partir d'un original en Markdown. Llicència: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca).
