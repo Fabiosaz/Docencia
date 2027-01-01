@@ -25,7 +25,7 @@ Els exercicis es diuen **B6.n** per no confondre'ls amb els «Repàs 6.n» de la
     - **Torna a carregar `institut.sql`** quan un apartat ho digui: els resultats de les solucions corresponen a les dades originals. Els apartats F i H modifiquen la base de dades.
     - Escriu la consulta, executa-la i compara el resultat **fila per fila** amb el de la solució. Si el resultat coincideix però la consulta és diferent, no passa res: sovint hi ha més d'una manera correcta de resoldre-ho.
     - Si et surt un error, llegeix-ne el missatge: et diu la columna o la paraula on s'ha aturat el gestor.
-    - Totes les solucions s'han executat amb MariaDB 10.11. Amb MySQL 8 els resultats són els mateixos; en canvi, els missatges d'error poden tenir un text diferent i, per això, aquí s'expliquen amb paraules.
+    - Totes les solucions s'han executat amb MariaDB 10.11 i s'han tornat a comprovar amb MySQL 8.0 (mode per defecte, amb `ONLY_FULL_GROUP_BY`): els resultats són els mateixos. Només canvien el text d'alguns missatges d'error, que aquí s'expliquen amb paraules, i l'ordre de les files quan la consulta agrupa però no té `ORDER BY` (B6.9 i B6.35).
 
 ## A. Llegeix i preveu (sense ordinador)
 
@@ -228,6 +228,8 @@ Cada consulta té un error: algunes no s'executen i unes altres s'executen però
         | Marratxí | 2 |
         | Palma | 5 |
 
+        Sense `ORDER BY`, l'ordre de les files no està garantit: MariaDB les sol donar ordenades pel municipi i MySQL 8 pot treure primer Palma. Totes dues respostes són correctes; si vols un ordre fix, afegeix `ORDER BY municipi`.
+
 !!! example "B6.10 ★ Un LIKE sense comodí"
     Es volen els alumnes el nom dels quals comença per A.
 
@@ -352,7 +354,7 @@ Cada consulta té un error: algunes no s'executen i unes altres s'executen però
     ```
 
     ??? success "Solució"
-        Falta `GROUP BY`. Sense agrupar, `AVG` resumeix **tota** la taula en una sola fila i l'`alumne_id` que hi apareix no significa res. Segons la configuració del servidor, aquesta consulta dona un error o retorna un `alumne_id` qualsevol; en tots dos casos, el resultat no respon a la pregunta.
+        Falta `GROUP BY`. Sense agrupar, `AVG` resumeix **tota** la taula en una sola fila i l'`alumne_id` que hi apareix no significa res. Segons la configuració del servidor, aquesta consulta dona un error o retorna un `alumne_id` qualsevol. MySQL 8, amb la configuració per defecte (`ONLY_FULL_GROUP_BY`), la rebutja amb l'error 1140 («In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column…»); MariaDB, amb la seva configuració per defecte, l'executa i retorna una sola fila. En tots dos casos, el resultat no respon a la pregunta.
 
         ```sql
         SELECT alumne_id, ROUND(AVG(nota), 2) AS mitjana
@@ -819,7 +821,7 @@ Columnes calculades que depenen d'una condició, com un `if` de Python dins la c
         | Amb correu | 8 |
         | Sense correu | 2 |
 
-        Aquí hem repetit el `CASE` a `GROUP BY` perquè l'àlies `correu` es diu igual que una columna de la taula: si hi posàssim l'àlies, el gestor agruparia per la columna original i sortirien nou files.
+        Aquí hem repetit el `CASE` a `GROUP BY` perquè l'àlies `correu` es diu igual que una columna de la taula: si hi posàssim l'àlies, el gestor agruparia per la columna original i sortirien nou files. Com que no hi ha `ORDER BY`, MySQL 8 pot mostrar primer «Sense correu»: l'ordre de les files no forma part de la resposta.
 
 !!! example "B6.36 ★★★ Edat a final de curs"
     Mostra el nom de cada alumne i una columna `etapa` que digui «Major d'edat» si ja ha fet els 18 anys el 18 de juny de 2027 (darrer dia de curs) i «Menor d'edat» si no. Ordena per data de naixement.

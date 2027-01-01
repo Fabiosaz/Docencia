@@ -43,7 +43,7 @@ Hi ha dues opcions habituals. Fes servir la que indiqui el teu professor:
 | Com s'engega | Obre el tauler de XAMPP i prem *Start* a **Apache** i a **MySQL** | El servidor s'engega tot sol; a Workbench, obre la connexió local |
 
 !!! info "MySQL o MariaDB?"
-    MariaDB és una derivació lliure de MySQL. Per a tot el que veuràs en aquesta unitat, les instruccions són les mateixes. Totes les solucions d'aquesta pàgina s'han provat amb MariaDB.
+    MariaDB és una derivació lliure de MySQL. Per a tot el que veuràs en aquesta unitat, les instruccions són les mateixes. Totes les solucions d'aquesta pàgina s'han provat amb MariaDB 10.11 i amb MySQL 8.0, amb els mateixos resultats.
 
 ### 6.1.1. Carregar les bases de dades
 

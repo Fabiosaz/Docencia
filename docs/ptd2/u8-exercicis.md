@@ -26,7 +26,7 @@ Els apartats A i F són els que més s'assemblen a la part teòrica de l'examen;
     - **Torna a carregar les dades originals abans de cada exercici**: [`institut.sql`](fitxers/institut.sql) i, per als exercicis de la biblioteca, [`biblioteca.sql`](fitxers/biblioteca.sql). Les sortides de les solucions corresponen sempre a les dades originals. Si un exercici crea una vista, un procediment o un *trigger*, també desapareix en tornar a carregar l'script.
     - Per als exercicis amb SQLite, crea `institut.db` amb [`institut_sqlite.sql`](fitxers/institut_sqlite.sql) (apartat 8.7 de la unitat) i torna'l a crear abans de cada exercici. Per a l'exercici B8.48 necessites també [`notes.csv`](fitxers/notes.csv) de la unitat 7.
     - Als programes amb MySQL o MariaDB, canvia l'usuari i la contrasenya (`alumne`/`alumne` a les solucions) pels del teu ordinador.
-    - Totes les dades són inventades. Les solucions s'han executat amb MariaDB 10.11, `mysql-connector-python` i Python 3.13 (amb el mòdul `sqlite3`), i els resultats que s'hi mostren són els obtinguts. A les sortides dels programes que llegeixen el teclat, el que hi ha escrit després de la pregunta és el que va introduir l'usuari. Amb MySQL 8, els missatges d'error poden ser diferents.
+    - Totes les dades són inventades. Les solucions s'han executat amb MariaDB 10.11, `mysql-connector-python` i Python 3.13 (amb el mòdul `sqlite3`), i els resultats que s'hi mostren són els obtinguts. A les sortides dels programes que llegeixen el teclat, el que hi ha escrit després de la pregunta és el que va introduir l'usuari. S'han tornat a comprovar amb MySQL 8.0: els resultats són els mateixos i, on el missatge d'error canvia (B8.26, B8.28, B8.29, B8.33, B8.37 i B8.41), s'hi indica el de MySQL.
 
 ## A. Llegeix i preveu (sense ordinador)
 
@@ -687,7 +687,7 @@ Els exercicis B8.20 a B8.22 són sobre `institut`, i els B8.23 a B8.25, sobre `b
         | 5 | 3 | 3 | 2026-10-28 |
         | 6 | 1 | 2 | 2026-11-02 |
 
-        `EXISTS (subconsulta)` és cert si la subconsulta retorna alguna fila; és més clar que comptar-les quan només importa si n'hi ha o no. Si a la mateixa base de dades ja tens el *trigger* `tg_maxim_prestecs` de l'exercici 8.3, n'hi haurà dos de `BEFORE INSERT` sobre `prestecs`. Les versions actuals de MySQL i MariaDB ho permeten; en una versió antiga que no ho accepti, ajunta les dues comprovacions en un sol *trigger*.
+        `EXISTS (subconsulta)` és cert si la subconsulta retorna alguna fila; és més clar que comptar-les quan només importa si n'hi ha o no. Si a la mateixa base de dades ja tens el *trigger* `tg_maxim_prestecs` de l'exercici 8.3, n'hi haurà dos de `BEFORE INSERT` sobre `prestecs`. Les versions actuals de MySQL i MariaDB ho permeten (comprovat amb MariaDB 10.11 i MySQL 8.0: els dos *triggers* es creen i cadascun fa la seva comprovació); en una versió antiga que no ho accepti, ajunta les dues comprovacions en un sol *trigger*.
 
 !!! example "B8.24. ★★ Una devolució no es desfà"
     Un cop un préstec té data de retorn, no s'ha de poder canviar. Crea un *trigger* que impedeixi qualsevol `UPDATE` que modifiqui `data_retorn` si ja tenia valor. Prova-ho tornant el préstec 2 avui i, després, intentant canviar la data de retorn del préstec 1.
@@ -790,7 +790,7 @@ Base de dades `institut`.
         | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
         | 1 | SIMPLE | alumnes | ref | idx_municipi | idx_municipi | 203 | const | 1 | Using index condition |
 
-        Abans: `type` = `ALL` (recorre totes les files) i cap índex possible. Després: el gestor fa servir `idx_municipi` (`key`), amb un accés de tipus `ref` (va directament a les files que tenen aquest valor). La columna `rows` és una **estimació** del gestor, no un recompte exacte. Amb deu files no hi ha cap diferència de temps, però amb milers sí. Segons la versió i les dades, el gestor pot decidir no fer servir l'índex en taules molt petites; no és cap error.
+        Abans: `type` = `ALL` (recorre totes les files) i cap índex possible. Després: el gestor fa servir `idx_municipi` (`key`), amb un accés de tipus `ref` (va directament a les files que tenen aquest valor). La columna `rows` és una **estimació** del gestor, no un recompte exacte. Amb deu files no hi ha cap diferència de temps, però amb milers sí. Segons la versió i les dades, el gestor pot decidir no fer servir l'índex en taules molt petites; no és cap error. La taula de més amunt és la de MariaDB. MySQL 8 hi afegeix dues columnes (`partitions`, buida, i `filtered`, un percentatge estimat) i, després de crear l'índex, a `Extra` posa `NULL` en lloc de `Using index condition`; `type`, `possible_keys`, `key` i `rows` coincideixen.
 
 !!! example "B8.27. ★★ L'ordre de les columnes d'un índex"
     Es crea l'índex compost `CREATE INDEX idx_mun_llin ON alumnes(municipi, llinatges);`. Funciona com una guia telefònica ordenada primer per municipi i, dins cada municipi, per llinatges. Quines d'aquestes consultes el poden aprofitar?
@@ -820,6 +820,8 @@ Base de dades `institut`.
         ```text
         ERROR 1062 (23000): Duplicate entry 'Marta-Coll Ripoll' for key 'idx_professor_unic'
         ```
+
+        Amb MySQL 8, el missatge diu el nom de l'índex precedit del de la taula: `for key 'professors.idx_professor_unic'`.
 
         | professor_id | nom | llinatges |
         | --- | --- | --- |
@@ -862,7 +864,7 @@ Base de dades `institut`.
         | --- |
         | 0 |
 
-        L'`INSERT` falla pel `CHECK`, però **l'`UPDATE` queda guardat**: el gestor rebutja la instrucció que falla, no la transacció sencera, i el `COMMIT` confirma el que s'havia fet bé. Qui decideix si cal desfer-ho tot és el programa, amb `ROLLBACK`. Per això, a Python, el `rollback()` va dins l'`except` (exercici B8.41). El text de l'error és el de MariaDB; MySQL el diu d'una altra manera.
+        L'`INSERT` falla pel `CHECK`, però **l'`UPDATE` queda guardat**: el gestor rebutja la instrucció que falla, no la transacció sencera, i el `COMMIT` confirma el que s'havia fet bé. Qui decideix si cal desfer-ho tot és el programa, amb `ROLLBACK`. Per això, a Python, el `rollback()` va dins l'`except` (exercici B8.41). El text de l'error és el de MariaDB; MySQL 8 dona `ERROR 3819 (HY000): Check constraint 'notes_chk_1' is violated.`, i el resultat és el mateix: el Joan queda al grup 3 i sense notes.
 
 !!! example "B8.30. ★★★ Punts de retorn"
     Dins una transacció, `SAVEPOINT nom` marca un punt, i `ROLLBACK TO nom` desfà només el que s'ha fet després d'aquell punt. Executa aquest script i explica el resultat:
@@ -959,7 +961,7 @@ Cada programa té **un** error. Troba'l, explica'l i corregeix-lo. La sortida qu
         mysql.connector.errors.ProgrammingError: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'Aina''' at line 1
         ```
 
-        El connector ja posa les cometes al valor. Amb `'%s'`, la consulta que arriba al gestor és `… WHERE nom = ''Aina''`: dues cometes buides, la paraula `Aina` solta i dues cometes més, que no és SQL vàlid. Correcció: `WHERE nom = %s`, sense cometes.
+        Amb MySQL 8, el missatge és el mateix, però diu «your MySQL server version». El connector ja posa les cometes al valor. Amb `'%s'`, la consulta que arriba al gestor és `… WHERE nom = ''Aina''`: dues cometes buides, la paraula `Aina` solta i dues cometes més, que no és SQL vàlid. Correcció: `WHERE nom = %s`, sense cometes.
 
 !!! example "B8.34. ★★ El marcador d'un altre gestor"
     Un programa que funcionava amb MySQL s'ha passat a SQLite i ara falla:
@@ -1042,7 +1044,7 @@ Cada programa té **un** error. Troba'l, explica'l i corregeix-lo. La sortida qu
         ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'END' at line 1
         ```
 
-        Falta `DELIMITER`. El client talla la instrucció al primer `;`, just després de `FROM alumnes`, i envia un `CREATE PROCEDURE` a mitges. Correcció:
+        Amb MySQL 8, els dos missatges són iguals, però diuen «your MySQL server version». Falta `DELIMITER`. El client talla la instrucció al primer `;`, just després de `FROM alumnes`, i envia un `CREATE PROCEDURE` a mitges. Correcció:
 
         ```sql
         DELIMITER //
@@ -1240,7 +1242,7 @@ Programes amb `mysql-connector-python` sobre `institut`. Canvia l'usuari i la co
         Grup: 3 · Notes: 2
         ```
 
-        Al primer intent, l'`UPDATE` i la primera nota ja s'havien fet, però el `rollback()` ho desfà tot: el Joan continua sense grup (`None`) i sense notes. Compara-ho amb l'exercici B8.29, on ningú no feia `ROLLBACK`.
+        Al primer intent, l'`UPDATE` i la primera nota ja s'havien fet, però el `rollback()` ho desfà tot: el Joan continua sense grup (`None`) i sense notes. Compara-ho amb l'exercici B8.29, on ningú no feia `ROLLBACK`. Amb MySQL 8, la primera línia és `Error: Check constraint 'notes_chk_1' is violated.`; la resta de la sortida és igual.
 
 !!! example "B8.42. ★★ Files com a diccionaris"
     Amb `connexio.cursor(dictionary=True)`, cada fila arriba com un diccionari en lloc d'una tupla. Escriu un programa que mostri les notes de l'Aina (alumne 1) amb el nom de l'assignatura, accedint a les columnes pel nom (`fila["assignatura"]`). Per què és més còmode que una tupla quan la consulta té moltes columnes?
