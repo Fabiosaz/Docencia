@@ -116,7 +116,9 @@ nav:
   - PTD I:
       - ptd1/index.md
       - "Unitat 1. Pensament computacional i algorísmia": ptd1/u1-algorismia.md
+      - "Unitat 1. Banc d'exercicis d'algorísmia": ptd1/u1-exercicis.md
       - "Unitat 2. Llenguatges de programació i entorns de desenvolupament": ptd1/u2-llenguatges-ide.md
+      - "Unitat 2. Banc d'exercicis de llenguatges, entorns i errors": ptd1/u2-exercicis.md
       - "Unitat 3. Variables, tipus de dades i operadors": ptd1/u3-variables-tipus-operadors.md
       - "Unitat 4. Estructures condicionals": ptd1/u4-condicionals.md
       - "Unitat 5. Estructures iteratives": ptd1/u5-iteratives.md

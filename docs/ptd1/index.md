@@ -42,13 +42,13 @@ L'ordre de les lliçons del vídeo no coincideix del tot amb el de les unitats: 
 
     [Pensament computacional i algorísmia](u1-algorismia.md)
 
-    Instruccions, algorismes, diagrames de flux i pseudocodi.
+    Instruccions, algorismes, diagrames de flux i pseudocodi. Amb un [banc de 28 exercicis més](u1-exercicis.md).
 
 -   :material-code-braces: Unitat 2
 
     [Llenguatges de programació i entorns de desenvolupament](u2-llenguatges-ide.md)
 
-    Tipus de llenguatges, compiladors i intèrprets, Python i VS Code.
+    Tipus de llenguatges, compiladors i intèrprets, Python i VS Code. Amb un [banc de 28 exercicis més](u2-exercicis.md), sobretot de llegir errors.
 
 -   :material-variable: Unitat 3
 
