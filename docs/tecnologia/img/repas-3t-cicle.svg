@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" role="img" aria-labelledby="t d" font-family="Inter, Arial, sans-serif">
+  <title id="t">Tres moments per reduir l'impacte d'un objecte, d'un edifici i d'un desplaçament</title>
+  <desc id="d">Taula de tres files i tres columnes. Les columnes són: abans de fer-lo servir, mentre es fa servir i quan ja no serveix. Objecte: triar materials reciclats, renovables i d'un sol tipus; que duri i es pugui reparar; desmuntar-lo, separar-lo i reciclar-lo. Edifici: orientació sud, forma compacta i bon aïllament; aprofitar el sol, l'ombra i la ventilació, amb renovables; rehabilitar-lo abans que enderrocar-lo. Desplaçament: pensar si cal fer-lo i triar el mitjà; compartir-lo, omplir el vehicle o anar en transport públic; allargar la vida del vehicle i reciclar-ne la bateria.</desc>
+  <rect width="760" height="430" fill="#f8fafc"/>
+  <g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">
+    <text x="275" y="32">Abans de fer-lo servir</text>
+    <text x="275" y="50" font-size="12" font-weight="400" fill="#334155">disseny i fabricació</text>
+    <text x="480" y="32">Mentre es fa servir</text>
+    <text x="480" y="50" font-size="12" font-weight="400" fill="#334155">ús</text>
+    <text x="675" y="32">Quan ja no serveix</text>
+    <text x="675" y="50" font-size="12" font-weight="400" fill="#334155">fi de vida</text>
+  </g>
+  <!-- fletxes del cicle -->
+  <g stroke="#64748b" stroke-width="2" fill="none">
+    <path d="M362 40 h26" marker-end="url(#f)"/>
+    <path d="M567 40 h26" marker-end="url(#f)"/>
+  </g>
+  <defs>
+    <marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <g font-size="14" font-weight="700" fill="#0f172a">
+    <text x="16" y="120">Un objecte</text>
+    <text x="16" y="138" font-size="12" font-weight="400" fill="#334155">unitat 7</text>
+    <text x="16" y="240">Un edifici</text>
+    <text x="16" y="258" font-size="12" font-weight="400" fill="#334155">unitat 8</text>
+    <text x="16" y="360">Un desplaçament</text>
+    <text x="16" y="378" font-size="12" font-weight="400" fill="#334155">unitat 8</text>
+  </g>
+  <g stroke="#94a3b8" stroke-width="1.5">
+    <rect x="170" y="70" width="200" height="104" rx="10" fill="#ecfdf5"/>
+    <rect x="380" y="70" width="195" height="104" rx="10" fill="#ecfdf5"/>
+    <rect x="585" y="70" width="165" height="104" rx="10" fill="#ecfdf5"/>
+    <rect x="170" y="190" width="200" height="104" rx="10" fill="#fff7ed"/>
+    <rect x="380" y="190" width="195" height="104" rx="10" fill="#fff7ed"/>
+    <rect x="585" y="190" width="165" height="104" rx="10" fill="#fff7ed"/>
+    <rect x="170" y="310" width="200" height="104" rx="10" fill="#eff6ff"/>
+    <rect x="380" y="310" width="195" height="104" rx="10" fill="#eff6ff"/>
+    <rect x="585" y="310" width="165" height="104" rx="10" fill="#eff6ff"/>
+  </g>
+  <g font-size="13" fill="#0f172a">
+    <text x="182" y="98"><tspan x="182">Materials reciclats,</tspan><tspan x="182" dy="18">renovables i d'un sol</tspan><tspan x="182" dy="18">tipus. Menys material.</tspan><tspan x="182" dy="18" fill="#334155" font-style="italic">Matriu de selecció</tspan></text>
+    <text x="392" y="98"><tspan x="392">Que gasti poca energia,</tspan><tspan x="392" dy="18">que duri i que es</tspan><tspan x="392" dy="18">pugui reparar.</tspan><tspan x="392" dy="18" fill="#334155" font-style="italic">Disseny per a tothom</tspan></text>
+    <text x="597" y="98"><tspan x="597">Desmuntar, separar</tspan><tspan x="597" dy="18">per materials i</tspan><tspan x="597" dy="18">reciclar.</tspan><tspan x="597" dy="18" fill="#334155" font-style="italic">Regla de les R</tspan></text>
+    <text x="182" y="218"><tspan x="182">Orientació sud, forma</tspan><tspan x="182" dy="18">compacta, aïllament i</tspan><tspan x="182" dy="18">sense ponts tèrmics.</tspan><tspan x="182" dy="18" fill="#334155" font-style="italic">Q = U · S · ΔT</tspan></text>
+    <text x="392" y="218"><tspan x="392">Sol a l'hivern, ombra</tspan><tspan x="392" dy="18">a l'estiu, ventilació</tspan><tspan x="392" dy="18">i energies renovables.</tspan><tspan x="392" dy="18" fill="#334155" font-style="italic">E = P · t</tspan></text>
+    <text x="597" y="218"><tspan x="597">Rehabilitar i</tspan><tspan x="597" dy="18">aïllar abans que</tspan><tspan x="597" dy="18">enderrocar.</tspan></text>
+    <text x="182" y="338"><tspan x="182">Cal fer el viatge?</tspan><tspan x="182" dy="18">Quin mitjà contamina</tspan><tspan x="182" dy="18">menys per persona?</tspan><tspan x="182" dy="18" fill="#334155" font-style="italic">g/km ÷ persones</tspan></text>
+    <text x="392" y="338"><tspan x="392">Anar a peu o en bici,</tspan><tspan x="392" dy="18">transport públic o</tspan><tspan x="392" dy="18">vehicle compartit.</tspan><tspan x="392" dy="18" fill="#334155" font-style="italic">Intermodalitat</tspan></text>
+    <text x="597" y="338"><tspan x="597">Allargar la vida</tspan><tspan x="597" dy="18">del vehicle i</tspan><tspan x="597" dy="18">reciclar la bateria.</tspan></text>
+  </g>
+</svg>

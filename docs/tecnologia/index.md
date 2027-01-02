@@ -114,6 +114,12 @@ Projectes tecnològics, electrònica analògica i digital, pneumàtica, control 
 
     Un problema real del centre o del barri en 15 sessions, amb exemple resolt, 21 exercicis, ús de la IA i rúbrica.
 
+-   :material-clipboard-check-outline: Repàs 3T
+
+    [Fitxa de repàs del 3r trimestre](repas-3t.md)
+
+    Què has de saber fer de les unitats 7 i 8, fórmules, errors freqüents i 36 exercicis mixtos.
+
 </div>
 
 ## Aplicacions per practicar
