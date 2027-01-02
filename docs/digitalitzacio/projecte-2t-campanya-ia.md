@@ -25,6 +25,9 @@ Fareu servir la **intel·ligència artificial (IA)** com a ajudant: per tenir id
     4. El **diari d'ús de la IA** i la **declaració d'ús** (vegeu el [P.6](#p6-el-diari-i-la-declaracio-dus-de-la-ia)).
     5. Una **presentació oral** de 3 minuts a la darrera sessió, amb una pregunta a cada membre del grup.
 
+!!! tip "Plantilla per omplir"
+    Baixau la plantilla de la **fitxa i el diari de la campanya** en format [ODT (LibreOffice)](fitxers/plantilla-projecte-2t.odt) o [DOCX (Word, Google Docs)](fitxers/plantilla-projecte-2t.docx). Hi ha tot el que heu d'escriure, en l'ordre de les sessions: els papers, la fitxa, la comprovació dels consells, el cartell i els missatges, el diari de la IA, la revisió creuada, la declaració, la presentació i la llista de comprovació. Cada apartat diu a quina sessió s'omple. En acabar, exportau-la a PDF i lliurau-la amb el cartell.
+
 <figure markdown="span">
   ![Cinc fases: investigar, idear amb la IA, comprovar, crear i presentar, amb les sessions de cada una i, davall, el diari d'ús de la IA](img/projecte-2t/fases.svg){ width="720" }
   <figcaption>Les cinc fases del projecte. El diari d'ús de la IA s'omple durant totes les fases.</figcaption>
@@ -100,7 +103,7 @@ Cada grup tria un tema. No hi pot haver dos grups amb el mateix tema a la mateix
 
 ## P.4. La fitxa de la campanya
 
-La fitxa és el pla del grup. L'heu d'omplir a les sessions 1 i 2 i anar-la completant. Copiau-la en un document compartit.
+La fitxa és el pla del grup. L'heu d'omplir a les sessions 1 i 2 i anar-la completant. És a l'apartat 2 de la [plantilla](fitxers/plantilla-projecte-2t.docx); pujau-la a un document compartit perquè hi pugui escriure tot el grup.
 
 | Apartat | Què hi heu d'escriure |
 | --- | --- |
@@ -137,7 +140,7 @@ Un prompt fluix dona una resposta fluixa. Un bon prompt té **cinc peces**:
 
 ## P.6. El diari i la declaració d'ús de la IA
 
-L'**editor/a de la IA** omple aquest diari cada vegada que el grup fa servir la IA. Copiau la taula al document compartit.
+L'**editor/a de la IA** omple aquest diari cada vegada que el grup fa servir la IA. És a l'apartat 5 de la [plantilla](fitxers/plantilla-projecte-2t.docx).
 
 | Sessió | Què li hem demanat (prompt, resumit) | Què ens ha donat | Què n'hem fet servir | Què hem canviat o descartat, i per què |
 | --- | --- | --- | --- | --- |
@@ -518,4 +521,4 @@ Feis servir aquesta llista a la sessió 9 (revisió creuada) i abans de lliurar.
 ---
 
 !!! quote "Fonts i llicència"
-    Projecte d'elaboració pròpia per a aquesta web (enunciat, temes, fitxa, guia de prompts, semàfor, exemple resolt, exercicis, calendari, il·lustracions SVG i rúbrica), com a aplicació de la [unitat 5. Seguretat i benestar digital](u5-seguretat-i-benestar.md), que és una adaptació dels materials de [Lope González Vázquez](https://lopegonzalez.es/eso-y-bachillerato/) (CC BY-NC-SA 4.0). Els consells de l'exemple resolt surten de l'apartat 5.1 de la unitat i de la pàgina [«Contraseñas seguras» de l'INCIBE](https://www.incibe.es/ciudadania/tematicas/contrasenas-seguras) (en castellà), que també cita la unitat. L'esborrany de text «de la IA» de l'exemple resolt s'ha escrit expressament per a aquesta pàgina: la xifra que conté és inventada a propòsit per mostrar una al·lucinació. Els noms de l'exemple són inventats. Llicència: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca).
+    Projecte d'elaboració pròpia per a aquesta web (enunciat, temes, fitxa, guia de prompts, semàfor, exemple resolt, exercicis, calendari, il·lustracions SVG, rúbrica i plantilla de la fitxa i el diari, generada amb Pandoc a partir d'un original en Markdown), com a aplicació de la [unitat 5. Seguretat i benestar digital](u5-seguretat-i-benestar.md), que és una adaptació dels materials de [Lope González Vázquez](https://lopegonzalez.es/eso-y-bachillerato/) (CC BY-NC-SA 4.0). Els consells de l'exemple resolt surten de l'apartat 5.1 de la unitat i de la pàgina [«Contraseñas seguras» de l'INCIBE](https://www.incibe.es/ciudadania/tematicas/contrasenas-seguras) (en castellà), que també cita la unitat. L'esborrany de text «de la IA» de l'exemple resolt s'ha escrit expressament per a aquesta pàgina: la xifra que conté és inventada a propòsit per mostrar una al·lucinació. Els noms de l'exemple són inventats. Llicència: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca).
