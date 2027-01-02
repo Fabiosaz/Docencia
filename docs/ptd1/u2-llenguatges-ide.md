@@ -275,7 +275,7 @@ La darrera línia, `if __name__ == "__main__":`, indica que la funció `main()` 
 
 ## 2.7. Exercicis de repàs
 
-Més exercicis per repassar els conceptes de la unitat.
+Més exercicis per repassar els conceptes de la unitat. Quan els acabis, tens [28 exercicis més al banc de la unitat 2](u2-exercicis.md), amb molts de programes amb errors per aprendre a llegir els missatges de Python.
 
 !!! example "Repàs 2.1. Vertader o fals?"
     Indica si cada afirmació és vertadera o falsa, i corregeix les falses.
@@ -297,7 +297,7 @@ Més exercicis per repassar els conceptes de la unitat.
         5. Fals: Python és interpretat i no genera cap executable; cal tenir l'intèrpret instal·lat.
         6. Vertader: es compila a *bytecode*, que executa la Màquina Virtual de Java de cada sistema.
         7. Vertader: descriuen **què** es vol, no **com** s'ha de fer.
-        8. Fals: l'intèrpret tradueix i executa línia a línia, de manera que l'error apareix quan s'arriba a la línia 50.
+        8. Fals per als errors d'execució: l'intèrpret executa línia a línia i l'error apareix quan s'arriba a la línia 50. Però Python té un matís (vegeu la nota «Un matís» de l'apartat 2.3): si l'error és **de sintaxi**, el detecta en traduir el fitxer a *bytecode* i no executa cap línia. Ho pots provar a l'[exercici B2.5 del banc](u2-exercicis.md#b22-compiladors-interprets-i-el-cas-de-python).
 
 !!! example "Repàs 2.2. Ordena'ls per nivell"
     Ordena aquests llenguatges del més proper a la màquina al més proper a les persones: Python, llenguatge màquina, C, assemblador.
