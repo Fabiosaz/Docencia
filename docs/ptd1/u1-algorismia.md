@@ -238,7 +238,7 @@ A la unitat següent veurem com instal·lar l'entorn per programar en Python. Me
 
 ## 1.5. Exercicis de repàs
 
-Més exercicis per practicar tota la unitat. Fes els diagrames de flux amb [draw.io](https://www.drawio.com/) o en paper, i el pseudocodi, si vols, amb PSeInt.
+Més exercicis per practicar tota la unitat. Fes els diagrames de flux amb [draw.io](https://www.drawio.com/) o en paper, i el pseudocodi, si vols, amb PSeInt. Quan els acabis, tens [28 exercicis més al banc de la unitat 1](u1-exercicis.md), amb traces de diagrames i de pseudocodi, errors per trobar i algorismes per dissenyar.
 
 !!! example "Repàs 1.1. Posa-les en ordre"
     Aquestes instruccions per enviar un missatge amb el mòbil estan desordenades. Escriu-les en l'ordre correcte.
